@@ -1,0 +1,178 @@
+=== blog/quando-levar-o-bebe-ao-dentista
+tipo: artigo
+tema: Bebês
+nome: Quando levar o bebê ao dentista pela primeira vez?
+title: Quando levar o bebê ao dentista pela primeira vez?
+desc: O bebê deve ir ao dentista até o primeiro aniversário ou no nascimento do primeiro dente. Veja quando ir antes e o que esperar da consulta.
+img: blog-exame.webp|Odontopediatra examina a boca de uma criança
+wa: Olá! Li o artigo sobre a primeira visita do bebê e gostaria de agendar.
+revisor: fernanda-abreu
+rel: odontologia-para-bebes, primeira-consulta-infantil, avaliacao-freio-lingual
+ref: American Academy of Pediatric Dentistry. Policy on the Dental Home.
+---
+> Leve o bebê ao dentista quando nascer o primeiro dente ou, no máximo, até o primeiro aniversário. Procure antes se houver dificuldade para mamar, suspeita de língua presa ou qualquer alteração na boca.
+
+## Por que tão cedo?
+A primeira consulta é, acima de tudo, preventiva. Ela acontece antes de a cárie aparecer, quando pequenas mudanças de rotina fazem mais diferença. Também ajuda a criança a crescer conhecendo o ambiente.
+
+## Quando ir antes do primeiro dente
+- A mãe sente dor ao amamentar ou o bebê cansa durante a mamada.
+- A língua parece ter pouco movimento.
+- Há manchas, bolinhas ou feridas que não melhoram.
+- A família tem dúvidas sobre chupeta, mamadeira ou higiene.
+
+## Como cuidar em casa até lá
+Antes do primeiro dente, a limpeza de rotina da gengiva não costuma ser obrigatória, e a orientação pode variar com a alimentação. A partir do primeiro dente, use escova macia e pasta com flúor do tamanho de um grão de arroz cru, duas vezes ao dia.
+
+## O que acontece na consulta
+Conversa, exame breve com o bebê no colo e um plano de cuidados em casa. Se quiser saber mais, veja como é a [primeira consulta](primeira-consulta-infantil).
+
+=== blog/como-saber-se-o-bebe-tem-lingua-presa
+tipo: artigo
+tema: Freio lingual
+nome: Como saber se meu bebê tem língua presa?
+title: Como saber se meu bebê tem língua presa?
+desc: Veja os sinais de língua presa em bebês, por que a aparência do freio não basta e como é feita a avaliação com odontopediatra.
+img: amamentacao.webp|Famílias com seus bebês
+wa: Olá! Li o artigo sobre língua presa e gostaria de agendar uma avaliação.
+revisor: fernanda-abreu
+rel: avaliacao-freio-lingual, frenectomia-a-laser, amamentacao
+ref: O'Shea JE et al. Frenotomy for tongue-tie in newborn infants. Cochrane Database of Systematic Reviews, 2017.
+---
+> Língua presa é suspeitada quando o freio limita o movimento da língua e isso prejudica uma função, como mamar. Só olhar o freio não basta: o diagnóstico combina anatomia, mobilidade, mamada e história do bebê.
+
+## Sinais no bebê
+- Pega rasa, que escapa.
+- Estalos durante a mamada.
+- Cansaço ou mamadas muito longas.
+- Ganho de peso que preocupa o pediatra.
+
+## Sinais na mãe
+- Dor que persiste depois dos primeiros dias.
+- Fissuras ou mamilo achatado ao final da mamada.
+- Sensação de mama pouco esvaziada.
+
+## Esses sinais podem ter outras causas
+Posição, pega, prematuridade, refluxo e produção de leite também interferem. Por isso, a avaliação da amamentação faz parte da investigação, e nem todo bebê com freio visível precisa de cirurgia.
+
+## E se houver indicação?
+A [frenectomia a laser](frenectomia-a-laser) é uma das opções. Estudos indicam melhora da dor materna em curto prazo com a liberação do freio, enquanto o efeito na amamentação varia entre os bebês. Acompanhamento depois do procedimento é essencial.
+
+=== blog/como-levar-crianca-autista-ao-dentista
+tipo: artigo
+tema: TEA
+nome: Como preparar uma criança autista para ir ao dentista?
+title: Como levar uma criança autista ao dentista
+desc: Guia para famílias: o que contar à clínica, como preparar a criança com TEA e o que fazer se ela não permitir o exame na primeira visita.
+img: consulta-05.webp|Criança brinca de dentista com um boneco
+wa: Olá! Li o artigo sobre TEA e gostaria de conversar sobre o atendimento do meu filho.
+revisor: adriana-esteves
+rel: dentista-para-autismo, dentista-infantil-com-medo, sedacao-infantil
+---
+> Para levar uma criança autista ao dentista, converse antes com a clínica sobre sensibilidades e comunicação, prepare a visita com apoios visuais e aceite um avanço gradual. A primeira consulta pode ser só para conhecer o lugar.
+
+## Uma semana antes
+- Conte à equipe o que acalma, o que incomoda e como a criança se comunica.
+- Mostre fotos do espaço e das pessoas.
+- Use uma história social ou sequência visual simples.
+- Treine em casa: abrir a boca, contar dentes, usar um espelhinho.
+
+## No dia
+- Escolha o horário em que ela costuma estar mais regulada.
+- Leve fone, óculos escuros, objeto de conforto ou a própria escova.
+- Avise se a noite foi difícil. Às vezes vale ajustar o objetivo ou remarcar.
+
+## Se o exame não acontecer
+Entrar na sala, sentar ou deixar ver um dente já são avanços. Combine com o profissional qual será o próximo passo e repita em casa o que funcionou.
+
+## Quando não dá para esperar
+Dor, inchaço, febre ou trauma precisam de avaliação rápida. Nesses casos, a equipe discute as opções de manejo e de [sedação](sedacao-infantil).
+
+=== blog/meu-filho-nao-deixa-o-dentista-examinar
+tipo: artigo
+tema: Adaptação
+nome: Meu filho não deixa o dentista examinar. O que fazer?
+title: Meu filho não deixa o dentista examinar. O que fazer?
+desc: Entenda por que a criança recusa o exame, o que ajuda em casa, o que evitar e como a adaptação odontológica funciona.
+img: blog-consulta.webp|Criança em consulta odontológica
+wa: Olá! Li o artigo sobre medo de dentista e gostaria de agendar uma consulta de adaptação.
+revisor: amanda-coelho
+rel: dentista-infantil-com-medo, primeira-consulta-infantil, sedacao-infantil
+---
+> Se a criança não deixa examinar e não há dor ou urgência, o melhor caminho costuma ser a adaptação: visitas curtas, com vínculo, previsibilidade e pequenas conquistas.
+
+## Por que isso acontece?
+Idade, temperamento, sono, experiências anteriores e até o jeito como os adultos falam sobre dentista influenciam. Recusar não significa que a criança é difícil. Significa que algo ainda parece inseguro.
+
+## O que ajuda
+- Brincar de dentista com um boneco.
+- Contar a verdade em frases curtas.
+- Deixar a criança escolher algo: a música, a cor da luva, quem vai junto.
+- Elogiar o esforço, não a "coragem".
+
+## O que evitar
+- Prometer que não vai sentir nada.
+- Usar o dentista como castigo.
+- Contar experiências ruins de adultos.
+- Trocar o exame por presentes grandes.
+
+## Quando procurar ajuda sem esperar
+Dor à noite, inchaço, pus, febre ou queda com dano ao dente. Nessas situações, avise a equipe ao marcar.
+
+=== blog/crianca-caiu-e-bateu-o-dente
+tipo: artigo
+tema: Urgência
+nome: Meu filho caiu e bateu o dente. O que fazer?
+title: Meu filho caiu e bateu o dente. O que fazer?
+desc: Passo a passo para quando a criança bate o dente: sangramento, dente quebrado, dente que saiu da boca e sinais de urgência médica.
+img: consulta-01.webp|Odontopediatra examina criança
+wa: Olá! Meu filho bateu o dente e preciso de orientação para atendimento.
+revisor: adriana-esteves
+rel: traumatismo-dentario-infantil, canal-em-dente-de-leite, dentista-infantil-com-medo
+ref: International Association of Dental Traumatology. Guidelines for the management of traumatic dental injuries, 2020.
+---
+> Verifique primeiro se há sinais de trauma na cabeça. Depois limpe, pressione o local que sangra e fale com um odontopediatra. Dente permanente que saiu deve ser recolocado o quanto antes. Dente de leite nunca deve ser recolocado.
+
+## Vá ao pronto-socorro primeiro se houver
+- Desmaio, confusão, sonolência ou vômito.
+- Sangramento que não para.
+- Dificuldade para respirar ou abrir a boca.
+- Corte profundo no rosto.
+
+## O dente permanente saiu inteiro
+1. Segure pela coroa, a parte branca.
+2. Se estiver sujo, enxágue por poucos segundos.
+3. Recoloque no lugar e peça para morder um pano limpo.
+4. Se não conseguir, mergulhe em leite frio ou soro.
+5. Procure atendimento imediatamente. Cada minuto conta.
+
+## O dente quebrou
+Guarde o pedaço em água ou soro. Ofereça alimentos macios e evite extremos de temperatura até a avaliação.
+
+## O dente amoleceu, entrou ou escureceu
+Não force a posição. Marque avaliação mesmo se a criança parar de reclamar, porque algumas alterações aparecem semanas depois. Veja como funciona o [atendimento de trauma](traumatismo-dentario-infantil).
+
+=== blog/dente-de-leite-precisa-de-canal
+tipo: artigo
+tema: Tratamentos
+nome: Dente de leite precisa de tratamento de canal?
+title: Dente de leite precisa de tratamento de canal?
+desc: Entenda quando o dente de leite precisa de canal, a diferença entre pulpotomia e pulpectomia e quando a extração é a melhor opção.
+img: consulta-06.webp|Criança em atendimento odontológico
+wa: Olá! Li o artigo sobre canal em dente de leite e gostaria de agendar uma avaliação.
+revisor: fernanda-abreu
+rel: canal-em-dente-de-leite, tratamento-de-caries-infantil, sedacao-infantil
+---
+> Sim, um dente de leite pode precisar de tratamento de canal quando a polpa está inflamada de forma irreversível ou infeccionada. Se não for possível mantê-lo com segurança, a extração é indicada.
+
+## Por que tratar um dente que vai cair?
+Um molar de leite pode ficar na boca até os 10 ou 12 anos. Até lá, ajuda a mastigar e guarda o espaço do permanente. Infecção não tratada pode causar dor e se espalhar.
+
+## Os tratamentos possíveis
+- **Restauração:** quando a polpa está saudável.
+- **Pulpotomia:** quando só a parte superior da polpa está comprometida.
+- **Canal (pulpectomia):** quando toda a polpa está comprometida e a raiz permite tratar.
+- **Extração:** quando não há condição de manter o dente.
+
+## Como se decide
+O exame clínico e a radiografia mostram a profundidade da lesão, o estado da raiz e a proximidade da troca. A idade e a colaboração da criança também pesam. Saiba mais sobre [canal em dente de leite](canal-em-dente-de-leite).

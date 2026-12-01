@@ -1,0 +1,149 @@
+=== equipe/fernanda-abreu
+tipo: prof
+nome: Dra. Fernanda Abreu
+crosp: 116020
+foto: equipe-fernanda-abreu.webp
+area: Odontopediatria, bebês e freio lingual
+cat: odontopediatria bebes freio
+resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, aleitamento e avaliação do freio lingual.
+servicos: odontologia-para-bebes, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, primeira-consulta-infantil
+---
+- Cirurgiã-dentista pela USP
+- Bolsa Mérito Acadêmico USP/Queen Mary University of London
+- Especialização em Odontopediatria pela USP
+- Atualização em atendimento a bebês pela USP
+- Atualização em Cirurgia em Odontopediatria pela USP
+- Consultora em aleitamento materno e Neonatologia pela NEOM
+- Habilitação em Laser pela Faculdade Innovare
+
+=== equipe/adriana-esteves
+tipo: prof
+nome: Dra. Adriana Esteves
+crosp: 154241
+foto: equipe-adriana-esteves.webp
+area: Odontopediatria e manejo comportamental
+cat: odontopediatria bebes tea
+resumo: Atende crianças pequenas, com foco em manejo comportamental, crianças com TEA, traumatismos e urgências.
+servicos: dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, primeira-consulta-infantil
+---
+- Cirurgiã-dentista pela USP
+- Especialista em Odontopediatria pela USP
+- Atualização em atendimento a bebês pela USP
+- Traumatismos e urgências
+
+=== equipe/iasmim-barros
+tipo: prof
+nome: Dra. Iasmim Barros
+crosp: 148963
+foto: equipe-iasmim-barros.webp
+area: Odontopediatria e ortopedia funcional
+cat: odontopediatria bebes tea orto
+resumo: Atende bebês, crianças e pacientes com necessidades específicas, com atuação em ortopedia funcional dos maxilares.
+servicos: ortopedia-funcional-dos-maxilares, dentista-para-autismo, odontologia-para-bebes, extracao-dente-de-leite
+---
+- Especialista e Mestre em Odontopediatria pela USP
+- Odontopediatria para bebês
+- Cirurgia oral menor
+- Ortopedia funcional dos maxilares
+
+=== equipe/amanda-coelho
+tipo: prof
+nome: Dra. Amanda Coelho
+crosp: 162541
+foto: equipe-amanda-coelho.webp
+area: Odontopediatria e adaptação
+cat: odontopediatria
+resumo: Atende crianças e adolescentes, com atenção especial à adaptação ao ambiente odontológico.
+servicos: primeira-consulta-infantil, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, extracao-dente-de-leite
+---
+- Cirurgiã-dentista pela USP
+- Especialização em Odontopediatria pela FUNDECTO USP
+- Habilitação em cirurgia oral menor infantil pela FUNDECTO USP
+- Atualização em odontohebiatria pela USP
+
+=== equipe/juliana-camargo
+tipo: prof
+nome: Dra. Juliana Camargo
+crosp: 108750
+foto: equipe-juliana-camargo.webp
+area: Ortodontia e ortopedia facial
+cat: orto adultos
+resumo: Atua em ortodontia, ortopedia facial dos maxilares e Invisalign.
+servicos: ortodontia-infantil, ortopedia-funcional-dos-maxilares, invisalign, extracao-dente-de-leite
+---
+- Cirurgiã-dentista pela Unicamp
+- Especialização em Ortodontia e Ortopedia Facial dos Maxilares pela SPO
+- Invisalign Doctor
+- Credenciada pela Easy Solution
+- Residência em Cirurgia Oral Menor pela Santa Casa de Misericórdia
+
+=== equipe/flavia-caires
+tipo: prof
+nome: Dra. Flávia Caires
+crosp: 116023
+foto: equipe-flavia-caires.webp
+area: Ortodontia e Invisalign
+cat: orto adultos
+resumo: Atua em ortodontia, ortopedia facial e tratamentos com Invisalign para crianças, adolescentes e adultos.
+servicos: invisalign, ortodontia-infantil, ortopedia-funcional-dos-maxilares
+---
+- Cirurgiã-dentista pela USP
+- Bolsa mérito acadêmico USP/Universidade do Porto
+- Ortodontia e Ortopedia Facial pela USP Bauru
+
+=== equipe/paola-gobbi
+tipo: prof
+nome: Dra. Paola Gobbi
+crosp:
+foto: equipe-paola-gobbi.webp
+area: Acompanhamento infantil e aparelhos
+cat: odontopediatria orto
+resumo: Acompanhamento odontológico infantil e manutenção de aparelhos.
+servicos: prevencao-e-limpeza-infantil, ortodontia-infantil
+---
+
+=== equipe/mariana
+tipo: prof
+nome: Dra. Mariana
+crosp:
+foto:
+area: Endodontia em dentes de leite
+cat: odontopediatria endo
+resumo: Tratamento de canal em dentes de leite.
+servicos: canal-em-dente-de-leite
+---
+
+=== equipe/gil
+tipo: prof
+nome: Dr. Gil
+crosp:
+foto:
+area: Endodontia em pacientes jovens
+cat: endo
+resumo: Tratamento de canal em pacientes jovens.
+servicos: canal-em-dente-de-leite
+---
+
+=== equipe/vinicius-braz
+tipo: prof
+nome: Dr. Vinicius Braz
+crosp:
+foto:
+area: Clínica geral, adultos
+cat: adultos
+resumo: Clínica geral e atendimento de adultos na Family Tree Studio.
+servicos: studio/clinica-geral, studio/prevencao-e-limpeza, studio/reabilitacao-oral
+---
+- Formação pela USP
+
+=== equipe/cybele-goncalves
+tipo: prof
+nome: Dra. Cybele Gonçalves
+crosp:
+foto:
+area: Cirurgia e odontologia estética
+cat: adultos
+resumo: Cirurgia e odontologia estética na Family Tree Studio.
+servicos: studio/odontologia-estetica, studio/cirurgias-odontologicas
+---
+- Formação pela USP

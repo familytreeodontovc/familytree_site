@@ -1,0 +1,69 @@
+=== odontopediatra-faria-lima
+tipo: unidade
+marca: odonto
+nome: Faria Lima
+title: Odontopediatra na Faria Lima | Dentista infantil em São Paulo
+desc: Dentista infantil na Faria Lima: odontopediatria particular no Jardim Paulistano, próximo a Jardins, Itaim Bibi e Pinheiros. Agende pelo WhatsApp.
+h1: Odontopediatra na Faria Lima
+lead: Dentista infantil no Jardim Paulistano, com ambientes distintos para crianças e adultos.
+img: recepcao-balcao.webp|Recepção da Family Tree com montanhas e balcão amarelo
+wa: Olá! Gostaria de agendar uma consulta na unidade Faria Lima.
+endereco: Av. Brigadeiro Faria Lima, 1572, conjunto 1619
+bairro: Jardim Paulistano
+email: familytreeodonto@gmail.com
+mapa: Family Tree Odontologia, Av. Brigadeiro Faria Lima, 1572, São Paulo
+---
+> A unidade Faria Lima da Family Tree fica na Av. Brigadeiro Faria Lima, 1572, conjunto 1619, no Jardim Paulistano. Atende bebês, crianças e adolescentes, além de adultos pela Family Tree Studio. O atendimento é particular.
+
+## Uma clínica pensada para a família
+A unidade foi planejada para dois públicos. As crianças encontram um ambiente lúdico e acolhedor, e os adultos são recebidos em espaços adequados à Family Tree Studio.
+
+## Perto de onde sua família vive
+Recebemos famílias do Jardim Paulistano, Jardins, Itaim Bibi, Pinheiros, Jardim Europa, Vila Nova Conceição e outras regiões de São Paulo.
+
+## Cuidados que as famílias mais procuram
+- [Primeira consulta odontopediátrica](primeira-consulta-infantil)
+- [Odontologia para bebês](odontologia-para-bebes)
+- [Frenectomia a laser](frenectomia-a-laser)
+- [Atendimento de crianças com TEA](dentista-para-autismo)
+- [Invisalign](invisalign)
+
+? A unidade atende adultos?
+! Sim, pela Family Tree Studio. Consulte a agenda de cada especialidade.
+? Todos os profissionais atendem na Faria Lima?
+! A agenda varia por profissional. Pelo WhatsApp, indicamos quem atende na unidade e no horário de sua preferência.
+
+=== odontopediatra-vila-clementino
+tipo: unidade
+marca: odonto
+nome: Vila Clementino
+title: Odontopediatra na Vila Clementino | Dentista infantil em São Paulo
+desc: Dentista infantil na Vila Clementino, próximo ao metrô Hospital São Paulo. Odontopediatria particular perto de Moema, Vila Mariana e Chácara Klabin.
+h1: Odontopediatra na Vila Clementino
+lead: Dentista infantil próximo à estação Hospital São Paulo do metrô.
+img: consultorio-arvore.webp|Consultório infantil com árvore e nichos na parede
+wa: Olá! Gostaria de agendar uma consulta na unidade Vila Clementino.
+endereco: Rua Pedro de Toledo, 980, conjunto 124
+bairro: Vila Clementino
+email: familytreeodontovc@gmail.com
+mapa: Rua Pedro de Toledo, 980, Vila Clementino, São Paulo
+---
+> A unidade Vila Clementino da Family Tree fica na Rua Pedro de Toledo, 980, conjunto 124, próxima à estação Hospital São Paulo. Oferece odontopediatria particular para bebês, crianças e adolescentes.
+
+## No coração da região médica
+Estamos perto de hospitais, clínicas e consultórios. Isso facilita a rotina de quem já leva os filhos ao pediatra ou ao fonoaudiólogo na região, e a comunicação entre profissionais quando o caso pede um cuidado conjunto.
+
+## Fácil para famílias da zona sul
+Recebemos famílias da Vila Clementino, Moema, Vila Mariana, Chácara Klabin, Saúde, Paraíso e outros bairros.
+
+## Cuidados que as famílias mais procuram
+- [Primeira consulta odontopediátrica](primeira-consulta-infantil)
+- [Avaliação do freio lingual](avaliacao-freio-lingual)
+- [Adaptação para crianças com medo](dentista-infantil-com-medo)
+- [Prevenção e limpeza](prevencao-e-limpeza-infantil)
+- [Ortopedia funcional dos maxilares](ortopedia-funcional-dos-maxilares)
+
+? Qual é a estação de metrô mais próxima?
+! Hospital São Paulo.
+? Sou pediatra ou fonoaudiólogo. Como encaminho um paciente?
+! Fale com a equipe pelo WhatsApp. Com autorização da família, compartilhamos o retorno da avaliação com o profissional.

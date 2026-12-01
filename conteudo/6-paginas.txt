@@ -1,0 +1,303 @@
+=== home
+tipo: html
+marca: odonto
+nome: Início
+title: Odontopediatra em São Paulo | Family Tree Odontologia
+desc: Clínica particular de odontopediatria em São Paulo, com unidades na Faria Lima e na Vila Clementino. Bebês, crianças, TEA, freio lingual a laser e Invisalign.
+wa: Olá! Gostaria de agendar uma consulta na Family Tree.
+---
+<section class="heroi"><div class="wrap heroi-in">
+<div class="heroi-tx">
+<span class="tag">A clínica da nossa, para a sua família!</span>
+<h1>Odontopediatria especializada em São Paulo</h1>
+<p class="lead">Um atendimento que respeita o tempo, o desenvolvimento e as particularidades de cada criança. Consultas sem pressa, profissionais especializados e duas unidades.</p>
+<div class="acoes">{{btn:Quero agendar}}<a class="liga" href="{{r}}primeira-consulta-infantil/">Como é a primeira consulta</a></div>
+<dl class="nums"><div><dt>pacientes atendidos</dt><dd>+4.300</dd></div><div><dt>unidades em São Paulo</dt><dd>2</dd></div><div><dt>na primeira consulta completa</dt><dd>até 90 min</dd></div></dl>
+<p class="reg">Family Tree Odontologia CROSP 024190. Responsável técnica: Dra. Fernanda Abreu, CROSP 116020.</p>
+</div>
+<div class="colagem"><svg viewBox="0 0 600 552" aria-hidden="true"><path class="traco" d="M150 60C80 120 95 190 110 250M120 470c60 70 190 70 250 20"/><path class="traco r" d="M480 130c90 40 130 170 60 240-30 30-70 45-110 48"/></svg>
+<img class="a" src="{{r}}assets/img/consulta-07.webp" width="498" height="593" alt="Menino sorri no colo da dentista da Family Tree" fetchpriority="high">
+<img class="b" src="{{r}}assets/img/consulta-11.webp" width="487" height="602" alt="Crianças brincam com a equipe na recepção">
+<img class="c" src="{{r}}assets/img/consultorio-arvore.webp" width="389" height="481" alt="Consultório infantil com árvore na parede"></div>
+</div></section>
+
+<section class="sec sec-menta" id="encontre"><div class="wrap">
+<div class="cab"><h2>Encontre o atendimento certo</h2><p>Duas escolhas e mostramos por onde começar.</p></div>
+<div class="busca" data-busca>
+<div><fieldset><legend>Para quem é a consulta?</legend><div class="chips">
+<button type="button" class="chip" data-quem="bebe" aria-pressed="false">Bebê</button><button type="button" class="chip" data-quem="crianca" aria-pressed="true">Criança</button><button type="button" class="chip" data-quem="adol" aria-pressed="false">Adolescente</button><button type="button" class="chip" data-quem="gest" aria-pressed="false">Gestante</button><button type="button" class="chip" data-quem="adulto" aria-pressed="false">Adulto</button></div></fieldset>
+<fieldset style="margin-bottom:0"><legend>O que vocês procuram?</legend><div class="chips" data-nec></div></fieldset></div>
+<div class="achado" aria-live="polite"><h3>Primeira consulta ou check-up</h3><p>Uma consulta completa pode durar até 90 minutos: tempo para acolher, examinar, orientar e planejar.</p><div class="acoes">{{btn:Falar sobre isso}}<a class="liga" href="{{r}}primeira-consulta-infantil/">Entender melhor</a></div></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Cuidado que acompanha cada fase da vida</h2><p>Uma família pode chegar com um recém-nascido e seguir conosco até a vida adulta. Escolha uma fase.</p></div>
+<div class="fases" role="tablist" aria-label="Fases da vida">{{fases-abas}}</div>
+{{fases-paineis}}
+</div></section>
+
+<section class="sec sec-roxo"><div class="wrap duo">
+<div><div class="cab" style="margin-bottom:24px"><h2>A adaptação faz parte da consulta</h2><p>Não colocamos a criança na cadeira e começamos. Primeiro vem o vínculo. Veja como usamos o tempo da primeira consulta.</p></div>
+<div class="passos">
+<button class="passo" aria-expanded="true"><span><strong>Chegar e brincar</strong><em>Recepção lúdica, casinha e videogame. A criança conhece o lugar antes de conhecer o consultório.</em></span></button>
+<button class="passo" aria-expanded="false"><span><strong>Conversar com a família</strong><em>Histórico de saúde, rotina, hábitos, alimentação e o que preocupa vocês.</em></span></button>
+<button class="passo" aria-expanded="false"><span><strong>Conhecer e tocar</strong><em>Ela vê os instrumentos, escova os dentes de um boneco e entende o que vai acontecer.</em></span></button>
+<button class="passo" aria-expanded="false"><span><strong>Examinar com calma</strong><em>Dentes, gengiva, mordida e desenvolvimento. Limpeza e flúor quando indicados e se houver colaboração.</em></span></button>
+<button class="passo" aria-expanded="false"><span><strong>Orientar e planejar</strong><em>Vocês saem com um plano claro, um guia e um kit de higiene para cuidar em casa.</em></span></button>
+</div><p style="margin-top:26px"><a class="liga" style="color:#fff" href="{{r}}dentista-infantil-com-medo/">Meu filho tem medo de dentista</a></p></div>
+<img class="foto" src="{{r}}assets/img/consulta-03.webp" width="468" height="607" loading="lazy" alt="Criança brinca com um modelo de dentes">
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>O que as famílias mais procuram</h2></div>
+<div class="grade">{{grade:odontologia-para-bebes,frenectomia-a-laser,dentista-para-autismo,prevencao-e-limpeza-infantil,tratamento-de-caries-infantil,sedacao-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
+<p style="margin-top:32px"><a class="liga" href="{{r}}odontopediatria/">Todos os cuidados em odontopediatria</a></p>
+</div></section>
+
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><h2>Uma equipe, várias especialidades</h2><p>Cada paciente é direcionado ao profissional mais adequado à idade e à necessidade.</p></div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,iasmim-barros,amanda-coelho,juliana-camargo,flavia-caires,paola-gobbi,vinicius-braz}}</div>
+<p style="margin-top:36px"><a class="liga" href="{{r}}equipe/">Conhecer toda a equipe</a></p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Um lugar para a criança querer voltar</h2><p>Recepção com montanhas e casinha, consultórios temáticos e espaço para amamentar, conforme a unidade.</p></div>
+{{galeria}}
+<p style="margin-top:20px"><a class="liga" href="{{r}}estrutura-e-espaco/">Ver estrutura e tecnologia</a></p>
+</div></section>
+
+<section class="sec sec-lilas"><div class="wrap duo">
+<div class="heroi-tx"><h2>Family Tree Studio: odontologia para adultos</h2><p>A mesma confiança, em um atendimento pensado para adultos. Clínica geral, estética, cirurgias, reabilitação oral e Invisalign, com planejamento individual.</p><p><a class="liga" href="{{r}}family-tree-studio/">Conhecer a Studio</a></p></div>
+<img class="foto" src="{{r}}assets/img/studio-adulto.webp" width="561" height="416" loading="lazy" alt="Paciente adulta em atendimento odontológico">
+</div></section>
+
+<section class="sec sec-menta"><div class="wrap">
+<div class="cab"><h2>O que as famílias contam</h2><p>Avaliações públicas, como foram escritas.</p></div>
+{{depoimentos}}
+</div></section>
+
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><h2>Duas unidades em São Paulo</h2></div>
+{{unidades}}
+<div style="margin-top:28px">{{particular}}</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Para entender e decidir com calma</h2></div>
+<div class="arts">{{artigos:3}}</div>
+<p style="margin-top:32px"><a class="liga" href="{{r}}blog/">Central de conhecimento</a></p>
+</div></section>
+
+<section class="sec sec-menta"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+? Com que idade devo levar meu filho ao dentista?
+! Até o primeiro aniversário ou no nascimento do primeiro dente. Também atendemos recém-nascidos quando há dúvidas sobre freio lingual, amamentação ou qualquer alteração na boca.
+? A Family Tree atende convênio?
+! Não somos credenciados a convênios. O atendimento é particular, e emitimos nota fiscal e documentação para você solicitar reembolso, conforme as condições do seu plano.
+? Vocês atendem crianças com autismo?
+! Sim. Temos profissionais com experiência em manejo comportamental e adaptação de crianças com TEA, e o atendimento é planejado com a família.
+? Quanto tempo dura a primeira consulta?
+! A consulta completa pode durar cerca de 90 minutos, conforme o profissional e a necessidade da criança.
+? Onde ficam as unidades?
+! Na Av. Brigadeiro Faria Lima, 1572, conjunto 1619, no Jardim Paulistano, e na Rua Pedro de Toledo, 980, conjunto 124, na Vila Clementino, perto do metrô Hospital São Paulo.
+
+=== sobre
+tipo: html
+marca: odonto
+nome: Sobre a Family Tree
+title: Sobre a Family Tree Odontologia | Clínica particular em São Paulo
+desc: Conheça a Family Tree, clínica odontológica particular em São Paulo com duas marcas: Family Tree Odontopediatria e Family Tree Studio.
+wa: Olá! Gostaria de conhecer a Family Tree.
+---
+{{topo:Uma clínica que cresce com a sua família|Desde o primeiro atendimento, trabalhamos para que cuidar da boca seja parte da vida da família.|colagem-clinica.webp|Ambientes da clínica Family Tree}}
+<section class="sec"><div class="wrap corpo"><div class="prosa">
+<p class="dest">A Family Tree é uma clínica odontológica particular em São Paulo, especializada em odontopediatria e com atendimento para adultos. Tem unidades na Faria Lima e na Vila Clementino e já atendeu mais de 4.300 pacientes.</p>
+<h2>O que nos guia</h2><p>Uma consulta odontológica pode ser algo totalmente novo para uma criança. Por isso o cuidado começa antes do exame: no acolhimento, na conversa e no tempo reservado a cada família.</p>
+<p>Trabalhamos com consultas completas, profissionais de diferentes especialidades e decisões clínicas explicadas com clareza.</p>
+<h2>Duas marcas, uma família</h2><ul><li><strong>Family Tree Odontopediatria:</strong> bebês, crianças e adolescentes.</li><li><strong>Family Tree Studio:</strong> saúde, prevenção, estética e reabilitação para adultos.</li></ul>
+<h2>Quem está à frente</h2><p>A Dra. Fernanda Abreu, odontopediatra (CROSP 116020), é a responsável técnica. A gestão é conduzida por Fernando Ferrucci, administrador com MBA em Gestão Empresarial pela FGV.</p>
+</div>{{lado}}</div></section>
+
+=== odontopediatria
+tipo: html
+marca: odonto
+nome: Odontopediatria
+title: Odontopediatra em São Paulo | Family Tree Odontopediatria
+desc: Odontopediatria particular em São Paulo para bebês, crianças e adolescentes: prevenção, freio lingual, TEA, sedação, canal, trauma e ortodontia.
+wa: Olá! Gostaria de agendar uma consulta com odontopediatra.
+---
+{{topo:Odontopediatra em São Paulo|Cuidado especializado para bebês, crianças e adolescentes, com abordagem conservadora e preventiva.|odontopediatria.webp|Três crianças sorrindo}}
+<section class="sec"><div class="wrap">
+<div class="prosa" style="margin-bottom:48px"><p class="dest">Odontopediatra é o dentista especializado em crianças. Na Family Tree, avaliamos o desenvolvimento de cada uma antes de definir o tratamento, dos primeiros dias de vida à adolescência, em duas unidades: <a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a>.</p></div>
+<div class="cab"><h2>Começar e prevenir</h2></div><div class="grade">{{grade:primeira-consulta-infantil,prevencao-e-limpeza-infantil,odontologia-para-bebes}}</div>
+<div class="cab" style="margin-top:64px"><h2>Gestação, amamentação e freio lingual</h2></div><div class="grade">{{grade:avaliacao-freio-lingual,frenectomia-a-laser,amamentacao,pre-natal-odontologico}}</div>
+<div class="cab" style="margin-top:64px"><h2>Adaptação e necessidades específicas</h2></div><div class="grade">{{grade:dentista-infantil-com-medo,dentista-para-autismo,sedacao-infantil}}</div>
+<div class="cab" style="margin-top:64px"><h2>Tratamentos e urgências</h2></div><div class="grade">{{grade:tratamento-de-caries-infantil,canal-em-dente-de-leite,extracao-dente-de-leite,traumatismo-dentario-infantil}}</div>
+<div class="cab" style="margin-top:64px"><h2>Crescimento e mordida</h2></div><div class="grade">{{grade:ortopedia-funcional-dos-maxilares,ortodontia-infantil,invisalign}}</div>
+<div style="margin-top:64px">{{particular}}</div>
+</div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+? Qual a diferença entre dentista e odontopediatra?
+! Todo odontopediatra é cirurgião-dentista. Ele se dedica ao desenvolvimento, ao comportamento e às doenças bucais da infância e da adolescência.
+? Até que idade o odontopediatra atende?
+! Em geral, do nascimento até o fim da adolescência. Depois, o paciente pode seguir na Family Tree Studio.
+
+=== family-tree-studio
+tipo: html
+marca: studio
+nome: Family Tree Studio
+title: Family Tree Studio | Dentista para adultos em São Paulo
+desc: Family Tree Studio: odontologia particular para adultos em São Paulo, com clínica geral, estética, cirurgia, reabilitação oral e Invisalign.
+wa: Olá! Gostaria de agendar uma avaliação na Family Tree Studio.
+---
+{{topo:Odontologia para adultos, com planejamento e precisão|Saúde, estética e função em um atendimento particular, objetivo e personalizado.|studio-adulto.webp|Paciente adulta em atendimento}}
+<section class="sec"><div class="wrap">
+<div class="prosa" style="margin-bottom:48px"><p class="dest">A Family Tree Studio é a marca de odontologia para adultos da Family Tree, em São Paulo. Reúne clínica geral, prevenção, estética, cirurgia, reabilitação oral e Invisalign, com escaneamento intraoral iTero.</p></div>
+<div class="grade">{{grade:studio/clinica-geral,studio/prevencao-e-limpeza,studio/odontologia-estetica,studio/cirurgias-odontologicas,studio/reabilitacao-oral,invisalign}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Profissionais</h2></div><div class="equipe">{{equipe:vinicius-braz,cybele-goncalves,flavia-caires,juliana-camargo}}</div></div></section>
+<section class="sec"><div class="wrap">{{particular}}<div class="cab" style="margin-top:56px"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+? Preciso ter filhos atendidos na clínica?
+! Não. A Studio recebe qualquer paciente adulto.
+? Como é a primeira avaliação?
+! Conversa sobre sua queixa e histórico, exame completo e um plano por prioridades, com alternativas.
+
+=== equipe
+tipo: html
+marca: odonto
+nome: Nossa equipe
+title: Equipe de odontopediatras e dentistas | Family Tree
+desc: Conheça os odontopediatras, ortodontistas e dentistas da Family Tree em São Paulo, com formação, CRO e áreas de atuação.
+wa: Olá! Gostaria de ajuda para escolher o profissional mais adequado.
+---
+{{topo:Uma equipe inteira apaixonada pela odontologia|Profissionais de diferentes especialidades, direcionados à idade e à necessidade de cada paciente.|consulta-08.webp|Equipe da Family Tree}}
+<section class="sec"><div class="wrap">
+<div class="filtros" role="group" aria-label="Filtrar por área"><button class="chip" data-filtro="*" aria-pressed="true">Todos</button><button class="chip" data-filtro="bebes" aria-pressed="false">Bebês</button><button class="chip" data-filtro="odontopediatria" aria-pressed="false">Crianças</button><button class="chip" data-filtro="tea" aria-pressed="false">TEA</button><button class="chip" data-filtro="freio" aria-pressed="false">Freio lingual</button><button class="chip" data-filtro="endo" aria-pressed="false">Canal</button><button class="chip" data-filtro="orto" aria-pressed="false">Ortodontia e ortopedia</button><button class="chip" data-filtro="adultos" aria-pressed="false">Adultos</button></div>
+<div class="equipe">{{equipe:*}}</div></div></section>
+
+=== unidades
+tipo: html
+marca: odonto
+nome: Unidades
+title: Unidades Faria Lima e Vila Clementino | Family Tree
+desc: Endereços da Family Tree Odontologia em São Paulo: Faria Lima (Jardim Paulistano) e Vila Clementino (próximo ao metrô Hospital São Paulo).
+wa: Olá! Gostaria de agendar uma consulta e saber qual unidade é melhor para mim.
+---
+{{topo:Duas unidades em São Paulo|Escolha a mais conveniente para a sua família. A agenda varia por profissional.|recepcao-balcao.webp|Recepção da Family Tree}}
+<section class="sec"><div class="wrap">{{unidades}}</div></section>
+
+=== estrutura-e-espaco
+tipo: html
+marca: odonto
+nome: Estrutura e espaço
+title: Estrutura e espaço da clínica | Family Tree Odontologia
+desc: Recepção lúdica, consultórios temáticos, sala de amamentação, esterilização, laser, raio-x digital e scanner iTero na Family Tree.
+wa: Olá! Gostaria de conhecer a estrutura da Family Tree.
+---
+{{topo:Estrutura e espaço|Cada ambiente foi pensado para a criança se sentir à vontade e para a família ter conforto. Os recursos podem variar conforme a unidade.|videogame-casinha.webp|Casinha infantil com videogame}}
+<section class="sec"><div class="wrap"><div class="cab"><h2>Recepção e consultórios</h2><p>Brinquedoteca, videogame e espaço de leitura na chegada. Nos consultórios, cada sala tem uma temática.</p></div>
+<div class="mosaico">{{figs:recepcao-sofa.webp|Recepção;recepcao-balcao.webp|Balcão de atendimento;recepcao-montanhas.webp|Cantinho das montanhas;casinha-infantil.webp|Casinha;brinquedos-recepcao.webp|Brinquedos;espaco-ludico-arvore.webp|Espaço da árvore;consultorio-safari.webp|Consultório safári;consultorio-arvore.webp|Consultório da árvore;brinquedos-dentista.webp|Kit de brincar de dentista;sala-amamentacao.webp|Sala de amamentação}}</div></div></section>
+<section class="sec sec-menta"><div class="wrap"><div class="cab"><h2>Tecnologia</h2></div><div class="grade">
+<div class="serv"><h3>Laser de alta potência</h3><p>Usado em procedimentos cirúrgicos, como a frenectomia lingual.</p></div>
+<div class="serv"><h3>Laser de baixa potência</h3><p>Apoio à analgesia e à cicatrização em situações como aftas, herpes e pós-operatório, quando indicado.</p></div>
+<div class="serv"><h3>Scanner intraoral iTero</h3><p>Registro digital da boca para ortodontia e Invisalign.</p></div>
+<div class="serv"><h3>Raio-x portátil e sensor digital</h3><p>Radiografias digitais, feitas somente quando há indicação.</p></div>
+<div class="serv"><h3>Câmera intraoral</h3><p>Mostra à família, em imagem, o que o dentista está vendo.</p></div>
+<div class="serv"><h3>Óxido nitroso</h3><p>Recurso de sedação consciente para casos selecionados.</p></div></div>
+<div class="mosaico" style="margin-top:40px">{{figs:laser.webp|Laser;raio-x-portatil.webp|Raio-x portátil;sensor-digital.webp|Sensor digital;camera-intraoral.webp|Câmera intraoral}}</div></div></section>
+<section class="sec"><div class="wrap duo"><div class="heroi-tx"><h2>Biossegurança</h2><p>No expurgo, realizamos a desinfecção e o controle biológico do material. Em uma área separada, os materiais limpos são embalados e esterilizados.</p></div><img class="foto" src="{{r}}assets/img/esterilizacao.webp" width="365" height="457" loading="lazy" alt="Profissional na sala de esterilização"></div></section>
+
+=== blog
+tipo: html
+marca: odonto
+nome: Central de conhecimento
+title: Central de conhecimento em odontopediatria | Family Tree
+desc: Respostas claras para dúvidas de pais sobre bebês, língua presa, autismo, medo de dentista, cárie, canal e traumas dentários.
+wa: Olá! Estou lendo os artigos do site e gostaria de tirar uma dúvida.
+---
+{{topo:Central de conhecimento|Respostas para dúvidas reais das famílias, com revisão dos profissionais da clínica.}}
+<section class="sec"><div class="wrap"><p style="margin-bottom:36px"><label for="q" class="reg">Pesquisar artigos</label><input id="q" class="pesq" type="search" placeholder="Ex.: língua presa, medo, canal" data-pesq=".art"></p>
+<div class="arts">{{artigos:99}}</div><p data-vazio hidden>Nenhum artigo com essas palavras. Pergunte para a equipe pelo WhatsApp.</p></div></section>
+
+=== perguntas-frequentes
+tipo: html
+marca: odonto
+nome: Perguntas frequentes
+title: Perguntas frequentes sobre odontopediatria | Family Tree
+desc: Dúvidas sobre primeira consulta, freio lingual, TEA, sedação, cárie, trauma, aparelho, Invisalign e reembolso na Family Tree.
+wa: Olá! Tenho uma dúvida sobre o atendimento da Family Tree.
+---
+{{topo:Perguntas frequentes|Procure por uma palavra ou navegue pelos temas.}}
+<section class="sec"><div class="wrap"><p style="margin-bottom:36px"><label for="q" class="reg">Pesquisar perguntas</label><input id="q" class="pesq" type="search" placeholder="Ex.: reembolso, sedação, chupeta" data-pesq=".faq details"></p>
+<div data-grupo><div class="cab" style="margin-bottom:20px"><h2>Atendimento</h2></div>{{faq}}</div>
+{{faqtodas}}<p data-vazio hidden style="margin-top:24px">Nenhuma pergunta com essas palavras. Fale com a equipe pelo WhatsApp.</p></div></section>
+? A Family Tree atende convênio?
+! Não somos credenciados. O atendimento é particular, com nota fiscal e documentação para solicitar reembolso, conforme as condições do seu plano.
+? Quais são as formas de pagamento?
+! Fale com a equipe pelo WhatsApp: informamos valores e formas de pagamento de acordo com o atendimento que você procura.
+? Vocês oferecem consulta online?
+! Sim, para orientações iniciais. Ela não substitui o exame presencial quando ele é necessário.
+
+=== atendimento-particular
+tipo: html
+marca: odonto
+nome: Atendimento particular e reembolso
+title: Atendimento particular e reembolso odontológico | Family Tree
+desc: Entenda como funciona o atendimento particular da Family Tree e como solicitar reembolso ao seu plano odontológico ou de saúde.
+wa: Olá! Gostaria de informações sobre atendimento particular e reembolso.
+---
+{{topo:Atendimento particular e reembolso|Tempo adequado, profissional certo e plano individual para cada paciente.}}
+<section class="sec"><div class="wrap corpo"><div class="prosa">
+<p class="dest">A Family Tree atende exclusivamente de forma particular e não é credenciada a convênios. Emitimos nota fiscal e a documentação pertinente para que você solicite reembolso, se o seu plano oferecer essa possibilidade.</p>
+<h2>Por que particular</h2><p>Nesse modelo, a duração da consulta, a escolha do profissional e o planejamento seguem a necessidade clínica do paciente. Para uma criança em adaptação, esse tempo faz diferença.</p>
+<h2>Como pedir reembolso</h2><ol><li><strong>Antes da consulta,</strong> pergunte ao plano se há reembolso para livre escolha, os limites e os documentos exigidos.</li><li><strong>Na consulta,</strong> avise a recepção que vai solicitar.</li><li><strong>Depois,</strong> envie ao plano a nota fiscal e os documentos. A decisão e o prazo são do plano.</li></ol>
+<h2>Valores</h2><p>Nossa equipe informa os valores pelo WhatsApp, com transparência, depois de entender a idade do paciente e o que vocês procuram.</p>
+</div>{{lado}}</div></section>
+
+=== contato
+tipo: html
+marca: odonto
+nome: Agendamento e contato
+title: Agende uma consulta | Family Tree Odontologia
+desc: Agende sua consulta na Family Tree pelo WhatsApp (11) 97575-8205. Unidades Faria Lima e Vila Clementino, em São Paulo.
+wa: Olá! Gostaria de agendar uma consulta na Family Tree.
+---
+{{topo:Agende uma consulta|Conte o básico e continue a conversa com a nossa equipe no WhatsApp.}}
+<section class="sec"><div class="wrap duo" style="align-items:start">
+<form class="form" data-form novalidate>
+<label for="f-nome">Seu nome<input id="f-nome" name="nome" autocomplete="name"></label>
+<label for="f-idade">Idade do paciente<input id="f-idade" name="idade" placeholder="Ex.: 3 anos, 2 meses"></label>
+<label for="f-as">O que você procura?<select id="f-as" name="assunto"><option>Primeira consulta odontopediátrica</option><option>Prevenção e limpeza</option><option>Avaliação do freio lingual</option><option>Atendimento de criança com TEA</option><option>Criança com medo</option><option>Dor, cárie ou canal</option><option>Traumatismo dentário</option><option>Ortodontia ou Invisalign</option><option>Atendimento para adultos</option><option>Outro assunto</option></select></label>
+<label for="f-un">Unidade<select id="f-un" name="unidade"><option>Sem preferência</option><option>Faria Lima</option><option>Vila Clementino</option></select></label>
+<label for="f-msg">Quer contar mais alguma coisa? (opcional)<textarea id="f-msg" name="msg" rows="3"></textarea></label>
+<p class="err" role="alert" hidden></p>
+<button class="btn" type="submit"><span>{{ico-wa}} Continuar no WhatsApp</span><i>{{ico-seta}}</i></button>
+<p class="reg">O site não armazena estes dados. Eles preenchem a mensagem que você envia pelo WhatsApp. Veja a <a href="{{r}}politica-de-privacidade/">política de privacidade</a>.</p></form>
+<div class="heroi-tx"><h2>Contato direto</h2><dl class="dados"><div><dt>WhatsApp e telefone</dt><dd>(11) 97575-8205</dd></div><div><dt>E-mail Faria Lima</dt><dd>familytreeodonto@gmail.com</dd></div><div><dt>E-mail Vila Clementino</dt><dd>familytreeodontovc@gmail.com</dd></div></dl><p>Se a criança bateu o dente, veja primeiro <a href="{{r}}traumatismo-dentario-infantil/">o que fazer agora</a>.</p>{{particular}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Unidades</h2></div>{{unidades}}</div></section>
+
+=== politica-de-privacidade
+tipo: html
+marca: odonto
+nome: Política de privacidade
+title: Política de privacidade | Family Tree Odontologia
+desc: Como a Family Tree Odontologia trata dados pessoais neste site, conforme a LGPD.
+wa: Olá! Tenho uma dúvida sobre privacidade.
+---
+{{topo:Política de privacidade|Minuta para revisão jurídica antes da publicação.}}
+<section class="sec"><div class="wrap"><div class="prosa">
+<h2>Quais dados tratamos</h2><p>Este site não possui cadastro. O formulário de contato monta uma mensagem no seu aparelho, que só é enviada se você confirmar no WhatsApp. Com o seu consentimento, usamos cookies de medição para entender visitas e cliques.</p>
+<h2>Dados de crianças e de saúde</h2><p>Informações de saúde são dados sensíveis. Evite enviar exames ou detalhes clínicos além do necessário para o agendamento. O tratamento de dados de crianças ocorre no melhor interesse delas, com participação dos responsáveis.</p>
+<h2>Para que usamos</h2><ul><li>Responder contatos e agendar consultas.</li><li>Cumprir obrigações legais e de prontuário.</li><li>Medir o desempenho do site, com consentimento.</li></ul>
+<h2>Com quem compartilhamos</h2><p>Com fornecedores que apoiam a operação, como WhatsApp e o sistema de relacionamento com pacientes, na medida necessária.</p>
+<h2>Seus direitos</h2><p>Você pode pedir acesso, correção ou exclusão de dados, além de revogar consentimentos, pelo WhatsApp (11) 97575-8205 ou pelo e-mail familytreeodonto@gmail.com.</p>
+</div></div></section>
+
+=== 404
+tipo: html
+marca: odonto
+nome: Página não encontrada
+title: Página não encontrada | Family Tree
+desc: Página não encontrada.
+wa: Olá! Estou no site e preciso de ajuda.
+---
+{{topo:Esta página não está mais aqui|O endereço pode ter mudado. Veja os cuidados mais procurados ou fale com a equipe.}}
+<section class="sec"><div class="wrap"><div class="grade">{{grade:primeira-consulta-infantil,frenectomia-a-laser,dentista-para-autismo}}</div></div></section>

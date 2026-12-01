@@ -1,0 +1,179 @@
+=== studio/clinica-geral
+tipo: servico
+marca: studio
+nome: Clínica geral
+resumo: Diagnóstico completo, restaurações e um plano de tratamento claro.
+title: Dentista clínico geral em São Paulo | Family Tree Studio
+desc: Avaliação odontológica para adultos em São Paulo: diagnóstico, restaurações, bruxismo e planejamento individual na Family Tree Studio.
+h1: Clínica geral para adultos
+lead: Um diagnóstico cuidadoso e um plano que você entende antes de decidir.
+img: studio-adulto.webp|Paciente adulta em avaliação odontológica
+wa: Olá! Gostaria de agendar uma avaliação na Family Tree Studio.
+equipe: vinicius-braz
+rel: studio/prevencao-e-limpeza, studio/reabilitacao-oral, studio/odontologia-estetica
+---
+> A avaliação da Family Tree Studio examina dentes, gengiva, mordida, restaurações e mucosas, e termina com um plano de tratamento por prioridades. O atendimento é particular e individual.
+
+## O que avaliamos e tratamos
+- Cáries e restaurações antigas.
+- Sensibilidade e desgaste.
+- Sinais de bruxismo e apertamento.
+- Saúde gengival.
+- Necessidade de canal, prótese ou cirurgia.
+- Protetores bucais para esporte.
+
+## Do exame ao plano
+1. **Conversa.** Queixa, histórico de saúde e expectativas.
+2. **Exame completo.** Com câmera intraoral e exames de imagem quando indicados.
+3. **Plano por etapas.** O que é urgente, o que é recomendado e o que é opcional, com alternativas.
+
+? Preciso de radiografia na primeira consulta?
+! Somente se o exame indicar necessidade.
+? Posso ser atendido enquanto meu filho se consulta?
+! Muitas famílias combinam horários. Consulte a agenda pelo WhatsApp.
+
+=== studio/prevencao-e-limpeza
+tipo: servico
+marca: studio
+nome: Prevenção e limpeza
+resumo: Profilaxia e cuidado gengival com periodicidade individual.
+title: Limpeza dental e prevenção em São Paulo | Family Tree Studio
+desc: Limpeza dental profissional e prevenção para adultos em São Paulo, com avaliação gengival e orientação individual na Family Tree Studio.
+h1: Prevenção e limpeza para adultos
+lead: Manter a gengiva saudável é a base de qualquer tratamento.
+img: camera-intraoral.webp|Câmera intraoral
+wa: Olá! Gostaria de agendar prevenção e limpeza na Family Tree Studio.
+equipe: vinicius-braz
+rel: studio/clinica-geral, studio/odontologia-estetica, invisalign
+---
+> A limpeza profissional remove placa e tártaro que a escovação não alcança e permite identificar cedo inflamações gengivais e cáries. O intervalo mais comum é de seis meses, ajustado ao seu risco.
+
+## A consulta inclui
+- Avaliação de dentes, gengiva e restaurações.
+- Remoção de placa e cálculo.
+- Polimento e, quando indicado, flúor.
+- Orientação de higiene para a sua rotina, com aparelho, implante ou prótese.
+
+? Sangramento na gengiva é normal?
+! Não. Costuma ser sinal de inflamação e deve ser avaliado.
+? Limpeza clareia os dentes?
+! Ela remove manchas superficiais. Mudar a cor do dente depende de clareamento, com indicação.
+
+=== studio/odontologia-estetica
+tipo: servico
+marca: studio
+nome: Odontologia estética
+resumo: Clareamento, resinas e cerâmicas com planejamento e conservação do dente.
+title: Odontologia estética em São Paulo | Family Tree Studio
+desc: Odontologia estética em São Paulo: clareamento, restaurações estéticas, facetas e gengivoplastia com planejamento individual na Family Tree Studio.
+h1: Odontologia estética
+lead: Proporção, função e naturalidade, com o mínimo de desgaste possível.
+img: studio-clareamento-foto.webp|Paciente com óculos de proteção durante procedimento com luz
+wa: Olá! Gostaria de agendar uma avaliação de odontologia estética.
+equipe: cybele-goncalves, vinicius-braz
+rel: invisalign, studio/reabilitacao-oral, studio/clinica-geral
+---
+> A odontologia estética planeja cor, forma e proporção do sorriso considerando saúde gengival e mordida. O plano pode incluir clareamento, resinas, cerâmicas, gengivoplastia ou alinhamento. O resultado varia de pessoa para pessoa.
+
+## Possibilidades
+- Clareamento dental.
+- Restaurações estéticas em resina.
+- Facetas e restaurações em cerâmica.
+- Gengivoplastia.
+
+## Primeiro a saúde
+Cáries, inflamação gengival e apertamento devem ser tratados antes. Quando alinhar os dentes permite conservar mais estrutura, essa opção é apresentada.
+
+? Clareamento causa sensibilidade?
+! Pode causar, em geral temporária. A avaliação identifica riscos e ajusta o protocolo.
+? Faceta é sempre necessária?
+! Não. Muitas queixas se resolvem com alinhamento, clareamento ou resinas pontuais.
+
+=== studio/cirurgias-odontologicas
+tipo: servico
+marca: studio
+nome: Cirurgias odontológicas
+resumo: Extrações, sisos, implantes e cirurgias gengivais com planejamento.
+title: Cirurgia odontológica em São Paulo | Family Tree Studio
+desc: Cirurgias odontológicas em São Paulo: extrações, dente do siso, implantes e cirurgia gengival com avaliação individual na Family Tree Studio.
+h1: Cirurgias odontológicas
+lead: Planejamento, orientação por escrito e acompanhamento até a alta.
+img: laser-alta-potencia.webp|Equipamento de laser odontológico
+wa: Olá! Gostaria de agendar uma avaliação para cirurgia odontológica.
+equipe: cybele-goncalves
+rel: studio/reabilitacao-oral, studio/clinica-geral, studio/odontologia-estetica
+---
+> Realizamos cirurgias orais em adultos, como extrações, remoção de sisos, implantes e cirurgias gengivais, conforme avaliação clínica e exames de imagem.
+
+## Como planejamos
+1. **Avaliação.** Saúde geral, medicamentos e exames.
+2. **Conversa sobre riscos e alternativas.** Inclusive não operar.
+3. **Cirurgia.** Com anestesia e recursos de conforto quando indicados.
+4. **Pós-operatório.** Orientações, contato da equipe e retornos.
+
+? Todo siso precisa ser removido?
+! Não. A decisão depende de posição, sintomas, higiene e risco para os dentes vizinhos.
+? Como é a recuperação?
+! Varia com a cirurgia. Você recebe orientações específicas antes do procedimento.
+
+=== studio/reabilitacao-oral
+tipo: servico
+marca: studio
+nome: Reabilitação oral
+resumo: Implantes, próteses e restaurações para recuperar função e estética.
+title: Reabilitação oral em São Paulo | Family Tree Studio
+desc: Reabilitação oral em São Paulo com planejamento de implantes, próteses e restaurações para recuperar mastigação e estética.
+h1: Reabilitação oral
+lead: Recuperar conforto para mastigar e segurança para sorrir, com um plano por etapas.
+img: studio-adulto.webp|Paciente adulta em consulta odontológica
+wa: Olá! Gostaria de agendar uma avaliação de reabilitação oral.
+equipe: vinicius-braz, cybele-goncalves
+rel: studio/cirurgias-odontologicas, studio/odontologia-estetica, studio/clinica-geral
+---
+> Reabilitação oral é o conjunto de tratamentos que devolve função e estética quando há dentes perdidos, muito desgastados ou fraturados. Pode combinar implantes, próteses, restaurações, canal e ortodontia.
+
+## Quando considerar
+- Ausência de um ou mais dentes.
+- Desgaste por apertamento.
+- Próteses que machucam ou estão instáveis.
+- Restaurações extensas e fraturas repetidas.
+
+## Um plano em fases
+Estabilizamos primeiro dor e infecção. Depois definimos a mordida e a ordem dos tratamentos. Você conhece as alternativas, os prazos estimados e o que cada etapa busca.
+
+? Implante é a única opção para repor dente?
+! Não. Próteses fixas e removíveis podem ser indicadas. Cada opção tem vantagens e limites.
+? Quanto tempo leva?
+! Depende da quantidade de etapas e da cicatrização. O plano apresenta uma estimativa.
+
+=== invisalign
+tipo: servico
+marca: studio
+nome: Invisalign
+resumo: Alinhadores transparentes com escaneamento iTero e acompanhamento ortodôntico.
+title: Invisalign em São Paulo | Family Tree Studio
+desc: Invisalign em São Paulo para adultos e adolescentes, com escaneamento intraoral iTero e acompanhamento ortodôntico. Faria Lima e Vila Clementino.
+h1: Invisalign em São Paulo
+lead: Alinhadores transparentes e removíveis, com planejamento digital e acompanhamento ortodôntico.
+img: ortodontia-adolescente.webp|Adolescente sorrindo em avaliação ortodôntica
+wa: Olá! Gostaria de informações sobre o tratamento com Invisalign.
+equipe: flavia-caires, juliana-camargo
+rel: ortodontia-infantil, studio/odontologia-estetica, studio/prevencao-e-limpeza
+---
+> Invisalign é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
+
+## Como funciona
+1. **Avaliação.** Dentes, mordida, gengiva e objetivos.
+2. **Escaneamento iTero.** Registro digital da boca, sem moldagem com massa na maioria dos casos.
+3. **Planejamento.** A ortodontista define a sequência de movimentos.
+4. **Alinhadores e retornos.** Acompanhamento até a contenção.
+
+## Para quem
+Adultos e adolescentes com diferentes problemas de alinhamento e mordida. Alguns casos são mais previsíveis com aparelho fixo, e isso é dito com clareza na avaliação.
+
+? Quanto tempo dura o tratamento?
+! Varia com a complexidade e o tempo de uso. A estimativa é apresentada depois do planejamento.
+? Dói usar alinhadores?
+! É comum sentir pressão nos primeiros dias de cada troca.
+? Preciso usar contenção depois?
+! Sim. A contenção ajuda a manter a posição dos dentes.

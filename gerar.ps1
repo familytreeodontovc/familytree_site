@@ -1,0 +1,268 @@
+﻿# Gera todas as páginas HTML a partir dos textos em \conteudo.
+# Uso: clique direito > Executar com o PowerShell  (ou: powershell -ExecutionPolicy Bypass -File gerar.ps1)
+$ErrorActionPreference = 'Stop'
+$BASE = 'https://www.familytreeodontologia.com.br/'
+$GTM = ''          # ao publicar, preencha com o ID do Google Tag Manager (ex.: GTM-XXXXXXX)
+$FONE = '5511975758205'
+$OUT = "$PSScriptRoot\site"
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+$hoje = Get-Date -Format 'yyyy-MM-dd'
+Add-Type -AssemblyName System.Web
+
+# ---------- leitura dos textos ----------
+$P = [ordered]@{}
+foreach ($arq in Get-ChildItem "$PSScriptRoot\conteudo\*.txt" | Sort-Object Name) {
+  $txt = [IO.File]::ReadAllText($arq.FullName, [Text.Encoding]::UTF8).Replace("`r", '')
+  foreach ($bloco in [regex]::Split($txt, '(?m)^=== ') | Where-Object { $_.Trim() }) {
+    $pt = [regex]::Split($bloco, '(?m)^---\s*$', [Text.RegularExpressions.RegexOptions]::Multiline)
+    $lin = $pt[0].Trim() -split "`n"
+    $o = @{ slug = $lin[0].Trim(); marca = 'odonto' }
+    foreach ($l in $lin[1..($lin.Count - 1)]) { $k, $v = $l -split ':', 2; $o[$k.Trim()] = "$v".Trim() }
+    $faq = New-Object System.Collections.ArrayList; $corpo = New-Object System.Collections.ArrayList; $q = $null
+    foreach ($l in "$($pt[1])" -split "`n") {
+      if ($l -match '^\? (.+)') { $q = $Matches[1] }
+      elseif ($l -match '^! (.+)') { [void]$faq.Add(@($q, $Matches[1])) }
+      else { [void]$corpo.Add($l) }
+    }
+    $o.corpo = ($corpo -join "`n").Trim(); $o.faq = $faq
+    $P[$o.slug] = $o
+  }
+}
+
+# ---------- utilidades ----------
+function Esc($s) { [System.Web.HttpUtility]::HtmlEncode("$s") }
+function Lista($s) { "$s" -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ } }
+function Url($slug) { if ($slug -eq 'home') { $BASE } else { "$BASE$slug/" } }
+function WaUrl($m) { "https://wa.me/$FONE`?text=" + [Uri]::EscapeDataString($m) }
+$IWA = '<svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.060L2 22l5.080-1.330A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.180-1.150l-.3-.18-3.010.79.8-2.940-.19-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.15.17-.29.19-.53.07a6.740 6.740 0 0 1-3.370-2.940c-.25-.44.25-.41.73-1.360.08-.17.04-.3-.02-.43-.06-.12-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.43.06-.66.3-.22.25-.86.84-.86 2.060 0 1.210.89 2.390 1.010 2.550.12.17 1.750 2.670 4.240 3.740 1.570.68 2.190.74 2.980.62.48-.07 1.460-.6 1.670-1.170.2-.58.2-1.070.14-1.180-.06-.1-.23-.16-.47-.29Z"/></svg>'
+$ISETA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>'
+$ICHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>'
+$IPESSOA = '<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="6" r="4" fill="currentColor"/><path d="M3 11c1 5 4.500 7 8 7s7-2 8-7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>'
+function Btn($t, $m, $cls = '', $loc = 'conteudo', $un = '') { "<a class='btn $cls' href='$(WaUrl $m)' target='_blank' rel='noopener' data-local='$loc' data-unidade='$un'><span>$IWA $(Esc $t)</span><i>$ISETA</i></a>" }
+$dim = @{}
+function Img($arq, $alt, $r, $extra = 'loading="lazy"') {
+  if (-not (Test-Path "$OUT\assets\img\$arq")) { throw "Imagem ausente: $arq" }
+  "<img src='${r}assets/img/$arq' alt='$(Esc $alt)' $extra>"
+}
+function Inline($s, $r) {
+  $s = [regex]::Replace($s, '\*\*(.+?)\*\*', '<strong>$1</strong>')
+  [regex]::Replace($s, '\[([^\]]+)\]\(([^)]+)\)', { param($m) if (-not $P.Contains($m.Groups[2].Value)) { throw "Link inexistente: $($m.Value)" }; "<a href='$r$($m.Groups[2].Value)/'>$($m.Groups[1].Value)</a>" })
+}
+function Texto-Html($txt, $r) {
+  $h = New-Object System.Text.StringBuilder; $ab = ''
+  foreach ($l in $txt -split "`n") {
+    $t = if ($l -match '^- ') { 'ul' } elseif ($l -match '^\d+\. ') { 'ol' } else { '' }
+    if ($ab -and $t -ne $ab) { [void]$h.Append("</$ab>"); $ab = '' }
+    if ($t -and -not $ab) { [void]$h.Append("<$t>"); $ab = $t }
+    if ($t) { [void]$h.Append('<li>' + (Inline ($l -replace '^(- |\d+\. )', '') $r) + "</li>") }
+    elseif ($l -match '^## (.+)') { [void]$h.Append("<h2>$(Inline $Matches[1] $r)</h2>") }
+    elseif ($l -match '^> (.+)') { [void]$h.Append("<p class='dest'>$(Inline $Matches[1] $r)</p>") }
+    elseif ($l.Trim()) { [void]$h.Append("<p>$(Inline $l $r)</p>") }
+    [void]$h.Append("`n")
+  }
+  if ($ab) { [void]$h.Append("</$ab>") }
+  $h.ToString()
+}
+function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (($f | ForEach-Object { "<details><summary>$(Esc $_[0])</summary><div><p>$(Esc $_[1])</p></div></details>" }) -join "`n") + '</div>' }
+function Card($s, $r) { $x = $P[$s]; if (-not $x) { throw "Serviço inexistente: $s" }; "<a class='serv' href='$r$s/'><h3>$(Esc $x.nome) $ISETA</h3><p>$(Esc $x.resumo)</p></a>" }
+function FotoProf($x, $r) { if ($x.foto) { Img $x.foto $x.nome $r } else { "<span class='semfoto'>$(Img 'logo-branco.webp' '' $r)</span>" } }
+function Cro($x) { if ($x.crosp) { "CROSP $($x.crosp)" } else { 'CROSP a confirmar' } }
+function ProfCard($s, $r) { $x = $P["equipe/$s"]; if (-not $x) { throw "Prof: $s" }; "<a class='prof' data-cat='$($x.cat)' href='${r}equipe/$s/'><span class='ft'>$(FotoProf $x $r)</span><h3>$(Esc $x.nome)</h3><span>$(Esc $x.area)</span><span class='reg'>$(Cro $x)</span></a>" }
+function ArtCard($s, $r) { $x = $P[$s]; $c = if ($x.img -match '^blog-') { '' } else { 'class="forma"' }; $i = $x.img -split '\|'; "<a class='art' href='$r$s/'>$(Img $i[0] $i[1] $r "loading='lazy' $c")<small>$(Esc $x.tema)</small><h3>$(Esc $x.nome)</h3><p>$(Esc $x.desc)</p></a>" }
+$servicos = @($P.Values | Where-Object { $_.tipo -eq 'servico' })
+$profs = @($P.Values | Where-Object { $_.tipo -eq 'prof' })
+$arts = @($P.Values | Where-Object { $_.tipo -eq 'artigo' })
+$unids = @($P.Values | Where-Object { $_.tipo -eq 'unidade' })
+
+function Unidades($r) {
+  '<div class="unids">' + (($unids | ForEach-Object {
+    "<article class='unid'><div class='mapa'><button type='button' class='chip' data-mapa='$(Esc $_.mapa)' data-titulo='unidade $(Esc $_.nome)'>Ver no mapa</button></div><div><h3>Unidade $(Esc $_.nome)</h3><p>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</p><p>$(Esc $_.lead)</p>$(Btn "Agendar na $($_.nome)" $_.wa 'btn-p' 'unidade' $_.nome)<p><a class='liga' href='$r$($_.slug)/'>Conhecer a unidade</a></p></div></article>" }) -join '') + '</div>'
+}
+function Particular($r) { "<div class='partic'><p><strong>Atendimento odontológico particular, especializado e personalizado.</strong> Emitimos nota fiscal para solicitação de reembolso, conforme as condições do seu plano.</p><a class='liga' href='${r}atendimento-particular/'>Como funciona</a></div>" }
+function Lado($r, $x) {
+  $eq = Lista $x.equipe | ForEach-Object { $e = $P["equipe/$_"]; $f = if ($e.foto) { Img $e.foto '' $r } else { $IPESSOA }; "<li><a class='mini' href='${r}equipe/$_/'><span>$f</span><div><strong>$(Esc $e.nome)</strong>$(Esc $e.area)</div></a></li>" }
+  $h = "<aside class='lado'><div class='caixa'><h3>Agende uma consulta</h3><p>Conte o que está acontecendo e indicamos o profissional e a unidade.</p>$(Btn 'Quero agendar' $x.wa 'btn-p' 'lateral')</div>"
+  if ($eq) { $h += "<div class='caixa'><h3>Quem cuida</h3><ul>$($eq -join '')</ul></div>" }
+  $h + "<div class='caixa'><h3>Onde</h3><ul>$(($unids | ForEach-Object { "<li><a href='$r$($_.slug)/'>$(Esc $_.nome)</a><br>$(Esc $_.endereco)</li>" }) -join '')</ul></div></aside>"
+}
+$FASES = @(
+  @('Gestação', 'gestante.webp', 'Antes de nascer', 'A saúde bucal da gestante e o preparo para amamentar.', @('Avaliação e limpeza da gestante', 'Conversa sobre amamentação e bicos artificiais', 'Primeiros cuidados com o bebê'), 'pre-natal-odontologico'),
+  @('0 a 6 meses', 'amamentacao.webp', 'Primeiros meses', 'Mesmo sem dentes, a boca do bebê já pode ser avaliada.', @('Freio lingual e amamentação', 'Higiene, chupeta e mamadeira', 'Preparo para os primeiros dentes'), 'odontologia-para-bebes'),
+  @('6 meses a 2 anos', 'sala-amamentacao.webp', 'Primeiros dentes', 'O melhor momento para a primeira consulta de rotina.', @('Escova, pasta e quantidade certa de flúor', 'Introdução alimentar e açúcar', 'Vínculo com o dentista'), 'primeira-consulta-infantil'),
+  @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'dentista-infantil-com-medo'),
+  @('6 a 9 anos', 'ortodontia-5-anos.webp', 'A troca dos dentes', 'Dentes permanentes chegando e a mordida se formando.', @('Avaliação de crescimento e mordida', 'Proteção dos molares permanentes', 'Trauma e cuidados no esporte'), 'ortopedia-funcional-dos-maxilares'),
+  @('10 a 17 anos', 'ortodontia-adolescente.webp', 'Adolescência', 'Mais autonomia e novas necessidades.', @('Aparelhos e alinhadores', 'Higiene com ortodontia', 'Prevenção de cárie e gengivite'), 'ortodontia-infantil'),
+  @('Adultos', 'studio-adulto.webp', 'Family Tree Studio', 'Odontologia para os pais e para quem cresceu aqui.', @('Clínica geral e prevenção', 'Estética e Invisalign', 'Cirurgia e reabilitação'), 'family-tree-studio'))
+function Trilha($x) { $t = @(, @('Início', 'home')); if ($x.tipo -eq 'servico') { $t += , $(if ($x.marca -eq 'studio') { @('Family Tree Studio', 'family-tree-studio') } else { @('Odontopediatria', 'odontopediatria') }) } elseif ($x.tipo -eq 'prof') { $t += , @('Nossa equipe', 'equipe') } elseif ($x.tipo -eq 'unidade') { $t += , @('Unidades', 'unidades') } elseif ($x.tipo -eq 'artigo') { $t += , @('Central de conhecimento', 'blog') }; $t += , @($x.nome, $x.slug); , $t }
+function Migas($x, $r) { $t = Trilha $x; $o = @(); for ($i = 0; $i -lt $t.Count; $i++) { $n = Esc $t[$i][0]; if ($i -eq $t.Count - 1) { $o += "<span aria-current='page'>$n</span>" } else { $h = if ($t[$i][1] -eq 'home') { if ($r) { $r } else { './' } } else { "$r$($t[$i][1])/" }; $o += "<a href='$h'>$n</a><span aria-hidden='true'>/</span>" } }; "<nav class='migas' aria-label='Você está em'>$($o -join '')</nav>" }
+function Topo($x, $r, $h1, $lead, $img, $alt, $btn = $true) {
+  $tag = if ($x.marca -eq 'studio') { '<span class="tag">Family Tree Studio</span>' } else { '' }
+  "<section class='heroi'><div class='wrap heroi-in' $(if(-not $img){'style="grid-template-columns:minmax(0,1fr)"'})><div class='heroi-tx'>$(Migas $x $r)$tag<h1>$(Esc $h1)</h1><p class='lead'>$(Esc $lead)</p>$(if($btn){"<div class='acoes'>$(Btn 'Quero agendar' $x.wa '' 'topo')</div>"})</div>$(if($img){Img $img $alt $r 'fetchpriority="high"'})</div></section>"
+}
+function Menu($r, $x) {
+  $li = { param($ls) ($ls | ForEach-Object { "<li><a href='$r$_/'>$(Esc $P[$_].nome)</a></li>" }) -join '' }
+  $a = { param($s) if ($x.slug -eq $s) { 'class="aqui"' } }
+  @"
+<nav class="nav" id="menu" aria-label="Principal">
+<div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
+<div><h3>Começar e prevenir</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('primeira-consulta-infantil','prevencao-e-limpeza-infantil','odontologia-para-bebes','pre-natal-odontologico'))</ul></div>
+<div><h3>Freio lingual e amamentação</h3><ul>$(& $li @('avaliacao-freio-lingual','frenectomia-a-laser','amamentacao'))</ul></div>
+<div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
+<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','extracao-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil'))</ul></div></div></div></div>
+<div><button aria-expanded="false">Studio adultos $ICHEV</button><div class="drop"><div class="wrap">
+<div><h3>Family Tree Studio</h3><ul><li><a href="${r}family-tree-studio/">Conhecer a Studio</a></li>$(& $li @('studio/clinica-geral','studio/prevencao-e-limpeza'))</ul></div>
+<div><h3>Especialidades</h3><ul>$(& $li @('studio/odontologia-estetica','studio/cirurgias-odontologicas','studio/reabilitacao-oral','invisalign'))</ul></div></div></div></div>
+<div><button aria-expanded="false">A clínica $ICHEV</button><div class="drop"><div class="wrap">
+<div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
+<div><h3>Unidades</h3><ul>$(& $li @('odontopediatra-faria-lima','odontopediatra-vila-clementino'))</ul></div></div></div></div>
+<a href="${r}equipe/" $(& $a 'equipe')>Equipe</a><a href="${r}blog/" $(& $a 'blog')>Conteúdo</a><a href="${r}contato/" $(& $a 'contato')>Contato</a></nav>
+"@
+}
+function Rodape($r) {
+  $li = { param($ls) ($ls | ForEach-Object { "<li><a href='$r$_/'>$(Esc $P[$_].nome)</a></li>" }) -join '' }
+  @"
+<footer class="rodape"><div class="tri"></div><div class="wrap"><div class="rod-g">
+<div style="display:grid;gap:16px;align-content:start"><img src="${r}assets/img/logo-branco.webp" width="180" height="60" alt="Family Tree Odontologia" loading="lazy"><p>Cuidado que acompanha cada fase da vida.</p><p>WhatsApp <a href="$(WaUrl 'Olá! Gostaria de agendar uma consulta na Family Tree.')" target="_blank" rel="noopener" data-local="rodape">(11) 97575-8205</a></p><p>Instagram <a href="https://www.instagram.com/familytreeodontologia/" target="_blank" rel="noopener">@familytreeodontologia</a><br><a href="https://www.instagram.com/fernandaabreuodontopediatra/" target="_blank" rel="noopener">@fernandaabreuodontopediatra</a></p></div>
+<div><h3>Odontopediatria</h3><ul>$(& $li @('odontopediatria','primeira-consulta-infantil','odontologia-para-bebes','frenectomia-a-laser','dentista-para-autismo','sedacao-infantil','traumatismo-dentario-infantil'))</ul></div>
+<div><h3>Clínica</h3><ul>$(& $li @('family-tree-studio','invisalign','equipe','estrutura-e-espaco','atendimento-particular','perguntas-frequentes','blog'))</ul></div>
+<div><h3>Unidades</h3><ul>$(($unids | ForEach-Object { "<li style='padding-bottom:12px'><a href='$r$($_.slug)/'>$(Esc $_.nome)</a><br>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</li>" }) -join '')</ul></div></div>
+<div class="rod-l"><span>Family Tree Odontologia, CROSP 024190. Responsável técnica: Dra. Fernanda Abreu, CROSP 116020.</span><span>O conteúdo deste site é informativo e não substitui a avaliação profissional. <a href="${r}politica-de-privacidade/">Política de privacidade</a></span></div></div></footer>
+"@
+}
+
+# ---------- dados estruturados ----------
+function Schema($x) {
+  $url = Url $x.slug
+  $g = New-Object System.Collections.ArrayList
+  $clinica = { param($u) [ordered]@{ '@type' = 'Dentist'; '@id' = "$BASE$($u.slug)/#clinica"; name = "Family Tree Odontologia - $($u.nome)"; url = (Url $u.slug); telephone = '+55 11 97575-8205'; email = $u.email; image = "${BASE}assets/img/og.jpg"; parentOrganization = @{ '@id' = "${BASE}#org" }; address = [ordered]@{ '@type' = 'PostalAddress'; streetAddress = $u.endereco; addressLocality = 'São Paulo'; addressRegion = 'SP'; addressCountry = 'BR' }; areaServed = 'São Paulo' } }
+  [void]$g.Add([ordered]@{ '@type' = 'Organization'; '@id' = "${BASE}#org"; name = 'Family Tree Odontologia'; alternateName = @('Family Tree Odontopediatria', 'Family Tree Studio'); url = $BASE; logo = "${BASE}assets/img/logo.webp"; telephone = '+55 11 97575-8205'; sameAs = @('https://www.instagram.com/familytreeodontologia/', 'https://www.instagram.com/fernandaabreuodontopediatra/'); department = @($unids | ForEach-Object { @{ '@id' = "$BASE$($_.slug)/#clinica" } }) })
+  [void]$g.Add([ordered]@{ '@type' = 'WebSite'; '@id' = "${BASE}#site"; url = $BASE; name = 'Family Tree Odontologia'; inLanguage = 'pt-BR'; publisher = @{ '@id' = "${BASE}#org" } })
+  [void]$g.Add([ordered]@{ '@type' = 'WebPage'; '@id' = "$url#pagina"; url = $url; name = $x.title; description = $x.desc; inLanguage = 'pt-BR'; isPartOf = @{ '@id' = "${BASE}#site" } })
+  if ($x.slug -in 'home', 'unidades', 'contato') { foreach ($u in $unids) { [void]$g.Add((& $clinica $u)) } }
+  if ($x.tipo -eq 'unidade') { [void]$g.Add((& $clinica $x)) }
+  if ($x.tipo -eq 'servico') { [void]$g.Add([ordered]@{ '@type' = 'Service'; '@id' = "$url#servico"; name = $x.nome; description = $x.desc; serviceType = $x.nome; url = $url; provider = @{ '@id' = "${BASE}#org" }; areaServed = @{ '@type' = 'City'; name = 'São Paulo' } }) }
+  if ($x.tipo -eq 'prof') {
+    $pe = [ordered]@{ '@type' = 'Person'; '@id' = "$url#pessoa"; name = $x.nome; jobTitle = 'Cirurgiã(o)-dentista'; description = $x.resumo; url = $url; worksFor = @{ '@id' = "${BASE}#org" }; knowsAbout = @(Lista $x.servicos | ForEach-Object { $P[$_].nome }) }
+    if ($x.foto) { $pe.image = "${BASE}assets/img/$($x.foto)" }
+    if ($x.crosp) { $pe.identifier = [ordered]@{ '@type' = 'PropertyValue'; propertyID = 'CROSP'; value = $x.crosp } }
+    [void]$g.Add($pe)
+  }
+  if ($x.tipo -eq 'artigo') { [void]$g.Add([ordered]@{ '@type' = 'Article'; headline = $x.nome; description = $x.desc; image = "${BASE}assets/img/$(($x.img -split '\|')[0])"; dateModified = $hoje; inLanguage = 'pt-BR'; author = @{ '@id' = "${BASE}#org" }; publisher = @{ '@id' = "${BASE}#org" }; mainEntityOfPage = $url }) }
+  if ($x.faq.Count) { [void]$g.Add([ordered]@{ '@type' = 'FAQPage'; mainEntity = @($x.faq | ForEach-Object { [ordered]@{ '@type' = 'Question'; name = $_[0]; acceptedAnswer = [ordered]@{ '@type' = 'Answer'; text = $_[1] } } }) }) }
+  if ($x.slug -ne 'home') { $t = Trilha $x; $n = 0; [void]$g.Add([ordered]@{ '@type' = 'BreadcrumbList'; itemListElement = @($t | ForEach-Object { $n++; [ordered]@{ '@type' = 'ListItem'; position = $n; name = $_[0]; item = (Url $_[1]) } }) }) }
+  ConvertTo-Json ([ordered]@{ '@context' = 'https://schema.org'; '@graph' = $g }) -Depth 12 -Compress
+}
+
+# ---------- corpo por tipo ----------
+function Corpo($x, $r) {
+  $i = "$($x.img)" -split '\|'
+  switch ($x.tipo) {
+    'servico' {
+      "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1])<section class='sec'><div class='wrap corpo'><article class='prosa'>$(Texto-Html $x.corpo $r)</article>$(Lado $r $x)</div></section>" +
+      "<section class='sec sec-neve'><div class='wrap'><div class='cab'><h2>Perguntas frequentes</h2></div>$(FaqHtml $x.faq)</div></section>" +
+      "<section class='sec'><div class='wrap'><div class='cab'><h2>Cuidados relacionados</h2></div><div class='grade'>$((Lista $x.rel | ForEach-Object { Card $_ $r }) -join '')</div><div style='margin-top:40px'>$(Particular $r)</div></div></section>"
+    }
+    'unidade' {
+      $dados = "<aside class='lado'><div class='caixa'><h3>Unidade $(Esc $x.nome)</h3><dl class='dados'><div><dt>Endereço</dt><dd>$(Esc $x.endereco), $(Esc $x.bairro), São Paulo/SP</dd></div><div><dt>WhatsApp e telefone</dt><dd>(11) 97575-8205</dd></div><div><dt>E-mail</dt><dd style='overflow-wrap:anywhere'>$(Esc $x.email)</dd></div></dl>$(Btn 'Quero agendar' $x.wa 'btn-p' 'lateral' $x.nome)</div></aside>"
+      "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1])<section class='sec'><div class='wrap corpo'><article class='prosa'>$(Texto-Html $x.corpo $r)</article>$dados</div></section><section class='sec sec-menta'><div class='wrap'><div class='cab'><h2>Como chegar</h2></div><div class='unid'><div class='mapa'><button type='button' class='chip' data-mapa='$(Esc $x.mapa)' data-titulo='unidade $(Esc $x.nome)'>Ver no mapa</button></div></div></div></section><section class='sec'><div class='wrap'><div class='cab'><h2>Perguntas frequentes</h2></div>$(FaqHtml $x.faq)<div style='margin-top:40px'>$(Particular $r)</div></div></section>"
+    }
+    'prof' {
+      $sv = (Lista $x.servicos | ForEach-Object { Card $_ $r }) -join ''
+      $pd = if ($x.crosp) { '' } else { '<p class="pend">Perfil em preparação: confirmar nome completo, CROSP, formação e foto antes de publicar. Esta página está fora do Google até lá.</p>' }
+      $fm = if ($x.corpo) { "<div class='prosa'><h2>Formação e atuação</h2>$(Texto-Html $x.corpo $r)</div>" } else { '' }
+      $x.wa = "Olá! Gostaria de agendar uma consulta com $($x.nome)."
+      "<section class='heroi'><div class='wrap ficha' style='padding-block:clamp(32px,4vw,64px)'><div class='ft'>$(FotoProf $x $r)</div><div class='heroi-tx'>$(Migas $x $r)<h1>$(Esc $x.nome)</h1><p class='lead'><strong>$(Esc $x.area)</strong><br>$(Cro $x)</p><p>$(Esc $x.resumo)</p>$pd$fm<div class='acoes'>$(Btn "Agendar com $($x.nome)" $x.wa '' 'perfil')</div><p class='reg'>A unidade de atendimento depende da agenda. Consulte pelo WhatsApp.</p></div></div></section><section class='sec'><div class='wrap'><div class='cab'><h2>Áreas de atuação</h2></div><div class='grade'>$sv</div></div></section>"
+    }
+    'artigo' {
+      $rv = $P["equipe/$($x.revisor)"]
+      $ref = if ($x.ref) { "<h2>Referência</h2><p class='refs'>$(Esc $x.ref)</p>" } else { '' }
+      "$(Topo $x $r $x.nome $x.desc $null $null $false)<section class='sec'><div class='wrap corpo'><article class='prosa'><div class='autoria'><span>Por Equipe Family Tree. Atualizado em $(Get-Date -Format 'dd/MM/yyyy').</span><span>Revisão clínica: <a href='${r}equipe/$($x.revisor)/'>$(Esc $rv.nome)</a>, $(Cro $rv)</span></div><p class='pend'>Rascunho: aguardando a revisão clínica de $(Esc $rv.nome) antes da publicação.</p>$(Img $i[0] $i[1] $r 'style="max-height:360px;width:auto;border-radius:24px"')$(Texto-Html $x.corpo $r)$ref</article>$(Lado $r $x)</div></section><section class='sec sec-neve'><div class='wrap'><div class='cab'><h2>Cuidados relacionados</h2></div><div class='grade'>$((Lista $x.rel | ForEach-Object { Card $_ $r }) -join '')</div></div></section>"
+    }
+    default {
+      $h = $x.corpo
+      $h = [regex]::Replace($h, '\{\{topo:([^}]+)\}\}', { param($m) $a = $m.Groups[1].Value -split '\|'; Topo $x $r $a[0] $a[1] $a[2] $a[3] })
+      $h = [regex]::Replace($h, '\{\{btn:([^}]+)\}\}', { param($m) Btn $m.Groups[1].Value $x.wa })
+      $h = [regex]::Replace($h, '\{\{grade:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Card $_ $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{equipe:([^}]+)\}\}', { param($m) $l = if ($m.Groups[1].Value -eq '*') { $profs | ForEach-Object { $_.slug -replace '^equipe/', '' } } else { Lista $m.Groups[1].Value }; ($l | ForEach-Object { ProfCard $_ $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{artigos:(\d+)\}\}', { param($m) ($arts | Select-Object -First ([int]$m.Groups[1].Value) | ForEach-Object { ArtCard $_.slug $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{figs:([^}]+)\}\}', { param($m) ($m.Groups[1].Value -split ';' | ForEach-Object { $a = $_ -split '\|'; "<figure>$(Img $a[0] $a[1] $r)<figcaption>$(Esc $a[1])</figcaption></figure>" }) -join '' })
+      $gal = @('recepcao-balcao.webp|Recepção', 'recepcao-sofa.webp|Sofá e balões da recepção', 'casinha-infantil.webp|Casinha infantil', 'videogame-casinha.webp|Videogame', 'consultorio-arvore.webp|Consultório da árvore', 'consultorio-safari.webp|Consultório safári', 'espaco-ludico-arvore.webp|Espaço lúdico', 'sala-amamentacao.webp|Sala de amamentação', 'brinquedos-dentista.webp|Brincar de dentista') | ForEach-Object { $a = $_ -split '\|'; "<button type='button' data-leg='$($a[1])'>$(Img $a[0] $a[1] $r)<span>$($a[1])</span></button>" }
+      $dep = '02', '06', '08', '04', '07', '12' | ForEach-Object { "<button type='button' data-leg='Avaliação pública de família atendida'>$(Img "depoimento-$_.webp" 'Captura de avaliação pública de família atendida na Family Tree' $r)<span>Toque para ampliar</span></button>" }
+      $ab = ''; $pn = ''; for ($k = 0; $k -lt $FASES.Count; $k++) { $f = $FASES[$k]; $s = if ($k -eq 3) { 'true' } else { 'false' }
+        $ab += "<button class='fase' role='tab' id='aba$k' aria-controls='fase$k' aria-selected='$s' tabindex='$(if($k -eq 3){0}else{-1})'><i>$IPESSOA</i>$($f[0])</button>"
+        $pn += "<div class='fase-p' role='tabpanel' id='fase$k' aria-labelledby='aba$k' $(if($k -ne 3){'hidden'})>$(Img $f[1] $f[2] $r)<div><h3 style='font-size:1.5rem'>$($f[2])</h3><p>$($f[3])</p><ul>$(($f[4] | ForEach-Object { "<li>$_</li>" }) -join '')</ul><p><a class='liga' href='$r$($f[5])/'>Saber mais</a></p></div></div>" }
+      $todas = ($servicos | Where-Object { $_.faq.Count } | ForEach-Object { "<div data-grupo style='margin-top:48px'><div class='cab' style='margin-bottom:20px'><h2><a href='$r$($_.slug)/' style='color:inherit;text-decoration:none'>$(Esc $_.nome)</a></h2></div>$(FaqHtml $_.faq)</div>" }) -join ''
+      $h.Replace('{{galeria}}', "<div class='gal'>$($gal -join '')</div>").Replace('{{depoimentos}}', "<div class='gal dep'>$($dep -join '')</div>").Replace('{{fases-abas}}', $ab).Replace('{{fases-paineis}}', $pn).Replace('{{unidades}}', (Unidades $r)).Replace('{{particular}}', (Particular $r)).Replace('{{lado}}', (Lado $r $x)).Replace('{{faqtodas}}', $todas).Replace('{{faq}}', (FaqHtml $x.faq)).Replace('{{ico-wa}}', $IWA).Replace('{{ico-seta}}', $ISETA).Replace('{{r}}', $r)
+    }
+  }
+}
+
+# ---------- páginas ----------
+$mapa = @()
+foreach ($x in $P.Values) {
+  $prof = if ($x.slug -in 'home', '404') { 0 } else { ($x.slug -split '/').Count }
+  $r = '../' * $prof; if ($x.slug -eq '404') { $r = '/' }
+  if ($x.tipo -eq 'prof') { $x.title = "$($x.nome) | $($x.area) | Family Tree"; $x.desc = "$($x.nome), $($x.area.ToLower()), na Family Tree Odontologia em São Paulo. Conheça a formação e as áreas de atuação." }
+  if ($x.tipo -eq 'artigo') { $x.title = "$($x.title) | Family Tree" }
+  elseif ($x.tipo -eq 'servico' -and $x.title -notmatch 'Family Tree') { $x.title = "$($x.title) | Family Tree" }
+  # fora do índice: perfis sem CRO, artigos sem revisão, política em minuta e 404
+  $noindex = ($x.tipo -eq 'prof' -and -not $x.crosp) -or ($x.tipo -eq 'artigo' -and $x.revisado -ne 'sim') -or $x.slug -in '404', 'politica-de-privacidade'
+  $corpo = Corpo $x $r
+  $canon = Url $x.slug
+  $final = if ($x.slug -in 'contato', 'politica-de-privacidade') { '' } else { "<section class='final'><div class='wrap'><h2>$(if($x.marca -eq 'studio'){'Vamos conversar sobre o seu tratamento?'}else{'Vamos conversar sobre o cuidado da sua família?'})</h2><p>Conte o que vocês precisam. Indicamos o profissional, a unidade e o melhor horário.</p>$(Btn 'Quero agendar' $x.wa '' 'final')</div></section>" }
+  $html = @"
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>$(Esc $x.title)</title>
+<meta name="description" content="$(Esc $x.desc)">
+$(if($noindex){'<meta name="robots" content="noindex, follow">'}else{"<link rel='canonical' href='$canon'>"})
+<meta property="og:type" content="$(if($x.tipo -eq 'artigo'){'article'}else{'website'})">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Family Tree Odontologia">
+<meta property="og:title" content="$(Esc $x.title)">
+<meta property="og:description" content="$(Esc $x.desc)">
+<meta property="og:url" content="$canon">
+<meta property="og:image" content="${BASE}assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5C3D67">
+<link rel="icon" href="${r}assets/img/icone.webp" type="image/webp">
+<link rel="preload" href="${r}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${r}assets/css/style.css">
+<script type="application/ld+json">$(Schema $x)</script>
+</head>
+<body class="$(if($x.slug -ne 'home'){'int'}) $(if($x.marca -eq 'studio'){'studio'})" data-root="$r" data-slug="$($x.slug)" data-marca="$($x.marca)" data-gtm="$GTM">
+<a class="pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo"><div class="wrap topo-in"><a class="logo" href="$(if($r){$r}else{'./'})"><img src="${r}assets/img/logo.webp" width="264" height="87" alt="Family Tree Odontologia"></a>
+$(Menu $r $x)
+$(Btn 'Quero agendar' $x.wa 'btn-p' 'cabecalho')
+<button class="hamb" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
+<main id="conteudo">
+$corpo
+$final
+</main>
+$(Rodape $r)
+<a class="fixo" href="$(WaUrl $x.wa)" target="_blank" rel="noopener" data-local="fixo" data-unidade="$(if($x.tipo -eq 'unidade'){$x.nome})"><b>$IWA</b>Quero agendar</a>
+$(if($corpo -match 'class=.gal'){'<dialog class="luz" aria-label="Imagem ampliada"><button aria-label="Fechar">&times;</button><img src="data:," alt=""><p></p></dialog>'})
+<script src="${r}assets/js/main.js" defer></script>
+</body>
+</html>
+"@
+  if ($html -match '\{\{[^}]+\}\}') { throw "Marcador não resolvido em $($x.slug): $($Matches[0])" }
+  $dir = if ($x.slug -in 'home', '404') { $OUT } else { Join-Path $OUT ($x.slug -replace '/', '\') }
+  New-Item -ItemType Directory -Force $dir | Out-Null
+  [IO.File]::WriteAllText((Join-Path $dir $(if ($x.slug -eq '404') { '404.html' } else { 'index.html' })), $html, $utf8)
+  if (-not $noindex) { $mapa += "<url><loc>$canon</loc><lastmod>$hoje</lastmod></url>" }
+}
+
+# ---------- arquivos técnicos ----------
+[IO.File]::WriteAllText("$OUT\sitemap.xml", "<?xml version='1.0' encoding='UTF-8'?>`n<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>`n$($mapa -join "`n")`n</urlset>`n", $utf8)
+$bots = 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Google-Extended'
+[IO.File]::WriteAllText("$OUT\robots.txt", (($bots | ForEach-Object { "User-agent: $_`nAllow: /`n" }) -join "`n") + "`nUser-agent: *`nAllow: /`n`nSitemap: ${BASE}sitemap.xml`n", $utf8)
+$ll = "# Family Tree Odontologia`n`n> Clínica odontológica particular em São Paulo, especializada em odontopediatria (Family Tree Odontopediatria) e com atendimento para adultos (Family Tree Studio). Unidades: Av. Brigadeiro Faria Lima, 1572, conj. 1619, e Rua Pedro de Toledo, 980, conj. 124 (Vila Clementino). WhatsApp (11) 97575-8205. Não atende convênios; emite nota fiscal para reembolso.`n`n## Serviços`n" + (($servicos | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)): $($_.resumo)" }) -join "`n") + "`n`n## Equipe`n" + (($profs | Where-Object { $_.crosp } | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)), CROSP $($_.crosp): $($_.area)" }) -join "`n") + "`n"
+[IO.File]::WriteAllText("$OUT\llms.txt", $ll, $utf8)
+$red = [ordered]@{ 'primeira-consulta' = 'primeira-consulta-infantil'; 'frenectomia' = 'frenectomia-a-laser'; 'frenectomia-lingual' = 'frenectomia-a-laser'; 'ortodontia' = 'ortodontia-infantil'; 'pre-natal' = 'pre-natal-odontologico'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
+[IO.File]::WriteAllText("$OUT\.htaccess", "# Para hospedagem Apache. Ative somente na publicação.`nRewriteEngine On`nRewriteCond %{HTTPS} off [OR]`nRewriteCond %{HTTP_HOST} !^www\. [NC]`nRewriteRule ^ https://www.familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]`n" + (($red.Keys | ForEach-Object { "RewriteRule ^$_/?$ /$($red[$_])/ [L,R=301]" }) -join "`n") + "`nErrorDocument 404 /404.html`nAddType image/webp .webp`nAddType font/woff2 .woff2`n<IfModule mod_expires.c>`nExpiresActive On`nExpiresByType image/webp 'access plus 1 year'`nExpiresByType font/woff2 'access plus 1 year'`nExpiresByType text/css 'access plus 1 week'`nExpiresByType text/javascript 'access plus 1 week'`n</IfModule>`n<IfModule mod_deflate.c>`nAddOutputFilterByType DEFLATE text/html text/css text/javascript application/xml`n</IfModule>`n", $utf8)
+"OK: $($P.Count) páginas, $($mapa.Count) no sitemap"
