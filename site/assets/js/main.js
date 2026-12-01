@@ -1,0 +1,120 @@
+/* Family Tree: interações. O conteúdo funciona sem JavaScript; aqui ficam só os reforços. */
+(() => {
+  const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  const root = document.body.dataset.root, FONE = '5511975758205';
+  const wa = t => `https://wa.me/${FONE}?text=${encodeURIComponent(t)}`;
+
+  // Abrir direto do computador (file://): pasta não abre index.html sozinha
+  const local = location.protocol === 'file:';
+  const ir = u => { if (!local) return u; const [p, h] = u.split('#'); return (p.endsWith('/') || p === '' || p === '.' || p.endsWith('..') ? p.replace(/\/?$/, '/') + 'index.html' : p) + (h ? '#' + h : ''); };
+  if (local) $$('a[href]').forEach(a => { const h = a.getAttribute('href'); if (!/^(https?:|mailto:|tel:|#)/.test(h)) a.setAttribute('href', ir(h)); });
+
+  // Origem da visita (campanha) + eventos para Tag Manager / Kommo
+  window.dataLayer = window.dataLayer || [];
+  let origem = {};
+  try {
+    const q = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid', 'fbclid'].forEach(k => q.get(k) && (origem[k] = q.get(k)));
+    if (Object.keys(origem).length) sessionStorage.setItem('ft_origem', JSON.stringify(origem));
+    else origem = JSON.parse(sessionStorage.getItem('ft_origem') || '{}');
+  } catch (e) {}
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href*="wa.me"]'); if (!a) return;
+    window.dataLayer.push({ event: 'whatsapp_click', pagina: document.body.dataset.slug, local_botao: a.dataset.local || 'conteudo', unidade: a.dataset.unidade || '', marca: document.body.dataset.marca, ...origem });
+  });
+
+  // Tag Manager só carrega com consentimento (LGPD) e se houver ID configurado
+  const gtm = document.body.dataset.gtm;
+  if (gtm) {
+    const carrega = () => { window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm; document.head.append(s); };
+    let c = null; try { c = localStorage.getItem('ft_ck'); } catch (e) {}
+    if (c === 's') carrega();
+    else if (!c) {
+      const d = document.createElement('div'); d.className = 'ck'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Cookies');
+      d.innerHTML = `<p>Usamos cookies de medição para entender como as famílias encontram a clínica. <a href="${ir(root + 'politica-de-privacidade/')}">Saiba mais</a></p><div><button data-v="n">Recusar</button><button data-v="s">Aceitar</button></div>`;
+      d.addEventListener('click', e => { const v = e.target.dataset.v; if (!v) return; try { localStorage.setItem('ft_ck', v); } catch (x) {} if (v === 's') carrega(); d.remove(); });
+      document.body.append(d);
+    }
+  }
+
+  // Menu
+  const fecha = ex => $$('.nav .aberto').forEach(d => { if (d !== ex) { d.classList.remove('aberto'); $('button', d).setAttribute('aria-expanded', 'false'); } });
+  $$('.nav>div>button').forEach(b => b.addEventListener('click', () => { const d = b.parentElement, on = d.classList.toggle('aberto'); b.setAttribute('aria-expanded', on); fecha(d); }));
+  document.addEventListener('click', e => { if (!e.target.closest('.nav')) fecha(); });
+  const h = $('.hamb');
+  const menu = on => { document.body.classList.toggle('menu-on', on); h.setAttribute('aria-expanded', on); };
+  h && h.addEventListener('click', () => menu(!document.body.classList.contains('menu-on')));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { fecha(); menu(false); } });
+
+  // Encontre o atendimento
+  const B = $('[data-busca]');
+  if (B) {
+    const N = {
+      bebe: [['Primeira avaliação do bebê', 'odontologia-para-bebes', 'Bebês podem ser avaliados desde os primeiros dias, mesmo sem dentes. Orientamos higiene, hábitos, alimentação e nascimento dos dentes.'], ['Dificuldade para mamar ou língua presa', 'avaliacao-freio-lingual', 'A avaliação observa a mamada, a mobilidade da língua e a história do bebê antes de qualquer decisão sobre intervenção.'], ['Apoio na amamentação', 'amamentacao', 'Consultoria com profissional habilitada em aleitamento materno, com orientação de pega e posicionamento.']],
+      crianca: [['Primeira consulta ou check-up', 'primeira-consulta-infantil', 'Uma consulta completa pode durar até 90 minutos: tempo para acolher, examinar, orientar e planejar.'], ['Tem medo ou não deixa examinar', 'dentista-infantil-com-medo', 'A adaptação é feita por etapas, no ritmo da criança, com vínculo antes do procedimento.'], ['Está no espectro autista', 'dentista-para-autismo', 'Conversamos antes sobre sensibilidades, comunicação e experiências anteriores para planejar a visita.'], ['Dor, cárie ou canal', 'tratamento-de-caries-infantil', 'Avaliamos a extensão da lesão e o comportamento da criança para escolher o tratamento adequado.'], ['Caiu e bateu o dente', 'traumatismo-dentario-infantil', 'Chame agora. Priorizamos traumas conforme a gravidade e a disponibilidade da equipe.'], ['Mordida, respiração ou aparelho', 'ortopedia-funcional-dos-maxilares', 'Alterações de crescimento podem ser acompanhadas ainda na dentição de leite.']],
+      adol: [['Aparelho ou Invisalign', 'ortodontia-infantil', 'Avaliação com ortodontista, escaneamento digital e opções de aparelhos e alinhadores.'], ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento preventivo com orientação adequada à fase.'], ['Dor ou canal', 'canal-em-dente-de-leite', 'A equipe avalia casos de endodontia em dentes de leite e em pacientes jovens.']],
+      gest: [['Pré-natal odontológico', 'pre-natal-odontologico', 'Consulta no segundo ou terceiro trimestre: saúde bucal da gestante e preparo para o bebê.'], ['Preparo para amamentar', 'amamentacao', 'Orientação antes e depois do nascimento, com abordagem individual.']],
+      adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
+    };
+    const c2 = $('[data-nec]', B), out = $('.achado', B);
+    let quem = 'crianca';
+    const mostra = i => {
+      const [t, s, d] = N[quem][i];
+      $$('.chip', c2).forEach((c, k) => c.setAttribute('aria-pressed', k === i));
+      $('h3', out).textContent = t; $('p', out).textContent = d;
+      $('.liga', out).href = ir(root + s + '/');
+      $('.btn', out).href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
+    };
+    const lista = () => {
+      c2.innerHTML = '';
+      N[quem].forEach(([t], i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = t; b.onclick = () => mostra(i); c2.append(b); });
+      mostra(0);
+    };
+    $$('[data-quem]', B).forEach(b => b.onclick = () => { quem = b.dataset.quem; $$('[data-quem]', B).forEach(x => x.setAttribute('aria-pressed', x === b)); lista(); });
+    lista();
+  }
+
+  // Abas (fases do crescimento)
+  $$('[role=tablist]').forEach(l => {
+    const t = $$('[role=tab]', l);
+    const sel = k => t.forEach((x, i) => { x.setAttribute('aria-selected', i === k); x.tabIndex = i === k ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = i !== k; });
+    t.forEach((x, i) => { x.onclick = () => sel(i); x.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = (i + d + t.length) % t.length; sel(n); t[n].focus(); } }; });
+  });
+
+  // Passos da consulta
+  $$('.passo').forEach(p => p.onclick = () => $$('.passo').forEach(x => x.setAttribute('aria-expanded', x === p && p.getAttribute('aria-expanded') !== 'true')));
+
+  // Galeria ampliada
+  const L = $('.luz');
+  if (L) {
+    $$('.gal button').forEach(b => b.onclick = () => { const i = $('img', b); $('img', L).src = i.src; $('img', L).alt = i.alt; $('p', L).textContent = b.dataset.leg || i.alt; L.showModal(); });
+    L.addEventListener('click', e => { if (e.target === L || e.target.closest('button')) L.close(); });
+  }
+
+  // Mapa sob demanda (não carrega terceiros antes do clique)
+  $$('[data-mapa]').forEach(b => b.onclick = () => { const f = document.createElement('iframe'); f.className = 'mapa'; f.title = 'Mapa: ' + b.dataset.titulo; f.loading = 'lazy'; f.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(b.dataset.mapa) + '&z=16&output=embed'; b.parentElement.replaceWith(f); });
+
+  // Filtros (equipe) e pesquisa (artigos, perguntas)
+  $$('[data-filtro]').forEach(b => b.onclick = () => { $$('[data-filtro]').forEach(x => x.setAttribute('aria-pressed', x === b)); $$('[data-cat]').forEach(p => p.hidden = b.dataset.filtro !== '*' && !p.dataset.cat.split(' ').includes(b.dataset.filtro)); });
+  const limpa = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  $$('[data-pesq]').forEach(i => i.addEventListener('input', () => {
+    const q = limpa(i.value.trim()); let n = 0;
+    $$(i.dataset.pesq).forEach(x => { const ok = limpa(x.textContent).includes(q); x.hidden = !ok; n += ok; });
+    $$('[data-grupo]').forEach(g => g.hidden = !$$('details:not([hidden])', g).length);
+    const v = $('[data-vazio]'); if (v) v.hidden = n > 0;
+  }));
+
+  // Formulário: monta a mensagem e abre o WhatsApp (nada é gravado no site)
+  const F = $('[data-form]');
+  if (F) F.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(F), er = $('.err', F);
+    if (!d.get('nome').trim()) { er.hidden = false; er.textContent = 'Escreva seu nome para continuarmos a conversa.'; F.nome.focus(); return; }
+    er.hidden = true;
+    const m = [`Olá! Meu nome é ${d.get('nome').trim()}.`, `Gostaria de agendar: ${d.get('assunto')}.`, `Unidade de preferência: ${d.get('unidade')}.`];
+    if (d.get('idade').trim()) m.push(`Idade do paciente: ${d.get('idade').trim()}.`);
+    if (d.get('msg').trim()) m.push(d.get('msg').trim());
+    window.dataLayer.push({ event: 'formulario_whatsapp', unidade: d.get('unidade'), assunto: d.get('assunto'), ...origem });
+    window.open(wa(m.join('\n')), '_blank', 'noopener');
+  });
+})();
