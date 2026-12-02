@@ -529,7 +529,7 @@ marca: odonto
 nome: Ortodontia infantil
 resumo: Acompanhamento, aparelhos e alinhadores para crianças e adolescentes.
 title: Ortodontia infantil e aparelho para crianças em São Paulo
-desc: Ortodontia para crianças e adolescentes em São Paulo: avaliação, aparelhos móveis e fixos, Invisalign e scanner iTero. Faria Lima e Vila Clementino.
+desc: Ortodontia para crianças e adolescentes em São Paulo: avaliação, aparelhos móveis e fixos, Invisalign® e scanner iTero. Faria Lima e Vila Clementino.
 h1: Ortodontia para crianças e adolescentes
 lead: Nem toda criança precisa de aparelho cedo. Uma boa avaliação mostra quando e por quê.
 img: ortodontia-adolescente.webp|Adolescente sorri com aparelho ortodôntico
@@ -543,7 +543,7 @@ rel: ortopedia-funcional-dos-maxilares, invisalign, prevencao-e-limpeza-infantil
 - Aparelhos ortopédicos móveis e fixos.
 - Mantenedores de espaço.
 - Aparelhos com bráquetes.
-- Alinhadores transparentes, como [Invisalign](invisalign), quando indicados.
+- Alinhadores transparentes, como [Invisalign®](invisalign), quando indicados.
 
 ## Planejamento digital
 O scanner intraoral iTero registra a boca em 3D e ajuda a família a enxergar o que está sendo avaliado. Em muitos casos, substitui a moldagem com massa.
@@ -552,5 +552,5 @@ O scanner intraoral iTero registra a boca em 3D e ajuda a família a enxergar o 
 ! Quando há um problema cujo tratamento traz benefício naquele momento do crescimento, como certas mordidas cruzadas. A idade sozinha não define.
 ? Chupeta entorta os dentes?
 ! O uso prolongado pode alterar a mordida. Quanto mais cedo o hábito é retirado, maior a chance de melhora espontânea.
-? Adolescentes podem usar Invisalign?
+? Adolescentes podem usar Invisalign®?
 ! Muitos podem. A indicação depende do caso e do compromisso com o uso diário.

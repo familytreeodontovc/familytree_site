@@ -69,6 +69,19 @@ function Texto-Html($txt, $r) {
   $h.ToString()
 }
 function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (($f | ForEach-Object { "<details><summary>$(Esc $_[0])</summary><div><p>$(Esc $_[1])</p></div></details>" }) -join "`n") + '</div>' }
+# Cartões de destaque da página inicial: cor e ícone próprios para cada cuidado
+$DEST = @{
+  'frenectomia-a-laser' = @('#b03a5b', '#f2a7bb', '<path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path class="cor" d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/><path d="M12 2.5v3M10.5 4h3"/>')
+  'odontologia-para-bebes' = @('#256e62', '#7EC7BE', '<circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path class="cor" d="M9.2 11.8v.1M14.8 11.8v.1"/>')
+  'dentista-para-autismo' = @('#2b7bb9', '#9fd3f2', '<path d="M7 8.5a3.5 3.5 0 1 0 0 7c2.3 0 3.4-1.7 5-3.5s2.7-3.5 5-3.5a3.5 3.5 0 1 1 0 7c-2.3 0-3.4-1.7-5-3.5S9.3 8.5 7 8.5z"/>')
+  'prevencao-e-limpeza-infantil' = @('#3d8230', '#81C06B', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
+  'sedacao-infantil' = @('#5C3D67', '#c7a3d6', '<path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path class="cor" d="M16 3.5v3M14.5 5h3M20 8.5v2M19 9.5h2"/>')
+  'tratamento-de-caries-infantil' = @('#a85a12', '#f3c08a', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><circle class="cor" cx="14.3" cy="8.8" r="1.8"/>')
+  'traumatismo-dentario-infantil' = @('#c8243b', '#f39aa6', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M12.8 5.5l-2.3 4h3l-2.3 4"/>')
+  'ortodontia-infantil' = @('#7b4f91', '#c7a3d6', '<path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect class="cor" x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect class="cor" x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect class="cor" x="14.6" y="10.5" width="2.4" height="3" rx=".6"/>')
+  'invisalign' = @('#1f7a8c', '#8fd3df', '<path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path class="cor" d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
+}
+function Destaque($s, $r) { $x = $P[$s]; $d = $DEST[$s]; if (-not $x -or -not $d) { throw "Destaque sem cadastro: $s" }; "<a class='dest' href='$r$s/' style='--dc:$($d[0]);--dc2:$($d[1])'><span class='d-ic'><svg viewBox='0 0 24 24' aria-hidden='true'>$($d[2])</svg></span><span class='d-tx'><strong>$(Esc $x.nome)</strong><span>$(Esc $x.resumo)</span></span><i class='d-seta'>$ISETA</i></a>" }
 function Card($s, $r) { $x = $P[$s]; if (-not $x) { throw "Serviço inexistente: $s" }; "<a class='serv' href='$r$s/'><h3>$(Esc $x.nome) $ISETA</h3><p>$(Esc $x.resumo)</p></a>" }
 function FotoProf($x, $r) { if ($x.foto) { Img $x.foto $x.nome $r } else { "<span class='semfoto'>$(Img $(if ($x.marca -eq 'studio') { 'logo-studio-marca.webp' } else { 'logo-branco.webp' }) '' $r)</span>" } }
 function Cro($x) { if ($x.crosp) { "CROSP $($x.crosp)" } else { 'CROSP a confirmar' } }
@@ -97,7 +110,7 @@ $FASES = @(
   @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'dentista-infantil-com-medo'),
   @('6 a 9 anos', 'ortodontia-5-anos.webp', 'A troca dos dentes', 'Dentes permanentes chegando e a mordida se formando.', @('Avaliação de crescimento e mordida', 'Proteção dos molares permanentes', 'Trauma e cuidados no esporte'), 'ortopedia-funcional-dos-maxilares'),
   @('10 a 17 anos', 'ortodontia-adolescente.webp', 'Adolescência', 'Mais autonomia e novas necessidades.', @('Aparelhos e alinhadores', 'Higiene com ortodontia', 'Prevenção de cárie e gengivite'), 'ortodontia-infantil'),
-  @('Adultos', 'studio-adulto.webp', 'Family Tree Studio', 'Odontologia para os pais e para quem cresceu aqui.', @('Clínica geral e prevenção', 'Estética e Invisalign', 'Cirurgia e reabilitação'), 'family-tree-studio'))
+  @('Adultos', 'studio-adulto.webp', 'Family Tree Studio', 'Odontologia para os pais e para quem cresceu aqui.', @('Clínica geral e prevenção', 'Estética e Invisalign®', 'Cirurgia e reabilitação'), 'family-tree-studio'))
 function Trilha($x) { $t = @(, @('Início', 'home')); if ($x.tipo -eq 'servico') { $t += , $(if ($x.marca -eq 'studio') { @('Family Tree Studio', 'family-tree-studio') } else { @('Odontopediatria', 'odontopediatria') }) } elseif ($x.tipo -eq 'prof') { $t += , @('Nossa equipe', 'equipe') } elseif ($x.tipo -eq 'unidade') { $t += , @('Unidades', 'unidades') } elseif ($x.tipo -eq 'artigo') { $t += , @('Central de conhecimento', 'blog') }; $t += , @($x.nome, $x.slug); , $t }
 function Migas($x, $r) { $t = Trilha $x; $o = @(); for ($i = 0; $i -lt $t.Count; $i++) { $n = Esc $t[$i][0]; if ($i -eq $t.Count - 1) { $o += "<span aria-current='page'>$n</span>" } else { $h = if ($t[$i][1] -eq 'home') { if ($r) { $r } else { './' } } else { "$r$($t[$i][1])/" }; $o += "<a href='$h'>$n</a><span aria-hidden='true'>/</span>" } }; "<nav class='migas' aria-label='Você está em'>$($o -join '')</nav>" }
 function Topo($x, $r, $h1, $lead, $img, $alt, $btn = $true) {
@@ -190,6 +203,7 @@ function Corpo($x, $r) {
       $h = [regex]::Replace($h, '\{\{topo:([^}]+)\}\}', { param($m) $a = $m.Groups[1].Value -split '\|'; Topo $x $r $a[0] $a[1] $a[2] $a[3] })
       $h = [regex]::Replace($h, '\{\{btn:([^}]+)\}\}', { param($m) Btn $m.Groups[1].Value $x.wa })
       $h = [regex]::Replace($h, '\{\{grade:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Card $_ $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{destaques:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Destaque $_ $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{equipe:([^}]+)\}\}', { param($m) $l = if ($m.Groups[1].Value -eq '*') { $profs | ForEach-Object { $_.slug -replace '^equipe/', '' } } else { Lista $m.Groups[1].Value }; ($l | ForEach-Object { ProfCard $_ $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{artigos:(\d+)\}\}', { param($m) ($arts | Select-Object -First ([int]$m.Groups[1].Value) | ForEach-Object { ArtCard $_.slug $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{figs:([^}]+)\}\}', { param($m) ($m.Groups[1].Value -split ';' | ForEach-Object { $a = $_ -split '\|'; "<figure>$(Img $a[0] $a[1] $r)<figcaption>$(Esc $a[1])</figcaption></figure>" }) -join '' })

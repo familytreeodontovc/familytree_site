@@ -52,9 +52,9 @@
     const N = {
       bebe: [['Primeira avaliação do bebê', 'odontologia-para-bebes', 'Bebês podem ser avaliados desde os primeiros dias, mesmo sem dentes. Orientamos higiene, hábitos, alimentação e nascimento dos dentes.'], ['Dificuldade para mamar ou língua presa', 'avaliacao-freio-lingual', 'A avaliação observa a mamada, a mobilidade da língua e a história do bebê antes de qualquer decisão sobre intervenção.'], ['Apoio na amamentação', 'amamentacao', 'Consultoria com profissional habilitada em aleitamento materno, com orientação de pega e posicionamento.']],
       crianca: [['Primeira consulta ou check-up', 'primeira-consulta-infantil', 'Uma consulta completa pode durar até 90 minutos: tempo para acolher, examinar, orientar e planejar.'], ['Tem medo ou não deixa examinar', 'dentista-infantil-com-medo', 'A adaptação é feita por etapas, no ritmo da criança, com vínculo antes do procedimento.'], ['Está no espectro autista', 'dentista-para-autismo', 'Conversamos antes sobre sensibilidades, comunicação e experiências anteriores para planejar a visita.'], ['Dor, cárie ou canal', 'tratamento-de-caries-infantil', 'Avaliamos a extensão da lesão e o comportamento da criança para escolher o tratamento adequado.'], ['Caiu e bateu o dente', 'traumatismo-dentario-infantil', 'Chame agora. Priorizamos traumas conforme a gravidade e a disponibilidade da equipe.'], ['Mordida, respiração ou aparelho', 'ortopedia-funcional-dos-maxilares', 'Alterações de crescimento podem ser acompanhadas ainda na dentição de leite.']],
-      adol: [['Aparelho ou Invisalign', 'ortodontia-infantil', 'Avaliação com ortodontista, escaneamento digital e opções de aparelhos e alinhadores.'], ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento preventivo com orientação adequada à fase.'], ['Dor ou canal', 'canal-em-dente-de-leite', 'A equipe avalia casos de endodontia em dentes de leite e em pacientes jovens.']],
+      adol: [['Aparelho ou Invisalign®', 'ortodontia-infantil', 'Avaliação com ortodontista, escaneamento digital e opções de aparelhos e alinhadores.'], ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento preventivo com orientação adequada à fase.'], ['Dor ou canal', 'canal-em-dente-de-leite', 'A equipe avalia casos de endodontia em dentes de leite e em pacientes jovens.']],
       gest: [['Pré-natal odontológico', 'pre-natal-odontologico', 'Consulta no segundo ou terceiro trimestre: saúde bucal da gestante e preparo para o bebê.'], ['Preparo para amamentar', 'amamentacao', 'Orientação antes e depois do nascimento, com abordagem individual.']],
-      adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
+      adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign®', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
     };
     // O texto explicativo abre logo abaixo da opção escolhida (sanfona).
     const c2 = $('[data-nec]', B), out = $('.achado', B), btn0 = $('.btn', out);
@@ -205,7 +205,7 @@
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.prof', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.dest', '.prof', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
@@ -222,7 +222,7 @@
         $('.heroi').addEventListener('pointerleave', () => fs.forEach(f => { f.style.setProperty('--px', '0px'); f.style.setProperty('--py', '0px'); }));
       }
       // Spotlight
-      $$('.serv').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
+      $$('.serv, .dest').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
       // Magnet
       $$('.btn, .fixo').forEach(b => {
         b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.setProperty('--bx', ((e.clientX - r.left - r.width / 2) * .12).toFixed(1) + 'px'); b.style.setProperty('--by', ((e.clientY - r.top - r.height / 2) * .25).toFixed(1) + 'px'); });

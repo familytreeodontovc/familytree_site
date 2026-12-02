@@ -3,7 +3,7 @@ tipo: html
 marca: odonto
 nome: Início
 title: Odontopediatra em São Paulo | Family Tree Odontologia
-desc: Clínica particular de odontopediatria em São Paulo, com unidades na Faria Lima e na Vila Clementino. Bebês, crianças, TEA, freio lingual a laser e Invisalign.
+desc: Clínica particular de odontopediatria em São Paulo, com unidades na Faria Lima e na Vila Clementino. Bebês, crianças, TEA, freio lingual a laser e Invisalign®.
 wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 ---
 <section class="heroi"><div class="wrap heroi-in">
@@ -60,7 +60,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 
 <section class="sec"><div class="wrap">
 <div class="cab"><h2>O que as famílias mais procuram</h2></div>
-<div class="grade">{{grade:odontologia-para-bebes,frenectomia-a-laser,dentista-para-autismo,prevencao-e-limpeza-infantil,tratamento-de-caries-infantil,sedacao-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
+<div class="dests">{{destaques:frenectomia-a-laser,odontologia-para-bebes,dentista-para-autismo,prevencao-e-limpeza-infantil,sedacao-infantil,tratamento-de-caries-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
 <p style="margin-top:32px"><a class="liga" href="{{r}}odontopediatria/">Todos os cuidados em odontopediatria</a></p>
 </div></section>
 
@@ -77,7 +77,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 </div></section>
 
 <section class="sec sec-lilas"><div class="wrap duo">
-<div class="heroi-tx"><h2>Family Tree Studio: odontologia para adultos</h2><p>A mesma confiança, em um atendimento pensado para adultos. Clínica geral, estética, cirurgias, reabilitação oral e Invisalign, com planejamento individual.</p><p><a class="liga" href="{{r}}family-tree-studio/">Conhecer a Studio</a></p></div>
+<div class="heroi-tx"><h2>Family Tree Studio: odontologia para adultos</h2><p>A mesma confiança, em um atendimento pensado para adultos. Clínica geral, estética, cirurgias, reabilitação oral e Invisalign®, com planejamento individual.</p><p><a class="liga" href="{{r}}family-tree-studio/">Conhecer a Studio</a></p></div>
 <img class="foto" src="{{r}}assets/img/studio-adulto.webp" width="561" height="416" loading="lazy" alt="Paciente adulta em atendimento odontológico">
 </div></section>
 
@@ -156,12 +156,12 @@ tipo: html
 marca: studio
 nome: Family Tree Studio
 title: Family Tree Studio | Dentista para adultos em São Paulo
-desc: Family Tree Studio: odontologia particular para adultos em São Paulo, com clínica geral, estética, cirurgia, reabilitação oral e Invisalign.
+desc: Family Tree Studio: odontologia particular para adultos em São Paulo, com clínica geral, estética, cirurgia, reabilitação oral e Invisalign®.
 wa: Olá! Gostaria de agendar uma avaliação na Family Tree Studio.
 ---
 {{topo:Odontologia para adultos, com planejamento e precisão|Saúde, estética e função em um atendimento particular, objetivo e personalizado.|studio-adulto.webp|Paciente adulta em atendimento}}
 <section class="sec"><div class="wrap">
-<div class="prosa" style="margin-bottom:48px"><p class="dest">A Family Tree Studio é a marca de odontologia para adultos da Family Tree, em São Paulo. Reúne clínica geral, prevenção, estética, cirurgia, reabilitação oral e Invisalign, com escaneamento intraoral iTero.</p></div>
+<div class="prosa" style="margin-bottom:48px"><p class="dest">A Family Tree Studio é a marca de odontologia para adultos da Family Tree, em São Paulo. Reúne clínica geral, prevenção, estética, cirurgia, reabilitação oral e Invisalign®, com escaneamento intraoral iTero.</p></div>
 <div class="grade">{{grade:studio/clinica-geral,studio/prevencao-e-limpeza,studio/odontologia-estetica,studio/cirurgias-odontologicas,studio/reabilitacao-oral,invisalign}}</div></div></section>
 <section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Profissionais</h2></div><div class="equipe">{{equipe:vinicius-braz,cybele-goncalves,flavia-caires,juliana-camargo}}</div></div></section>
 <section class="sec"><div class="wrap">{{particular}}<div class="cab" style="margin-top:56px"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
@@ -208,7 +208,7 @@ wa: Olá! Gostaria de conhecer a estrutura da Family Tree.
 <section class="sec sec-menta"><div class="wrap"><div class="cab"><h2>Tecnologia</h2></div><div class="grade">
 <div class="serv"><h3>Laser de alta potência</h3><p>Usado em procedimentos cirúrgicos, como a frenectomia lingual.</p></div>
 <div class="serv"><h3>Laser de baixa potência</h3><p>Apoio à analgesia e à cicatrização em situações como aftas, herpes e pós-operatório, quando indicado.</p></div>
-<div class="serv"><h3>Scanner intraoral iTero</h3><p>Registro digital da boca para ortodontia e Invisalign.</p></div>
+<div class="serv"><h3>Scanner intraoral iTero</h3><p>Registro digital da boca para ortodontia e Invisalign®.</p></div>
 <div class="serv"><h3>Raio-x portátil e sensor digital</h3><p>Radiografias digitais, feitas somente quando há indicação.</p></div>
 <div class="serv"><h3>Câmera intraoral</h3><p>Mostra à família, em imagem, o que o dentista está vendo.</p></div>
 <div class="serv"><h3>Óxido nitroso</h3><p>Recurso de sedação consciente para casos selecionados.</p></div></div>
@@ -232,7 +232,7 @@ tipo: html
 marca: odonto
 nome: Perguntas frequentes
 title: Perguntas frequentes sobre odontopediatria | Family Tree
-desc: Dúvidas sobre primeira consulta, freio lingual, TEA, sedação, cárie, trauma, aparelho, Invisalign e reembolso na Family Tree.
+desc: Dúvidas sobre primeira consulta, freio lingual, TEA, sedação, cárie, trauma, aparelho, Invisalign® e reembolso na Family Tree.
 wa: Olá! Tenho uma dúvida sobre o atendimento da Family Tree.
 ---
 {{topo:Perguntas frequentes|Procure por uma palavra ou navegue pelos temas.}}
@@ -275,7 +275,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 <form class="form" data-form novalidate>
 <label for="f-nome">Seu nome<input id="f-nome" name="nome" autocomplete="name"></label>
 <label for="f-idade">Idade do paciente<input id="f-idade" name="idade" placeholder="Ex.: 3 anos, 2 meses"></label>
-<label for="f-as">O que você procura?<select id="f-as" name="assunto"><option>Primeira consulta odontopediátrica</option><option>Prevenção e limpeza</option><option>Avaliação do freio lingual</option><option>Atendimento de criança com TEA</option><option>Criança com medo</option><option>Dor, cárie ou canal</option><option>Traumatismo dentário</option><option>Ortodontia ou Invisalign</option><option>Atendimento para adultos</option><option>Outro assunto</option></select></label>
+<label for="f-as">O que você procura?<select id="f-as" name="assunto"><option>Primeira consulta odontopediátrica</option><option>Prevenção e limpeza</option><option>Avaliação do freio lingual</option><option>Atendimento de criança com TEA</option><option>Criança com medo</option><option>Dor, cárie ou canal</option><option>Traumatismo dentário</option><option>Ortodontia ou Invisalign®</option><option>Atendimento para adultos</option><option>Outro assunto</option></select></label>
 <label for="f-un">Unidade<select id="f-un" name="unidade"><option>Sem preferência</option><option>Faria Lima</option><option>Vila Clementino</option></select></label>
 <label for="f-msg">Quer contar mais alguma coisa? (opcional)<textarea id="f-msg" name="msg" rows="3"></textarea></label>
 <p class="err" role="alert" hidden></p>

@@ -67,12 +67,12 @@ crosp: 108750
 foto: equipe-juliana-camargo.webp
 area: Ortodontia e ortopedia facial
 cat: orto adultos
-resumo: Atua em ortodontia, ortopedia facial dos maxilares e Invisalign.
+resumo: Atua em ortodontia, ortopedia facial dos maxilares e Invisalign®.
 servicos: ortodontia-infantil, ortopedia-funcional-dos-maxilares, invisalign, extracao-dente-de-leite
 ---
 - Cirurgiã-dentista pela Unicamp
 - Especialização em Ortodontia e Ortopedia Facial dos Maxilares pela SPO
-- Invisalign Doctor
+- Invisalign® Doctor
 - Credenciada pela Easy Solution
 - Residência em Cirurgia Oral Menor pela Santa Casa de Misericórdia
 
@@ -81,9 +81,9 @@ tipo: prof
 nome: Dra. Flávia Caires
 crosp: 116023
 foto: equipe-flavia-caires.webp
-area: Ortodontia e Invisalign
+area: Ortodontia e Invisalign®
 cat: orto adultos
-resumo: Atua em ortodontia, ortopedia facial e tratamentos com Invisalign para crianças, adolescentes e adultos.
+resumo: Atua em ortodontia, ortopedia facial e tratamentos com Invisalign® para crianças, adolescentes e adultos.
 servicos: invisalign, ortodontia-infantil, ortopedia-funcional-dos-maxilares
 ---
 - Cirurgiã-dentista pela USP

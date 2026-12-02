@@ -149,18 +149,18 @@ Estabilizamos primeiro dor e infecção. Depois definimos a mordida e a ordem do
 === invisalign
 tipo: servico
 marca: studio
-nome: Invisalign
+nome: Invisalign®
 resumo: Alinhadores transparentes com escaneamento iTero e acompanhamento ortodôntico.
-title: Invisalign em São Paulo | Family Tree Studio
-desc: Invisalign em São Paulo para adultos e adolescentes, com escaneamento intraoral iTero e acompanhamento ortodôntico. Faria Lima e Vila Clementino.
-h1: Invisalign em São Paulo
+title: Invisalign® em São Paulo | Family Tree Studio
+desc: Invisalign® em São Paulo para adultos e adolescentes, com escaneamento intraoral iTero e acompanhamento ortodôntico. Faria Lima e Vila Clementino.
+h1: Invisalign® em São Paulo
 lead: Alinhadores transparentes e removíveis, com planejamento digital e acompanhamento ortodôntico.
 img: ortodontia-adolescente.webp|Adolescente sorrindo em avaliação ortodôntica
-wa: Olá! Gostaria de informações sobre o tratamento com Invisalign.
+wa: Olá! Gostaria de informações sobre o tratamento com Invisalign®.
 equipe: flavia-caires, juliana-camargo
 rel: ortodontia-infantil, studio/odontologia-estetica, studio/prevencao-e-limpeza
 ---
-> Invisalign é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
+> Invisalign® é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
 
 ## Como funciona
 1. **Avaliação.** Dentes, mordida, gengiva e objetivos.
