@@ -314,12 +314,25 @@ iframe.mapa{padding:0;display:block}
 .form .err{color:#b30f26;font-size:.9rem;margin:0}
 
 /* Rodapé */
-.rodape{background:var(--roxo-esc);color:#d8c9dd;font-size:.9rem;line-height:1.55}
-.rodape .wrap{padding-block:56px 110px;display:grid;gap:40px}
-.rod-g{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:32px}
-.rodape a{color:#fff;text-decoration:none}.rodape a:hover{text-decoration:underline}
-.rodape h3{color:var(--agua);font-size:.95rem;margin-bottom:12px}.rodape li{padding:3px 0}
-.rod-l{border-top:1px solid #ffffff2b;padding-top:24px;display:grid;gap:6px;font-size:.82rem}
+/* Rodapé enxuto: logo, unidades e contatos */
+.rodape{background:var(--roxo-esc);color:#d8c9dd;font-size:.9rem;line-height:1.5}
+.rodape .wrap{padding-block:44px 104px;display:grid;gap:30px}
+.rodape a{color:#fff;text-decoration:none}
+.rod-g{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"logo cont" "unid unid";gap:28px 44px;align-items:center}
+.rod-logo{grid-area:logo}.rod-cont{grid-area:cont}.rod-unid{grid-area:unid}
+.rod-logo img{width:150px;height:auto}
+.rod-unid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rod-u,.rod-c{display:flex;align-items:center;gap:12px;border-radius:18px;transition:background .25s,transform .25s}
+.rod-u{padding:12px 18px 12px 12px;border:1px solid #ffffff24;font-size:.86rem;color:#d8c9dd!important}
+.rod-u b{display:block;color:#fff;font-size:.95rem;margin-bottom:2px}
+.rod-u:hover,.rod-c:hover{background:#ffffff14;transform:translateY(-2px)}
+.rod-u i,.rod-c i{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:#ffffff1a;color:var(--agua)}
+.rod-u svg,.rod-c svg{width:20px;height:20px}
+.rod-cont{display:flex;flex-wrap:wrap;gap:8px 18px;justify-self:end}
+.rod-c{padding:6px 14px 6px 6px;font-weight:600}
+.rod-c small{display:block;font-weight:400;font-size:.76rem;color:#bfaec5}
+.rod-l{border-top:1px solid #ffffff22;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:.8rem;color:#bfaec5}
+.rod-l a{text-decoration:underline;text-underline-offset:3px;color:#d8c9dd}
 .ck{position:fixed;left:20px;bottom:20px;z-index:110;background:#fff;border-radius:var(--r);padding:22px;max-width:400px;box-shadow:0 16px 50px -12px #0006;display:grid;gap:14px;font-size:.9rem}
 .ck div{display:flex;gap:10px}.ck button{border-radius:99px;border:1.5px solid var(--roxo);background:#fff;padding:10px 18px;flex:1;font-weight:600}
 
@@ -336,14 +349,14 @@ iframe.mapa{padding:0;display:block}
   .grade,.arts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .colagem{justify-self:center;max-width:440px}
   .fases{display:flex;overflow-x:auto;gap:6px;padding:8px 0 10px}.fases::before{display:none}.fase{flex:0 0 96px}
-  .lado{position:static}.rod-g{grid-template-columns:1fr 1fr}
+  .lado{position:static}.rod-g{grid-template-columns:1fr;grid-template-areas:"logo" "unid" "cont"}.rod-unid{grid-template-columns:1fr}.rod-cont{display:grid;justify-self:start}
   .int .heroi-in>img{max-height:280px}
   .ficha .ft{max-width:280px}
 }
 @media(max-width:560px){
   body{font-size:16px}
   .grade,.arts{grid-template-columns:minmax(0,1fr)}.equipe{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
-  .rod-g{grid-template-columns:1fr}
+  .rod-u{width:100%}
   .partic{padding:24px}
   .fixo{right:16px;bottom:max(16px,env(safe-area-inset-bottom))}
   .btn>span:first-child{padding-inline:22px}

@@ -124,14 +124,16 @@ function Menu($r, $x) {
 "@
 }
 function Rodape($r) {
-  $li = { param($ls) ($ls | ForEach-Object { "<li><a href='$r$_/'>$(Esc $P[$_].nome)</a></li>" }) -join '' }
+  # Rodapé enxuto: só unidades e contatos.
+  $ig = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.400" cy="6.600" r="1.100" fill="currentColor" stroke="none"/></svg>'
+  $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>'
+  $un = ($unids | ForEach-Object { "<a class='rod-u' href='$r$($_.slug)/'><i>$pin</i><span><b>Unidade $(Esc $_.nome)</b>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</span></a>" }) -join ''
   @"
-<footer class="rodape"><div class="tri"></div><div class="wrap"><div class="rod-g">
-<div style="display:grid;gap:16px;align-content:start"><img src="${r}assets/img/logo-branco.webp" width="180" height="60" alt="Family Tree Odontologia" loading="lazy"><p>Cuidado que acompanha cada fase da vida.</p><p>WhatsApp <a href="$(WaUrl 'Olá! Gostaria de agendar uma consulta na Family Tree.')" target="_blank" rel="noopener" data-local="rodape">(11) 97575-8205</a></p><p>Instagram <a href="https://www.instagram.com/familytreeodontologia/" target="_blank" rel="noopener">@familytreeodontologia</a><br><a href="https://www.instagram.com/fernandaabreuodontopediatra/" target="_blank" rel="noopener">@fernandaabreuodontopediatra</a></p></div>
-<div><h3>Odontopediatria</h3><ul>$(& $li @('odontopediatria','primeira-consulta-infantil','odontologia-para-bebes','frenectomia-a-laser','dentista-para-autismo','sedacao-infantil','traumatismo-dentario-infantil'))</ul></div>
-<div><h3>Clínica</h3><ul>$(& $li @('family-tree-studio','invisalign','equipe','estrutura-e-espaco','atendimento-particular','perguntas-frequentes','blog'))</ul></div>
-<div><h3>Unidades</h3><ul>$(($unids | ForEach-Object { "<li style='padding-bottom:12px'><a href='$r$($_.slug)/'>$(Esc $_.nome)</a><br>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</li>" }) -join '')</ul></div></div>
-<div class="rod-l"><span>Family Tree Odontologia, CROSP 024190. Responsável técnica: Dra. Fernanda Abreu, CROSP 116020.</span><span>O conteúdo deste site é informativo e não substitui a avaliação profissional. <a href="${r}politica-de-privacidade/">Política de privacidade</a></span></div></div></footer>
+<footer class="rodape"><div class="tri"></div><div class="wrap">
+<div class="rod-g"><a class="rod-logo" href="$(if($r){$r}else{'./'})"><img src="${r}assets/img/logo-branco.webp" width="180" height="60" alt="Family Tree Odontologia" loading="lazy"></a>
+<div class="rod-unid">$un</div>
+<div class="rod-cont"><a class="rod-c" href="$(WaUrl 'Olá! Gostaria de agendar uma consulta na Family Tree.')" target="_blank" rel="noopener" data-local="rodape"><i>$IWA</i><span><small>WhatsApp</small>(11) 97575-8205</span></a><a class="rod-c" href="https://www.instagram.com/fernandaabreuodontopediatra/" target="_blank" rel="noopener"><i>$ig</i><span><small>Instagram</small>@fernandaabreuodontopediatra</span></a></div></div>
+<div class="rod-l"><span>Family Tree Odontologia · CROSP 024190 · Responsável técnica: Dra. Fernanda Abreu, CROSP 116020</span><a href="${r}politica-de-privacidade/">Política de privacidade</a></div></div></footer>
 "@
 }
 
@@ -140,7 +142,7 @@ function Schema($x) {
   $url = Url $x.slug
   $g = New-Object System.Collections.ArrayList
   $clinica = { param($u) [ordered]@{ '@type' = 'Dentist'; '@id' = "$BASE$($u.slug)/#clinica"; name = "Family Tree Odontologia - $($u.nome)"; url = (Url $u.slug); telephone = '+55 11 97575-8205'; email = $u.email; image = "${BASE}assets/img/og.jpg"; parentOrganization = @{ '@id' = "${BASE}#org" }; address = [ordered]@{ '@type' = 'PostalAddress'; streetAddress = $u.endereco; addressLocality = 'São Paulo'; addressRegion = 'SP'; addressCountry = 'BR' }; areaServed = 'São Paulo' } }
-  [void]$g.Add([ordered]@{ '@type' = 'Organization'; '@id' = "${BASE}#org"; name = 'Family Tree Odontologia'; alternateName = @('Family Tree Odontopediatria', 'Family Tree Studio'); url = $BASE; logo = "${BASE}assets/img/logo.webp"; telephone = '+55 11 97575-8205'; sameAs = @('https://www.instagram.com/familytreeodontologia/', 'https://www.instagram.com/fernandaabreuodontopediatra/'); department = @($unids | ForEach-Object { @{ '@id' = "$BASE$($_.slug)/#clinica" } }) })
+  [void]$g.Add([ordered]@{ '@type' = 'Organization'; '@id' = "${BASE}#org"; name = 'Family Tree Odontologia'; alternateName = @('Family Tree Odontopediatria', 'Family Tree Studio'); url = $BASE; logo = "${BASE}assets/img/logo.webp"; telephone = '+55 11 97575-8205'; sameAs = @('https://www.instagram.com/fernandaabreuodontopediatra/', 'https://www.instagram.com/familytreeodontologia/'); department = @($unids | ForEach-Object { @{ '@id' = "$BASE$($_.slug)/#clinica" } }) })
   [void]$g.Add([ordered]@{ '@type' = 'WebSite'; '@id' = "${BASE}#site"; url = $BASE; name = 'Family Tree Odontologia'; inLanguage = 'pt-BR'; publisher = @{ '@id' = "${BASE}#org" } })
   [void]$g.Add([ordered]@{ '@type' = 'WebPage'; '@id' = "$url#pagina"; url = $url; name = $x.title; description = $x.desc; inLanguage = 'pt-BR'; isPartOf = @{ '@id' = "${BASE}#site" } })
   if ($x.slug -in 'home', 'unidades', 'contato') { foreach ($u in $unids) { [void]$g.Add((& $clinica $u)) } }
