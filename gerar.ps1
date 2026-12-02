@@ -2,6 +2,8 @@
 # Uso: clique direito > Executar com o PowerShell  (ou: powershell -ExecutionPolicy Bypass -File gerar.ps1)
 $ErrorActionPreference = 'Stop'
 $BASE = 'https://www.familytreeodontologia.com.br/'
+$PREVIA = $true    # $true = versão de teste no GitHub Pages: fora do Google. Troque para $false ao publicar no domínio.
+$RAIZ404 = '/familytree_site/'   # pasta do site no GitHub Pages; ao publicar no domínio, use '/'
 $GTM = ''          # ao publicar, preencha com o ID do Google Tag Manager (ex.: GTM-XXXXXXX)
 $FONE = '5511975758205'
 $OUT = "$PSScriptRoot\site"
@@ -201,12 +203,12 @@ function Corpo($x, $r) {
 $mapa = @()
 foreach ($x in $P.Values) {
   $prof = if ($x.slug -in 'home', '404') { 0 } else { ($x.slug -split '/').Count }
-  $r = '../' * $prof; if ($x.slug -eq '404') { $r = '/' }
+  $r = '../' * $prof; if ($x.slug -eq '404') { $r = $RAIZ404 }
   if ($x.tipo -eq 'prof') { $x.title = "$($x.nome) | $($x.area) | Family Tree"; $x.desc = "$($x.nome), $($x.area.ToLower()), na Family Tree Odontologia em São Paulo. Conheça a formação e as áreas de atuação." }
   if ($x.tipo -eq 'artigo') { $x.title = "$($x.title) | Family Tree" }
   elseif ($x.tipo -eq 'servico' -and $x.title -notmatch 'Family Tree') { $x.title = "$($x.title) | Family Tree" }
   # fora do índice: perfis sem CRO, artigos sem revisão, política em minuta e 404
-  $noindex = ($x.tipo -eq 'prof' -and -not $x.crosp) -or ($x.tipo -eq 'artigo' -and $x.revisado -ne 'sim') -or $x.slug -in '404', 'politica-de-privacidade'
+  $noindex = ($x.tipo -eq 'prof' -and -not $x.crosp) -or ($x.tipo -eq 'artigo' -and $x.revisado -ne 'sim') -or $x.slug -in '404', 'politica-de-privacidade' -or $PREVIA
   $corpo = Corpo $x $r
   $canon = Url $x.slug
   $final = if ($x.slug -in 'contato', 'politica-de-privacidade') { '' } else { "<section class='final'><div class='wrap'><h2>$(if($x.marca -eq 'studio'){'Vamos conversar sobre o seu tratamento?'}else{'Vamos conversar sobre o cuidado da sua família?'})</h2><p>Conte o que vocês precisam. Indicamos o profissional, a unidade e o melhor horário.</p>$(Btn 'Quero agendar' $x.wa '' 'final')</div></section>" }
@@ -254,7 +256,7 @@ $(if($corpo -match 'class=.gal'){'<dialog class="luz" aria-label="Imagem ampliad
   $dir = if ($x.slug -in 'home', '404') { $OUT } else { Join-Path $OUT ($x.slug -replace '/', '\') }
   New-Item -ItemType Directory -Force $dir | Out-Null
   [IO.File]::WriteAllText((Join-Path $dir $(if ($x.slug -eq '404') { '404.html' } else { 'index.html' })), $html, $utf8)
-  if (-not $noindex) { $mapa += "<url><loc>$canon</loc><lastmod>$hoje</lastmod></url>" }
+  if (-not $noindex -or $PREVIA) { $mapa += "<url><loc>$canon</loc><lastmod>$hoje</lastmod></url>" }
 }
 
 # ---------- arquivos técnicos ----------
