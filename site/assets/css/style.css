@@ -134,7 +134,20 @@ h1 em,em.brilho{font-style:normal}
   .nums .n-eq{grid-column:1/-1;padding-left:0}.nums .n-eq::before{display:none}
   .n-eq dd{flex-direction:row;align-items:center}.n-eq dt{max-width:none}
 }
-@media (max-width:480px){.nums{flex-direction:column}.nums div+div{padding-left:0}.nums div+div::before{display:none}}
+/* Celular: 2 destaques lado a lado e o terceiro centralizado embaixo, em cartões */
+@media (max-width:480px){
+  .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center}
+  .nums div,.nums div+div{padding:16px 6px 14px;background:#fff;border-radius:20px;box-shadow:0 14px 30px -22px #47215466;justify-items:center}
+  .nums div+div::before{display:none}
+  .nums dd{flex-direction:column;align-items:center;gap:8px}
+  .nums dt{padding-left:0;font-size:.78rem;max-width:12em}
+  .nums .v{font-size:1.65rem;justify-content:center}
+  .nums svg{width:40px;height:40px}
+  .nums .n-eq{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
+}
+/* Foto do topo da Family Tree Studio: arco com sombra, sem a faixa creme da arte */
+.studio .heroi-in>img[src*="studio-home"]{aspect-ratio:433/455;object-fit:cover;object-position:50% 18%;border-radius:200px 200px 28px 28px;box-shadow:0 30px 50px -28px #4F3B4599,0 0 0 10px #ffffff88}
+@media (max-width:860px){.studio .heroi-in>img[src*="studio-home"]{max-height:none;width:min(78%,320px)}}
 
 /* Avaliações do Google (logo abaixo do herói) */
 .avs-sec{padding-block:clamp(44px,6vw,80px) clamp(36px,5vw,64px);overflow:clip}
