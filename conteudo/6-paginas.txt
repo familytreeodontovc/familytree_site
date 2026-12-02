@@ -47,7 +47,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 </div></section>
 
 <section class="sec sec-roxo"><div class="wrap duo">
-<div><div class="cab" style="margin-bottom:24px"><h2>A adaptação faz parte da consulta</h2><p>Não colocamos a criança na cadeira e começamos. Primeiro vem o vínculo. Veja como usamos o tempo da primeira consulta.</p></div>
+<div><div class="cab" style="margin-bottom:24px"><h2>A adaptação é uma parte muito importante da consulta</h2><p>Antes de qualquer procedimento, vem o vínculo e a conexão com a criança, sempre no tempo dela. Veja como é a primeira consulta, passo a passo.</p></div>
 <div class="passos">
 <button class="passo" aria-expanded="true"><span><strong>Chegar e brincar</strong><em>Recepção lúdica, casinha e videogame. A criança conhece o lugar antes de conhecer o consultório.</em></span></button>
 <button class="passo" aria-expanded="false"><span><strong>Conversar com a família</strong><em>Histórico de saúde, rotina, hábitos, alimentação e o que preocupa vocês.</em></span></button>

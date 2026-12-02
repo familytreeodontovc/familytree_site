@@ -88,7 +88,6 @@
         c2.append(it);
       });
       reanima(c2);
-      abre($('.nec-it', c2), true);
     };
     const escolhe = b => {
       quem = b.dataset.quem;
