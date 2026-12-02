@@ -70,9 +70,9 @@ function Texto-Html($txt, $r) {
 }
 function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (($f | ForEach-Object { "<details><summary>$(Esc $_[0])</summary><div><p>$(Esc $_[1])</p></div></details>" }) -join "`n") + '</div>' }
 function Card($s, $r) { $x = $P[$s]; if (-not $x) { throw "Serviço inexistente: $s" }; "<a class='serv' href='$r$s/'><h3>$(Esc $x.nome) $ISETA</h3><p>$(Esc $x.resumo)</p></a>" }
-function FotoProf($x, $r) { if ($x.foto) { Img $x.foto $x.nome $r } else { "<span class='semfoto'>$(Img 'logo-branco.webp' '' $r)</span>" } }
+function FotoProf($x, $r) { if ($x.foto) { Img $x.foto $x.nome $r } else { "<span class='semfoto'>$(Img $(if ($x.marca -eq 'studio') { 'logo-studio-marca.webp' } else { 'logo-branco.webp' }) '' $r)</span>" } }
 function Cro($x) { if ($x.crosp) { "CROSP $($x.crosp)" } else { 'CROSP a confirmar' } }
-function ProfCard($s, $r) { $x = $P["equipe/$s"]; if (-not $x) { throw "Prof: $s" }; "<a class='prof' data-cat='$($x.cat)' href='${r}equipe/$s/'><span class='ft'>$(FotoProf $x $r)</span><h3>$(Esc $x.nome)</h3><span>$(Esc $x.area)</span><span class='reg'>$(Cro $x)</span></a>" }
+function ProfCard($s, $r) { $x = $P["equipe/$s"]; if (-not $x) { throw "Prof: $s" }; "<a class='prof' data-cat='$($x.cat)' data-marca='$($x.marca)' href='${r}equipe/$s/'><span class='ft'>$(FotoProf $x $r)</span><h3>$(Esc $x.nome)</h3><span>$(Esc $x.area)</span><span class='reg'>$(Cro $x)</span></a>" }
 function ArtCard($s, $r) { $x = $P[$s]; $c = if ($x.img -match '^blog-') { '' } else { 'class="forma"' }; $i = $x.img -split '\|'; "<a class='art' href='$r$s/'>$(Img $i[0] $i[1] $r "loading='lazy' $c")<small>$(Esc $x.tema)</small><h3>$(Esc $x.nome)</h3><p>$(Esc $x.desc)</p></a>" }
 $servicos = @($P.Values | Where-Object { $_.tipo -eq 'servico' })
 $profs = @($P.Values | Where-Object { $_.tipo -eq 'prof' })
@@ -232,7 +232,7 @@ $(if($noindex){'<meta name="robots" content="noindex, follow">'}else{"<link rel=
 <meta property="og:url" content="$canon">
 <meta property="og:image" content="${BASE}assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#5C3D67">
+<meta name="theme-color" content="$(if($x.marca -eq 'studio'){'#69515B'}else{'#5C3D67'})">
 <link rel="icon" href="${r}assets/img/icone.webp" type="image/webp">
 <link rel="preload" href="${r}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${r}assets/css/style.css?v=$VCSS">
@@ -241,7 +241,7 @@ $(if($noindex){'<meta name="robots" content="noindex, follow">'}else{"<link rel=
 </head>
 <body class="$(if($x.slug -ne 'home'){'int'}) $(if($x.marca -eq 'studio'){'studio'})" data-root="$r" data-slug="$($x.slug)" data-marca="$($x.marca)" data-gtm="$GTM">
 <a class="pula" href="#conteudo">Ir para o conteúdo</a>
-<header class="topo"><div class="wrap topo-in"><a class="logo" href="$(if($r){$r}else{'./'})"><img src="${r}assets/img/logo.webp" width="264" height="87" alt="Family Tree Odontologia"></a>
+<header class="topo"><div class="wrap topo-in"><a class="logo" href="$(if($r){$r}else{'./'})">$(if($x.marca -eq 'studio'){"<img src='${r}assets/img/logo-studio.webp' width='274' height='87' alt='Family Tree Studio'>"}else{"<img src='${r}assets/img/logo.webp' width='264' height='87' alt='Family Tree Odontologia'>"})</a>
 $(Menu $r $x)
 $(Btn 'Quero agendar' $x.wa 'btn-p' 'cabecalho')
 <button class="hamb" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>

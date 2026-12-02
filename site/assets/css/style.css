@@ -259,10 +259,16 @@ iframe.mapa{padding:0;display:block}
 .final h2{color:#fff;max-width:20em}.final p{max-width:40em}
 
 /* Studio: mesma marca, tom adulto */
-.studio{--neve:#F3F1F4}
-.studio .heroi{background:var(--roxo-esc);color:#e9dfec}
-.studio .heroi h1{color:#fff;font-weight:500}.studio h2{font-weight:500}
-.studio .heroi .tag{background:none;color:#fff}.studio .heroi .migas,.studio .heroi .migas a,.studio .heroi .reg{color:#cbb9d1}
+/* Family Tree Studio (adultos): cores do logo da Studio — ameixa, oliva, bege e creme */
+.studio{--roxo:#69515B;--roxo-esc:#4F3B45;--vermelho:#9C946B;--agua:#C4AA85;--teal:#8C8660;--teal-txt:#6B6544;--neve:#FAF4EC;--menta:#F4ECDF;--lilas:#F3ECE3;--linha:#E8DED0}
+.studio .heroi{background:#F8F0E4}
+.studio .heroi h1{color:var(--roxo);font-weight:500}.studio h2{font-weight:500}
+.studio .heroi .tag{background:#fff;border-color:var(--vermelho);color:var(--roxo)}
+.studio .heroi::before{background:radial-gradient(circle,#C4AA85 0,transparent 68%)}.studio .heroi::after{background:radial-gradient(circle,#B9B38A 0,transparent 68%)}
+.studio .logo img{width:164px}
+@media(max-width:1200px){.studio .logo img{width:143px}}
+.prof[data-marca=studio] .semfoto,.studio .semfoto{background:#F3EADC;box-shadow:8px 6px 0 #9C946B}
+.prof[data-marca=studio] .semfoto img,.studio .semfoto img{width:44%!important}
 .studio .serv,.studio .caixa,.studio .prosa .dest{border-radius:10px}
 
 /* Central de conhecimento */

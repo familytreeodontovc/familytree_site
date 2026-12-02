@@ -115,6 +115,7 @@ servicos: canal-em-dente-de-leite
 
 === equipe/vinicius-braz
 tipo: prof
+marca: studio
 nome: Dr. Vinicius Braz
 crosp:
 foto: equipe-vinicius-braz.webp
@@ -127,6 +128,7 @@ servicos: studio/clinica-geral, studio/prevencao-e-limpeza, studio/reabilitacao-
 
 === equipe/cybele-goncalves
 tipo: prof
+marca: studio
 nome: Dra. Cybele Gonçalves
 crosp:
 foto:
