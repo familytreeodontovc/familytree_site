@@ -93,8 +93,12 @@ $arts = @($P.Values | Where-Object { $_.tipo -eq 'artigo' })
 $unids = @($P.Values | Where-Object { $_.tipo -eq 'unidade' })
 
 function Unidades($r) {
+  # Mapa do Google já aberto, com o pin de cada unidade
+  $pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>'
+  $rota = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>'
   '<div class="unids">' + (($unids | ForEach-Object {
-    "<article class='unid'><div class='mapa'><button type='button' class='chip' data-mapa='$(Esc $_.mapa)' data-titulo='unidade $(Esc $_.nome)'>Ver no mapa</button></div><div><h3>Unidade $(Esc $_.nome)</h3><p>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</p><p>$(Esc $_.lead)</p>$(Btn "Agendar na $($_.nome)" $_.wa 'btn-p' 'unidade' $_.nome)<p><a class='liga' href='$r$($_.slug)/'>Conhecer a unidade</a></p></div></article>" }) -join '') + '</div>'
+    $q = [Uri]::EscapeDataString($_.mapa)
+    "<article class='unid'><div class='u-mapa'><iframe src='https://maps.google.com/maps?q=$q&amp;z=16&amp;output=embed' title='Mapa da unidade $(Esc $_.nome)' loading='lazy' referrerpolicy='no-referrer-when-downgrade' allowfullscreen></iframe><a class='u-rota' href='https://www.google.com/maps/dir/?api=1&amp;destination=$q' target='_blank' rel='noopener'>$rota Como chegar</a></div><div class='u-info'><span class='u-tag'>Unidade</span><h3>$(Esc $_.nome)</h3><p class='u-end'><i>$pin</i><span>$(Esc $_.endereco)<br>$(Esc $_.bairro), São Paulo/SP</span></p><p>$(Esc $_.lead)</p><div class='acoes'>$(Btn "Agendar na $($_.nome)" $_.wa 'btn-p' 'unidade' $_.nome)<a class='liga' href='$r$($_.slug)/'>Conhecer a unidade</a></div></div></article>" }) -join '') + '</div>'
 }
 function Particular($r) { "<div class='partic'><p><strong>Atendimento odontológico particular, especializado e personalizado.</strong> Emitimos nota fiscal para solicitação de reembolso, conforme as condições do seu plano.</p><a class='liga' href='${r}atendimento-particular/'>Como funciona</a></div>" }
 function Lado($r, $x) {

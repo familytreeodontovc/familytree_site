@@ -257,11 +257,24 @@ h1 em,em.brilho{font-style:normal}
 
 /* Unidades */
 .unids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.unid{background:#fff;border-radius:var(--r);overflow:hidden;display:grid;grid-template-rows:auto 1fr;border:1.5px solid var(--linha)}
+.unid{background:#fff;border-radius:28px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;border:1.5px solid var(--linha);box-shadow:0 26px 50px -38px #47215466;transition:transform .45s cubic-bezier(.3,1.4,.5,1),box-shadow .45s}
+.unid:hover{transform:translateY(-4px);box-shadow:0 32px 56px -36px #47215480}
+/* Unidades: mapa do Google com pin, endereço e ações */
+.u-mapa{position:relative;height:300px;background:var(--menta)}
+.u-mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.u-rota{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--roxo);font-weight:700;font-size:.88rem;text-decoration:none;padding:10px 16px;border-radius:99px;box-shadow:0 10px 24px -10px #0006;transition:transform .25s,background .25s,color .25s}
+.u-rota svg{width:17px;height:17px;color:var(--teal)}
+.u-rota:hover{transform:translateY(-2px);background:var(--roxo);color:#fff}.u-rota:hover svg{color:#fff}
+.u-info{padding:26px 28px 30px;display:grid;gap:12px;align-content:start}
+.u-tag{justify-self:start;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-txt);background:var(--menta);border-radius:99px;padding:5px 12px}
+.u-info h3{font-size:clamp(1.4rem,2.4vw,1.7rem);margin:0}
+.u-end{display:flex;gap:12px;align-items:flex-start;margin:0;font-weight:600;color:var(--texto)}
+.u-end i{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--agua) 30%,#fff);color:var(--teal-txt)}
+.u-end svg{width:19px;height:19px}
+.u-info>p:not(.u-end){margin:0;color:var(--suave)}
+.u-info .acoes{margin-top:6px}
 .mapa{height:230px;border:0;width:100%;background:var(--menta);display:grid;place-items:center;padding:20px;text-align:center}
 iframe.mapa{padding:0;display:block}
-.unid>div:not(.mapa){padding:28px;display:grid;gap:14px;align-content:start}
-.unid .mapa{align-content:center;justify-items:center;gap:14px;background:radial-gradient(circle at 50% 50%,#fff 0 60px,transparent 61px),repeating-radial-gradient(circle at 50% 50%,#cfe9e5 0 2px,transparent 2px 44px),var(--menta)}
 .dados{margin:0;display:grid;gap:12px}.dados dt{font-size:.82rem;color:var(--suave)}.dados dd{margin:0;font-weight:500;color:var(--roxo)}
 
 /* Particular */

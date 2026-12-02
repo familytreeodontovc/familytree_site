@@ -66,7 +66,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 
 <section class="sec sec-neve"><div class="wrap">
 <div class="cab"><h2>Uma equipe, várias especialidades</h2><p>Cada paciente é direcionado ao profissional mais adequado à idade e à necessidade.</p></div>
-<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,iasmim-barros,amanda-coelho,juliana-camargo,flavia-caires,vinicius-braz}}</div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho,iasmim-barros,gil,juliana-camargo,flavia-caires,vinicius-braz,cybele-goncalves}}</div>
 <p style="margin-top:36px"><a class="liga" href="{{r}}equipe/">Conhecer toda a equipe</a></p>
 </div></section>
 
