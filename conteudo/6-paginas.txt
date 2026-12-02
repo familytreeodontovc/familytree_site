@@ -59,7 +59,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 
 <section class="sec sec-neve"><div class="wrap">
 <div class="cab"><h2>Odontopediatria especializada em diferentes necessidades</h2></div>
-<div class="dests">{{destaques:frenectomia-a-laser,odontologia-para-bebes,dentista-para-autismo,prevencao-e-limpeza-infantil,sedacao-infantil,tratamento-de-caries-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
+<div class="dests">{{destaques:frenectomia-a-laser,odontopediatria/primeira-consulta-bebe,dentista-para-autismo,prevencao-e-limpeza-infantil,sedacao-infantil,tratamento-de-caries-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
 <p style="margin-top:32px"><a class="liga" href="{{r}}odontopediatria/">Todos os cuidados em odontopediatria</a></p>
 </div></section>
 
@@ -202,8 +202,8 @@ wa: Olá! Gostaria de agendar uma consulta com odontopediatra.
 {{pilar:01|prevencao|Prevenção e acompanhamento|Construindo hábitos saudáveis desde os primeiros anos de vida.|consulta-06.webp|Criança sorri durante consulta odontopediátrica na Family Tree|verde
 - Primeira consulta odontopediátrica | odontopediatria/primeira-consulta | consulta
 - Prevenção e limpeza | prevencao-e-limpeza-infantil | limpeza
-- Odontologia para bebês | odontologia-para-bebes | bebe
-- Acompanhamento do desenvolvimento dentário | nascimento-dos-primeiros-dentes | erupcao | Acompanhamento do nascimento e da troca dos dentes, com orientações para cada etapa da dentição.
+- Odontologia para bebês | odontopediatria/primeira-consulta-bebe | bebe
+- Acompanhamento do desenvolvimento dentário | odontopediatria/nascimento-primeiros-dentes | erupcao | Acompanhamento do nascimento e da troca dos dentes, com orientações para cada etapa da dentição.
 }}
 {{pilar:02|adaptacao|Adaptação e atendimento especializado|Respeitando as particularidades e necessidades de cada criança.|consulta-02.webp|Crianças e dentista juntas no consultório da Family Tree|roxo
 - Adaptação odontológica infantil | dentista-infantil-com-medo | adaptacao | Aproximação gradual e lúdica, para que a criança conheça o consultório, os instrumentos e a equipe no seu tempo.

@@ -84,7 +84,7 @@ function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (
 # Cartões de destaque da página inicial: cor e ícone próprios para cada cuidado
 $DEST = @{
   'frenectomia-a-laser' = @('#b03a5b', '#f2a7bb', '<path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path class="cor" d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/><path d="M12 2.5v3M10.5 4h3"/>')
-  'odontologia-para-bebes' = @('#256e62', '#7EC7BE', '<circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path class="cor" d="M9.2 11.8v.1M14.8 11.8v.1"/>')
+  'odontopediatria/primeira-consulta-bebe' = @('#256e62', '#7EC7BE', '<circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path class="cor" d="M9.2 11.8v.1M14.8 11.8v.1"/>')
   'dentista-para-autismo' = @('#2b7bb9', '#9fd3f2', '<path d="M7 8.5a3.5 3.5 0 1 0 0 7c2.3 0 3.4-1.7 5-3.5s2.7-3.5 5-3.5a3.5 3.5 0 1 1 0 7c-2.3 0-3.4-1.7-5-3.5S9.3 8.5 7 8.5z"/>')
   'prevencao-e-limpeza-infantil' = @('#3d8230', '#81C06B', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
   'sedacao-infantil' = @('#5C3D67', '#c7a3d6', '<path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path class="cor" d="M16 3.5v3M14.5 5h3M20 8.5v2M19 9.5h2"/>')
@@ -99,7 +99,7 @@ $DENTE = '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5
 $ICO = @{
   consulta   = '<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path class="cor" d="M12 17.6s-2.9-1.6-2.9-3.4c0-1.5 1.9-2 2.9-.8 1-1.2 2.9-.7 2.9.8 0 1.8-2.9 3.4-2.9 3.4z"/>'
   limpeza    = $DEST['prevencao-e-limpeza-infantil'][2]
-  bebe       = $DEST['odontologia-para-bebes'][2]
+  bebe       = $DEST['odontopediatria/primeira-consulta-bebe'][2]
   erupcao    = '<path d="M3.5 20.5h17"/><path d="M6.5 20.5v-4M11 20.5v-7.5M15.5 20.5V10"/><path class="cor" d="M15.5 6.5c0-2 1.5-3.5 4-3.5 0 2.2-1.6 3.5-4 3.5zM15.5 6.5c0-1.6-1.2-2.8-3.2-2.8 0 1.8 1.3 2.8 3.2 2.8zM15.5 6.5V10"/>'
   adaptacao  = '<path d="M2.5 13.5h3.5l3.5 3h4a1.8 1.8 0 0 0 0-3.6H11"/><path d="M6 21H2.5v-7.5"/><path d="M13.5 16.5l4.6-2.6a1.8 1.8 0 0 1 2 3L14.5 21H9l-3-2"/><path class="cor" d="M15 9.6s-3-1.7-3-3.6c0-1.6 2-2.1 3-.9 1-1.2 3-.7 3 .9 0 1.9-3 3.6-3 3.6z"/>'
   medo       = '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path class="cor" d="M8.8 9.8v.4M15.2 9.8v.4"/>'
@@ -164,7 +164,7 @@ function Lado($r, $x) {
 }
 $FASES = @(
   @('Gestação', 'gestante.webp', 'Antes de nascer', 'A saúde bucal da gestante e o preparo para amamentar.', @('Avaliação e limpeza da gestante', 'Conversa sobre amamentação e bicos artificiais', 'Primeiros cuidados com o bebê'), 'pre-natal-odontologico'),
-  @('0 a 6 meses', 'amamentacao.webp', 'Primeiros meses', 'Mesmo sem dentes, a boca do bebê já pode ser avaliada.', @('Freio lingual e amamentação', 'Higiene, chupeta e mamadeira', 'Preparo para os primeiros dentes'), 'odontologia-para-bebes'),
+  @('0 a 6 meses', 'amamentacao.webp', 'Primeiros meses', 'Mesmo sem dentes, a boca do bebê já pode ser avaliada.', @('Freio lingual e amamentação', 'Higiene, chupeta e mamadeira', 'Preparo para os primeiros dentes'), 'odontopediatria/primeira-consulta-bebe'),
   @('6 meses a 2 anos', 'sala-amamentacao.webp', 'Primeiros dentes', 'O melhor momento para a primeira consulta de rotina.', @('Escova, pasta e quantidade certa de flúor', 'Introdução alimentar e açúcar', 'Vínculo com o dentista'), 'odontopediatria/primeira-consulta'),
   @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'dentista-infantil-com-medo'),
   @('6 a 9 anos', 'ortodontia-5-anos.webp', 'A troca dos dentes', 'Dentes permanentes chegando e a mordida se formando.', @('Avaliação de crescimento e mordida', 'Proteção dos molares permanentes', 'Trauma e cuidados no esporte'), 'ortopedia-funcional-dos-maxilares'),
@@ -182,7 +182,7 @@ function Menu($r, $x) {
   @"
 <nav class="nav" id="menu" aria-label="Principal">
 <div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil','odontologia-para-bebes','nascimento-dos-primeiros-dentes','pre-natal-odontologico'))</ul></div>
+<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil','odontopediatria/primeira-consulta-bebe','odontopediatria/nascimento-primeiros-dentes','pre-natal-odontologico'))</ul></div>
 <div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
 <div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil','estetica-e-saude-bucal-adolescentes'))</ul></div>
 <div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('amamentacao','avaliacao-freio-lingual','frenectomia-a-laser'))</ul></div></div></div></div>
@@ -359,6 +359,6 @@ $bots = 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot'
 [IO.File]::WriteAllText((Join-Path $OUT 'robots.txt'), (($bots | ForEach-Object { "User-agent: $_`nAllow: /`n" }) -join "`n") + "`nUser-agent: *`nAllow: /`n`nSitemap: ${BASE}sitemap.xml`n", $utf8)
 $ll = "# Family Tree Odontologia`n`n> Clínica odontológica particular em São Paulo, especializada em odontopediatria (Family Tree Odontopediatria) e com atendimento para adultos (Family Tree Studio). Unidades: Av. Brigadeiro Faria Lima, 1572, conj. 1619, e Rua Pedro de Toledo, 980, conj. 124 (Vila Clementino). WhatsApp (11) 97575-8205. Não atende convênios; emite nota fiscal para reembolso.`n`n## Serviços`n" + (($servicos | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)): $($_.resumo)" }) -join "`n") + "`n`n## Equipe`n" + (($profs | Where-Object { $_.crosp } | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)), CROSP $($_.crosp): $($_.area)" }) -join "`n") + "`n"
 [IO.File]::WriteAllText((Join-Path $OUT 'llms.txt'), $ll, $utf8)
-$red = [ordered]@{ 'primeira-consulta' = 'odontopediatria/primeira-consulta'; 'primeira-consulta-infantil' = 'odontopediatria/primeira-consulta'; 'frenectomia' = 'frenectomia-a-laser'; 'frenectomia-lingual' = 'frenectomia-a-laser'; 'ortodontia' = 'ortodontia-infantil'; 'pre-natal' = 'pre-natal-odontologico'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
+$red = [ordered]@{ 'nascimento-dos-primeiros-dentes' = 'odontopediatria/nascimento-primeiros-dentes'; 'odontologia-para-bebes' = 'odontopediatria/primeira-consulta-bebe'; 'primeira-consulta' = 'odontopediatria/primeira-consulta'; 'primeira-consulta-infantil' = 'odontopediatria/primeira-consulta'; 'frenectomia' = 'frenectomia-a-laser'; 'frenectomia-lingual' = 'frenectomia-a-laser'; 'ortodontia' = 'ortodontia-infantil'; 'pre-natal' = 'pre-natal-odontologico'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
 [IO.File]::WriteAllText((Join-Path $OUT '.htaccess'), "# Para hospedagem Apache. Ative somente na publicação.`nRewriteEngine On`nRewriteCond %{HTTPS} off [OR]`nRewriteCond %{HTTP_HOST} !^www\. [NC]`nRewriteRule ^ https://www.familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]`n" + (($red.Keys | ForEach-Object { "RewriteRule ^$_/?$ /$($red[$_])/ [L,R=301]" }) -join "`n") + "`nErrorDocument 404 /404.html`nAddType image/webp .webp`nAddType font/woff2 .woff2`n<IfModule mod_expires.c>`nExpiresActive On`nExpiresByType image/webp 'access plus 1 year'`nExpiresByType font/woff2 'access plus 1 year'`nExpiresByType text/css 'access plus 1 week'`nExpiresByType text/javascript 'access plus 1 week'`n</IfModule>`n<IfModule mod_deflate.c>`nAddOutputFilterByType DEFLATE text/html text/css text/javascript application/xml`n</IfModule>`n", $utf8)
 "OK: $($P.Count) páginas, $($mapa.Count) no sitemap"

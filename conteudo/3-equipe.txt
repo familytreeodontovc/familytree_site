@@ -6,7 +6,7 @@ foto: equipe-fernanda-abreu.webp
 area: Odontopediatria, bebês e freio lingual
 cat: odontopediatria bebes tea freio
 resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, crianças com TEA, aleitamento e avaliação do freio lingual.
-servicos: odontologia-para-bebes, dentista-para-autismo, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta
+servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
 - Bolsa Mérito Acadêmico USP/Queen Mary University of London
@@ -24,7 +24,7 @@ foto: equipe-adriana-esteves.webp
 area: Odontopediatria e manejo comportamental
 cat: odontopediatria bebes tea
 resumo: Atende bebês e crianças, com foco em manejo comportamental, crianças com TEA, traumatismos e urgências.
-servicos: odontologia-para-bebes, dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, odontopediatria/primeira-consulta
+servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
 - Especialista em Odontopediatria pela USP
@@ -53,7 +53,7 @@ foto: equipe-amanda-coelho.webp
 area: Odontopediatria, bebês e adaptação
 cat: odontopediatria bebes
 resumo: Atende bebês, crianças e adolescentes, com atenção especial à adaptação ao ambiente odontológico.
-servicos: odontologia-para-bebes, odontopediatria/primeira-consulta, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, nascimento-dos-primeiros-dentes, estetica-e-saude-bucal-adolescentes
+servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, odontopediatria/nascimento-primeiros-dentes, estetica-e-saude-bucal-adolescentes
 ---
 - Cirurgiã-dentista pela USP
 - Especialização em Odontopediatria pela FUNDECTO USP

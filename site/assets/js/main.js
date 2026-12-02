@@ -59,7 +59,7 @@
         ['Primeira consulta odontopediátrica', 'odontologia-para-bebes', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
         ['Avaliação de língua presa', 'avaliacao-freio-lingual', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
         ['Frenectomia a laser', 'frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
-        ['Nascimento dos primeiros dentes', 'nascimento-dos-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
+        ['Nascimento dos primeiros dentes', 'odontopediatria/nascimento-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
         ['Prevenção e higiene bucal', 'prevencao-e-limpeza-infantil', 'Orientações individualizadas sobre escovação, alimentação e hábitos para construir uma rotina saudável desde os primeiros anos de vida.']],
       crianca: [
         ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta', 'Uma consulta completa que une adaptação, construção de vínculo, avaliação da saúde bucal, prevenção e orientações à família, respeitando o tempo e as particularidades de cada criança.'],
@@ -257,7 +257,7 @@
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p', '.nd-tri li', '.nd-verde', '.nd-fatos>div', '.nd-arco', '.nd-sinais li', '.nd-alerta', '.nd-alivio>div', '.nd-passos li', '.nd-conversa', '.nd-aval li', '.nd-prev-foto', '.nd-prev-tx>*'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
@@ -288,4 +288,65 @@
       });
     }
   }
+})();
+
+/* Mapa interativo dos dentes de leite (página Nascimento dos primeiros dentes).
+   Idades de referência (meses) em que cada dente costuma nascer. */
+(() => {
+  const box = document.querySelector('[data-arco]');
+  if (!box) return;
+  const D = [ // nome, [superior min, max], [inferior min, max], tamanho
+    ['Incisivo central', [8, 12], [6, 10], 1],
+    ['Incisivo lateral', [9, 13], [10, 16], .9],
+    ['Canino', [16, 22], [17, 23], 1],
+    ['Primeiro molar', [13, 19], [14, 18], 1.35],
+    ['Segundo molar', [25, 33], [23, 31], 1.5]
+  ];
+  const ANG = [8, 25, 42, 61, 82];
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const svg = el('svg', { viewBox: '0 0 400 400', role: 'group', 'aria-label': 'Arcadas superior e inferior com os 20 dentes de leite' });
+  svg.append(el('path', { d: 'M60 184 C66 44 334 44 340 184', class: 'gum' }), el('path', { d: 'M60 216 C66 356 334 356 340 216', class: 'gum' }));
+  const t1 = el('text', { x: 200, y: 160, class: 'arc-l' }); t1.textContent = 'superior';
+  const t2 = el('text', { x: 200, y: 250, class: 'arc-l' }); t2.textContent = 'inferior';
+  svg.append(t1, t2);
+  const res = box.querySelector('[data-arco-resumo]');
+  const mostra = t => { res.textContent = t + '.'; };
+  const dentes = [];
+  [['sup', -1], ['inf', 1]].forEach(([arc, s]) => {
+    D.forEach(([nome, sup, inf, tam], i) => {
+      [-1, 1].forEach(lado => {
+        const a = ANG[i] * Math.PI / 180;
+        const x = 200 + lado * 136 * Math.sin(a), y = (arc === 'sup' ? 184 : 216) + s * 118 * Math.cos(a);
+        const rot = lado * ANG[i] * (arc === 'sup' ? 1 : -1);
+        const faixa = arc === 'sup' ? sup : inf;
+        const rotulo = `${nome} ${arc === 'sup' ? 'superior' : 'inferior'}: costuma nascer entre ${faixa[0]} e ${faixa[1]} meses`;
+        const g = el('g', { class: 'dente', transform: `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot})`, tabindex: 0, role: 'button', 'aria-label': rotulo });
+        const w = 19 * tam, h = i < 3 ? 25 : 20 * tam;
+        g.append(el('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: Math.min(w, h) * .45 }));
+        const tt = el('title', {}); tt.textContent = rotulo; g.append(tt);
+        g.addEventListener('click', () => mostra(rotulo));
+        g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostra(rotulo); } });
+        svg.append(g); dentes.push({ g, faixa });
+      });
+    });
+  });
+  box.querySelector('[data-arco-svg]').append(svg);
+  const r = box.querySelector('input'), mesTx = box.querySelector('[data-arco-mes]');
+  const idade = m => m === 0 ? 'recém-nascido' : m < 12 || m % 12 ? `${m} ${m === 1 ? 'mês' : 'meses'}` : `${m / 12} ${m === 12 ? 'ano' : 'anos'}`;
+  const atualiza = () => {
+    const m = +r.value; let ja = 0, nasc = 0;
+    dentes.forEach(({ g, faixa }) => {
+      const st = m > faixa[1] ? 3 : m >= faixa[0] ? 2 : 1;
+      g.setAttribute('data-st', st); if (st === 3) ja++; else if (st === 2) nasc++;
+    });
+    mesTx.textContent = idade(m);
+    r.style.setProperty('--p', (m / 36 * 100) + '%');
+    res.textContent = m < 6 ? 'Nesta idade, a maioria dos bebês ainda não tem dentes, mas a boca já pode ser avaliada pelo odontopediatra.'
+      : ja === 20 ? 'Nesta idade, os 20 dentes de leite costumam estar presentes.'
+      : ja === 0 ? `Nesta idade, os primeiros ${nasc} dentes costumam estar nascendo.`
+      : `Nesta idade, costumam ter nascido cerca de ${ja} dentes${nasc ? `, e outros ${nasc} podem estar nascendo` : ''}.`;
+  };
+  r.addEventListener('input', atualiza);
+  atualiza();
 })();

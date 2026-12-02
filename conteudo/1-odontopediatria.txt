@@ -12,7 +12,7 @@ lead: Cuidar do seu sorriso durante a gestação também é preparar a chegada d
 img: gestante.webp|Gestante em consulta de pré-natal odontológico
 wa: Olá! Gostaria de agendar o pré-natal odontológico.
 equipe: fernanda-abreu
-rel: odontologia-para-bebes, amamentacao, avaliacao-freio-lingual
+rel: odontopediatria/primeira-consulta-bebe, amamentacao, avaliacao-freio-lingual
 ---
 > O pré-natal odontológico acompanha a saúde bucal da gestante e prepara a família para os primeiros cuidados com o bebê. Costuma ser feito no segundo trimestre, que é o período mais confortável para consultas eletivas, mas dores e urgências podem e devem ser atendidas em qualquer fase da gestação.
 
@@ -37,7 +37,7 @@ A gestação traz mudanças hormonais, de alimentação e de rotina que podem af
 - Se a escova provocar enjoo, experimente uma cabeça menor e escove com calma.
 
 ## Pensando no bebê
-Na consulta também conversamos sobre o que esperar nos primeiros dias: como observar a mamada, quando suspeitar de [língua presa](avaliacao-freio-lingual), como limpar a boca do bebê e quando fazer a [primeira consulta dele](odontologia-para-bebes). Se quiser se preparar para amamentar, conheça o nosso [preparo para a amamentação](amamentacao).
+Na consulta também conversamos sobre o que esperar nos primeiros dias: como observar a mamada, quando suspeitar de [língua presa](avaliacao-freio-lingual), como limpar a boca do bebê e quando fazer a [primeira consulta dele](odontopediatria/primeira-consulta-bebe). Se quiser se preparar para amamentar, conheça o nosso [preparo para a amamentação](amamentacao).
 
 ? Grávida pode ir ao dentista?
 ! Sim, e é recomendado. O atendimento é planejado conforme a fase da gestação e, se necessário, em contato com o obstetra.
@@ -48,104 +48,270 @@ Na consulta também conversamos sobre o que esperar nos primeiros dias: como obs
 ? Em que fase da gestação devo agendar?
 ! O segundo trimestre costuma ser o mais confortável. Dor, inchaço ou sangramento devem ser avaliados em qualquer momento.
 
-=== odontologia-para-bebes
+=== odontopediatria/primeira-consulta-bebe
 tipo: servico
 marca: odonto
 fase: Para bebês
 nome: Primeira consulta do bebê
 resumo: Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.
-pontos: Desde os primeiros dias|Mesmo antes do primeiro dente, a boca do bebê já pode ser avaliada.; Orientação para a rotina|Higiene, alimentação, chupeta, mamadeira e sono, de um jeito que funcione na sua casa.; Um ambiente para bebês|Exame breve, no colo, com espaço para amamentar e trocar conforme a unidade.
-title: Dentista para bebês e primeira consulta odontopediátrica em São Paulo
-desc: Primeira consulta odontológica do bebê na Family Tree: avaliação do desenvolvimento oral, freio lingual, primeiros dentes, higiene, alimentação e hábitos.
+botao: nao
+title: Dentista para Bebês em São Paulo | Family Tree
+desc: Odontopediatria especializada em bebês e recém-nascidos. Avaliação do desenvolvimento oral, primeiros dentes e prevenção na Faria Lima e Vila Clementino.
 h1: Primeira consulta odontopediátrica do bebê
-lead: Um começo tranquilo para o sorriso do seu filho, com orientações para cada fase dos primeiros anos.
+lead: Cuidado especializado desde os primeiros dias de vida, acompanhando o desenvolvimento oral do bebê e orientando a família sobre amamentação, primeiros dentes, higiene e prevenção.
 img: sala-amamentacao.webp|Sala de amamentação com poltrona e trocador
 wa: Olá! Gostaria de agendar uma avaliação odontológica para o meu bebê.
 equipe: fernanda-abreu, adriana-esteves, amanda-coelho
-rel: nascimento-dos-primeiros-dentes, avaliacao-freio-lingual, prevencao-e-limpeza-infantil
+rel: odontopediatria/nascimento-primeiros-dentes, avaliacao-freio-lingual, prevencao-e-limpeza-infantil
 ---
-> Bebês podem ser atendidos por odontopediatra desde o nascimento. Antes dos dentes, a consulta avalia boca, língua, freios e função oral. Depois, acompanha o nascimento dos dentes, a higiene, os hábitos e a alimentação. A primeira consulta de rotina é recomendada quando nasce o primeiro dente ou, no máximo, até o primeiro ano de vida.
+<!-- Página com layout próprio (HTML). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Destaques logo abaixo do topo -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span><div><strong>Cuidado desde o nascimento</strong><span>Avaliação da saúde e do desenvolvimento oral, mesmo antes dos primeiros dentes.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/><path d="M9.5 12.5h5M12 10v5"/></svg></span><div><strong>Orientação especializada</strong><span>Amamentação, higiene bucal, alimentação, chupeta, mamadeira e hábitos orais.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><strong>Prevenção desde cedo</strong><span>Acompanhamento do desenvolvimento e identificação precoce de possíveis alterações.</span></div></li>
+</ul></div></section>
 
-Os primeiros meses concentram muitas dúvidas: como limpar a boca antes dos dentes, se a chupeta pode atrapalhar, como aliviar o nascimento dos dentinhos, qual creme dental usar e em que quantidade. A consulta organiza essas respostas para a realidade da sua família, sem regras impossíveis de seguir.
+<!-- 01 Quadro verde -->
+<section class="sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span><p class="sobre-k">Desde os primeiros dias</p><h2>A saúde bucal começa antes dos dentes</h2></div>
+<p class="filo-tx">A saúde bucal começa <strong>antes mesmo do nascimento dos primeiros dentes</strong>. Na Family Tree, acompanhamos o desenvolvimento oral do bebê, avaliando <strong>a língua, os freios, a dentição e os hábitos orais</strong>, além de orientar os responsáveis sobre os <strong>cuidados necessários em cada fase</strong>.</p></div>
+</div></section>
 
-## O que avaliamos
-- Gengiva, língua, bochechas, palato e freios orais.
-- Sucção, pega e sinais relacionados à amamentação.
-- Nascimento e formação dos primeiros dentes.
-- Uso de chupeta, mamadeira e outros hábitos.
-- Introdução alimentar, consumo de açúcar e rotina de sono.
+<!-- 02 O que avaliamos -->
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><p class="sobre-k">O que avaliamos</p><h2>O que avaliamos na primeira consulta do bebê?</h2></div>
+<ul class="inclui">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><span>Histórico de saúde e desenvolvimento do bebê</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><span>Avaliação da língua, freios e estruturas da boca</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M4 17c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/><path d="M4 7c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/></svg></span><span>Avaliação da mobilidade e função da língua</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15M8.5 10.5v3M12 10.5v3.5M15.5 10.5v3"/></svg></span><span>Desenvolvimento dos maxilares e da dentição</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><span>Nascimento dos primeiros dentes</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></span><span>Orientações relacionadas à amamentação</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v3h4v-3"/><rect x="7.5" y="6.5" width="9" height="14" rx="3"/><path d="M7.5 11.5h3M7.5 15.5h3"/></svg></span><span>Orientações sobre chupeta e mamadeira</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9.5-9.5"/><rect x="12" y="3" width="9" height="5" rx="1.6" transform="rotate(45 16.5 5.5)"/><path d="M4.5 4.5c1.6 0 2.5 1 2.5 2.5M3.5 9.5c2.8 0 4-1.2 4-4"/></svg></span><span>Higiene bucal, escovação e creme dental</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7.5c-1.3-1.6-4.5-2-6 .2-1.6 2.3-.6 6.8 1.6 9.6 1.2 1.6 2.6 2.4 4.4 1.4 1.8 1 3.2.2 4.4-1.4 2.2-2.8 3.2-7.3 1.6-9.6-1.5-2.2-4.7-1.8-6-.2z"/><path d="M12 7.5c0-2 .8-3.5 2.5-4.3"/></svg></span><span>Orientações alimentares e prevenção de cáries</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><span>Planejamento do acompanhamento odontopediátrico</span></li>
+<li class="inc-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A avaliação é individualizada conforme a idade e as necessidades do bebê.</span></li>
+</ul>
+</div></section>
 
-## Como é a consulta
-1. **Conversa com a família.** Gestação, parto, saúde do bebê, alimentação e o que preocupa vocês.
-2. **Exame no colo.** O bebê fica com a mãe ou o pai, em posição confortável. O exame é breve e delicado.
-3. **Orientação prática.** Mostramos como fazer a higiene, a quantidade certa de creme dental e o que observar em casa.
-4. **Próximos passos.** Definimos quando voltar, de acordo com o risco e a fase do desenvolvimento.
+<!-- 03 Quando iniciar -->
+<section class="sec"><div class="wrap ret">
+<div><div class="cab"><p class="sobre-k">Quando começar</p><h2>Meu bebê ainda não tem dentes. Preciso levá-lo ao dentista?</h2></div>
+<div class="ret-tx"><p>O acompanhamento odontopediátrico pode começar <strong>antes mesmo dos primeiros dentes</strong>, especialmente quando existem dúvidas relacionadas à <a href="{{r}}amamentacao/">amamentação</a>, ao <a href="{{r}}avaliacao-freio-lingual/">freio lingual</a> ou ao desenvolvimento oral.</p>
+<p>A primeira consulta preventiva é recomendada com o <strong>nascimento do primeiro dente</strong> ou, no máximo, <strong>até o primeiro ano de vida</strong>.</p></div>
+<div class="acoes" style="margin-top:30px">{{btn:Agendar a consulta do bebê}}</div></div>
+<div class="ret-card">
+<div class="ret-anel" aria-hidden="true"><span><b>1º</b><small>dente ou até<br>1 ano de vida</small></span></div>
+<ul class="ret-lista">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></span><span>Dificuldades na amamentação</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><span>Suspeita de língua presa</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/></svg></span><span>Nascimento do primeiro dente</span></li>
+</ul></div>
+</div></section>
 
-## Por que começar cedo
-A cárie na primeira infância pode aparecer logo que os dentes nascem, principalmente quando há açúcar frequente e mamadas noturnas sem higiene. Começar cedo permite prevenir, em vez de tratar, e faz com que a ida ao dentista se torne parte natural da rotina da criança.
+<!-- 04 Como é a consulta -->
+<section class="sec sec-menta"><div class="wrap etapas-in">
+<div class="etapas-foto foto-blob"><img src="{{r}}assets/img/amamentacao.webp" alt="Famílias com seus bebês no espaço da Family Tree" loading="lazy"><p class="etapas-selo"><b>No colo</b><span>com a família</span></p></div>
+<div><div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como é a consulta do bebê</h2><p>Um atendimento <strong>breve, delicado e no ritmo do bebê</strong>. Dependendo da unidade, há um espaço reservado para amamentar e trocar.</p></div>
+<ol class="etapas">
+<li><h3>Conversa com a família</h3><p>Gestação, parto, saúde do bebê, alimentação e o que preocupa vocês.</p></li>
+<li><h3>Exame no colo</h3><p>O bebê fica com a mãe ou o pai, em posição confortável. O exame é breve e delicado.</p></li>
+<li><h3>Orientação prática</h3><p>Mostramos como fazer a higiene, a quantidade certa de creme dental e o que observar em casa.</p></li>
+<li><h3>Próximos passos</h3><p>Definimos quando voltar, de acordo com o risco e a fase do desenvolvimento.</p></li>
+</ol>
+<p><a class="liga" href="{{r}}odontopediatria/nascimento-primeiros-dentes/">Saiba mais sobre o nascimento dos primeiros dentes</a></p></div>
+</div></section>
 
-## Um ambiente pensado para bebês
-Dependendo da unidade, há um espaço reservado para amamentar e trocar o bebê. A maior parte da consulta é conversa e orientação, no ritmo dele.
+<!-- 05 Equipe -->
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Quem cuida dos bebês</h2><p>Odontopediatras com experiência em bebês, amamentação e freio lingual.</p></div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho}}</div>
+</div></section>
 
-? Meu bebê ainda não tem dentes. Vale a pena consultar?
-! Sim, especialmente se há dificuldade para mamar, suspeita de língua presa ou dúvidas sobre higiene, chupeta e alimentação.
+<!-- 06 Perguntas frequentes -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+
+<!-- 07 Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/nascimento-primeiros-dentes,avaliacao-freio-lingual,prevencao-e-limpeza-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? Com que idade levar o bebê ao dentista pela primeira vez?
+! A primeira consulta de rotina é recomendada quando nasce o primeiro dente ou, no máximo, até o primeiro ano de vida. Antes disso, o bebê pode ser avaliado desde o nascimento se houver dúvidas sobre amamentação, freio lingual ou desenvolvimento oral.
 ? Quando nascem os primeiros dentes?
 ! Em geral por volta dos seis meses, com grande variação entre os bebês. Se não houver nenhum dente até cerca de um ano, vale uma avaliação.
 ? O bebê pode mamar durante a consulta?
 ! Pode. A mamada, inclusive, ajuda na avaliação quando há queixa de pega ou sucção.
 ? Desde quando usar creme dental com flúor?
 ! Desde o primeiro dente, em quantidade equivalente a um grão de arroz cru. Na consulta, mostramos como fazer.
+? Chupeta e mamadeira prejudicam os dentes?
+! O uso prolongado pode interferir na mordida e no desenvolvimento dos maxilares, e a mamadeira com açúcar à noite aumenta o risco de cárie. Na consulta, orientamos como e quando fazer a retirada, respeitando a rotina da família.
 
-=== nascimento-dos-primeiros-dentes
+=== odontopediatria/nascimento-primeiros-dentes
 tipo: servico
 marca: odonto
-fase: Para bebês
+fase: Guia para as famílias
 nome: Nascimento dos primeiros dentes
 resumo: Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.
-pontos: Cada bebê no seu tempo|A idade em que os dentes nascem varia bastante. Acompanhamos a sequência e o desenvolvimento.; Alívio com segurança|Orientamos o que realmente ajuda no desconforto e o que deve ser evitado.; Higiene desde o primeiro dente|Escova, creme dental com flúor na quantidade certa e uma rotina possível.
-title: Nascimento dos primeiros dentes do bebê | Odontopediatra em São Paulo
-desc: Primeiros dentes do bebê: quando nascem, sinais, como aliviar o desconforto com segurança e como cuidar da higiene desde o primeiro dente. Family Tree, São Paulo.
-h1: Nascimento dos primeiros dentes
-lead: Uma fase cheia de novidades e de dúvidas. Estamos aqui para acompanhar cada dentinho.
+botao: nao
+title: Primeiros Dentes do Bebê: Sintomas e Cuidados | Family Tree
+desc: Saiba quando nascem os primeiros dentes do bebê, quais são os sintomas e como cuidar da saúde bucal desde cedo. Conheça a Family Tree.
+h1: Nascimento dos primeiros dentes do bebê
+lead: Uma fase importante do desenvolvimento infantil, que merece acompanhamento especializado. Orientamos as famílias sobre o nascimento dos dentes, possíveis desconfortos, higiene bucal e prevenção desde cedo.
 img: consulta-09.webp|Criança pequena abraça a odontopediatra ao lado de um bolo de aniversário
-wa: Olá! Gostaria de orientação sobre o nascimento dos dentes do meu bebê.
+wa: Olá! Tenho uma dúvida sobre o nascimento dos dentes do meu bebê.
 equipe: fernanda-abreu, adriana-esteves, amanda-coelho
-rel: odontologia-para-bebes, prevencao-e-limpeza-infantil, avaliacao-freio-lingual
+rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, avaliacao-freio-lingual
 ---
-> Os primeiros dentes costumam nascer por volta dos seis meses, mas é normal que apareçam alguns meses antes ou depois. Em geral, os incisivos inferiores chegam primeiro, e os 20 dentes de leite estão completos entre dois e três anos de idade. Se não houver nenhum dente até cerca de um ano, vale uma avaliação.
+<!-- Página educativa com layout próprio (HTML): guia para os pais, mapa interativo dos dentes, sinais, alívio seguro, escovação e convites leves ao contato. Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Índice do guia, logo abaixo do topo -->
+<nav class="nd-indice" aria-label="Neste guia"><div class="wrap"><span>Neste guia</span><a href="#quando">Quando nascem</a><a href="#sinais">Sinais</a><a href="#alivio">Como aliviar</a><a href="#escovar">Como escovar</a><a href="#avaliamos">Na consulta</a><a href="#duvidas">Dúvidas</a></div></nav>
 
-O nascimento dos dentes, chamado de erupção dentária, é um marco do desenvolvimento. Alguns bebês passam por essa fase quase sem perceber. Outros ficam mais irritados, babam mais e querem morder tudo. Conhecer o que é esperado ajuda a família a cuidar com tranquilidade e a reconhecer quando é preciso procurar ajuda.
+<!-- 01 Três destaques -->
+<section class="nd-tri-sec"><div class="wrap"><ul class="nd-tri">
+<li class="nd-c1"><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V12"/><path d="M12 12c0-4.2 2.7-7 7-7.2 0 4.4-2.7 7.2-7 7.2z"/><path d="M12 15c0-3-2.1-5.2-5.8-5.4 0 3.5 2.1 5.4 5.8 5.4z"/></svg></span><h2>Desenvolvimento dentário</h2><p>Acompanhamento do nascimento dos dentes, respeitando o ritmo de desenvolvimento de cada bebê.</p></li>
+<li class="nd-c2"><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></span><h2>Conforto nessa fase</h2><p>Orientações para identificar e aliviar os possíveis desconfortos da erupção dentária.</p></li>
+<li class="nd-c3"><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><h2>Prevenção desde o primeiro dente</h2><p>Cuidados com a higiene bucal e a alimentação para prevenir cáries desde a primeira infância.</p></li>
+</ul></div></section>
 
-## Sinais comuns
-- Aumento da salivação.
-- Gengiva avermelhada ou mais elevada no local do dente.
-- Vontade de morder objetos e as mãos.
-- Irritabilidade e alterações leves no sono ou no apetite.
+<!-- 02 Quadro verde + mapa interativo dos dentes de leite -->
+<section class="sec nd-mapa-sec" id="quando"><div class="wrap nd-mapa-in">
+<div class="nd-quando">
+<div class="cab"><p class="sobre-k">Quando nascem</p><h2>Quando nascem os primeiros dentes de leite?</h2></div>
+<div class="nd-verde"><span class="nd-seis" aria-hidden="true"><b>6</b><small>meses,<br>em média</small></span><p>Os primeiros dentes de leite geralmente começam a nascer <strong>por volta dos seis meses de idade</strong>, embora esse período possa variar. Essa fase marca o início de novos cuidados com a saúde bucal, sendo o <strong>momento ideal para estabelecer hábitos de higiene</strong> e iniciar o acompanhamento preventivo com o odontopediatra.</p></div>
+<dl class="nd-fatos">
+<div><dt>Quais nascem primeiro</dt><dd>Em geral, os incisivos centrais inferiores</dd></div>
+<div><dt>Quantos são</dt><dd>20 dentes de leite</dd></div>
+<div><dt>Dentição completa</dt><dd>Entre 2 anos e meio e 3 anos</dd></div>
+</dl>
+<p class="nd-ref">Os intervalos do mapa são médias de referência. Variações de alguns meses são comuns e, na maioria das vezes, normais.</p>
+</div>
+<div class="nd-arco" data-arco>
+<div class="nd-arco-topo"><h3>Mapa dos dentes de leite</h3><p>Escolha a idade do bebê e veja quais dentes costumam ter nascido. Toque em um dente para ver o nome e a idade.</p></div>
+<label class="nd-idade" for="nd-mes"><span>Idade do bebê: <b data-arco-mes>12 meses</b></span><input id="nd-mes" type="range" min="0" max="36" step="1" value="12"></label>
+<div class="nd-svg" data-arco-svg></div>
+<p class="nd-resumo" data-arco-resumo aria-live="polite"></p>
+<ul class="nd-leg" aria-hidden="true"><li><i class="l1"></i>Ainda não nasceu</li><li><i class="l2"></i>Costuma estar nascendo</li><li><i class="l3"></i>Costuma já ter nascido</li></ul>
+<details class="nd-tab"><summary>Ver a tabela com as idades</summary>
+<table><caption>Idade em que os dentes de leite costumam nascer</caption><thead><tr><th scope="col">Dente</th><th scope="col">Arcada superior</th><th scope="col">Arcada inferior</th></tr></thead><tbody>
+<tr><th scope="row">Incisivo central</th><td>8 a 12 meses</td><td>6 a 10 meses</td></tr>
+<tr><th scope="row">Incisivo lateral</th><td>9 a 13 meses</td><td>10 a 16 meses</td></tr>
+<tr><th scope="row">Canino</th><td>16 a 22 meses</td><td>17 a 23 meses</td></tr>
+<tr><th scope="row">Primeiro molar</th><td>13 a 19 meses</td><td>14 a 18 meses</td></tr>
+<tr><th scope="row">Segundo molar</th><td>25 a 33 meses</td><td>23 a 31 meses</td></tr>
+</tbody></table></details>
+</div>
+</div></section>
 
-## O que costuma ajudar
-- Mordedores limpos e gelados na geladeira, nunca congelados.
-- Massagem suave na gengiva com o dedo limpo ou uma gaze.
-- Colo, carinho e paciência nos dias mais difíceis.
+<!-- 03 Sinais -->
+<section class="sec sec-neve" id="sinais"><div class="wrap">
+<div class="cab"><p class="sobre-k">Sinais</p><h2>Quais são os sinais de que os primeiros dentes estão nascendo?</h2><p>O nascimento dos dentes pode provocar algumas mudanças no comportamento do bebê. Entre os sinais mais comuns estão:</p></div>
+<ul class="nd-sinais">
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5c3 4 5.5 7.2 5.5 10.3a5.5 5.5 0 0 1-11 0c0-3.1 2.5-6.3 5.5-10.3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>Aumento da salivação</li>
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 10c2.5 6 14.5 6 17 0"/><path d="M7 12.5c1-1.8 2.4-1.8 3.4 0M13.6 12.5c1-1.8 2.4-1.8 3.4 0"/><path d="M12 4v2.5M8 5l1 2M16 5l-1 2"/></svg></span>Sensibilidade e inchaço na gengiva</li>
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 5.5V2.5M12 21.5v-3"/></svg></span>Vontade de morder objetos</li>
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 16c2-1.6 5-1.6 7 0"/><path d="M8.5 9.5l2 1M15.5 9.5l-2 1"/></svg></span>Irritabilidade</li>
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/><path d="M16 3.5h3l-3 3.5h3"/></svg></span>Alterações na rotina do sono</li>
+<li><span class="nd-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v3h4v-3"/><rect x="7.5" y="6.5" width="9" height="14" rx="3"/><path d="M7.5 11.5h3M7.5 15.5h3"/></svg></span>Desconforto durante a alimentação</li>
+</ul>
+<div class="nd-alerta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></svg><p><strong>Cada bebê pode vivenciar essa fase de maneira diferente.</strong> Febre, diarreia e outros sintomas importantes não devem ser atribuídos automaticamente ao nascimento dos dentes e precisam de avaliação pediátrica.</p></div>
+</div></section>
 
-## O que evitar
-- Colares de âmbar ou de outros materiais, pelo risco de engasgo e estrangulamento.
-- Géis anestésicos e medicamentos sem orientação profissional.
-- Biscoitos ou alimentos açucarados para aliviar o desconforto.
+<!-- 04 Como aliviar com segurança -->
+<section class="sec" id="alivio"><div class="wrap">
+<div class="cab"><p class="sobre-k">Guia rápido</p><h2>Como aliviar o desconforto com segurança</h2><p>Pequenos cuidados costumam ajudar nos dias mais difíceis. Alguns hábitos populares, porém, trazem riscos.</p></div>
+<div class="nd-alivio">
+<div class="nd-sim"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Costuma ajudar</h3><ul>
+<li>Mordedores adequados à idade, limpos e gelados na geladeira, nunca congelados.</li>
+<li>Massagem delicada na gengiva com o dedo limpo ou uma gaze úmida.</li>
+<li>Colo, carinho e paciência, respeitando o ritmo do bebê.</li>
+</ul></div>
+<div class="nd-nao"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>Melhor evitar</h3><ul>
+<li>Medicamentos e géis anestésicos sem orientação profissional.</li>
+<li>Colares de âmbar ou de outros materiais, pelo risco de engasgo e estrangulamento.</li>
+<li>Biscoitos e alimentos açucarados para acalmar o bebê.</li>
+</ul></div>
+</div>
+</div></section>
 
-## Quando procurar o pediatra
-Febre alta, diarreia, vômitos ou recusa importante de alimentos não devem ser atribuídos aos dentes sem avaliação. Esses sinais podem ter outras causas e precisam ser examinados pelo pediatra.
+<!-- 05 Como escovar os primeiros dentes -->
+<section class="sec nd-esc-sec" id="escovar"><div class="wrap">
+<div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como escovar os primeiros dentes</h2><p>A escovação começa assim que nasce o primeiro dente. Uma rotina simples, feita com calma, já faz diferença.</p></div>
+<ol class="nd-passos">
+<li><b>Escolha a escova</b><span>Infantil, de cerdas macias e cabeça pequena.</span></li>
+<li><b>Coloque o creme dental</b><span>Com flúor, na quantidade de um grão de arroz cru.</span></li>
+<li><b>Escove com delicadeza</b><span>Em todas as faces dos dentes e na gengiva ao redor, com o bebê em posição confortável.</span></li>
+<li><b>Repita duas vezes ao dia</b><span>Com atenção especial à escovação antes de dormir.</span></li>
+</ol>
+</div></section>
 
-## A higiene começa com o primeiro dente
-Assim que o primeiro dente aparece, a escovação passa a ser feita com escova infantil macia e creme dental com flúor, na quantidade de um grão de arroz cru, duas vezes ao dia. A escovação da noite é a mais importante. Nesta fase, também é o momento ideal para a [primeira consulta do bebê](odontologia-para-bebes).
+<!-- 06 Convite leve: dúvida pelo WhatsApp -->
+<section class="nd-conversa-sec"><div class="wrap"><div class="nd-conversa">
+<span class="nd-balao" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10.5H10l-4.5 3.5V16H4z"/><path d="M8.5 10.5h.1M12 10.5h.1M15.5 10.5h.1"/></svg></span>
+<div><h2>Ficou com alguma dúvida sobre os dentes do seu bebê?</h2><p>Nossa equipe responde pelo WhatsApp e, se for o caso, indica o melhor momento para a primeira consulta.</p></div>
+{{btn:Tirar minha dúvida}}
+</div></div></section>
 
-? Os dentes estão nascendo tortos. Isso é normal?
-! Muitas vezes sim. Os dentes de leite podem nascer inclinados e se acomodar com o tempo. A avaliação mostra se há algo a acompanhar.
-? Nasceu uma bolinha arroxeada na gengiva. O que é?
-! Pode ser um cisto de erupção, que costuma desaparecer quando o dente nasce. Vale mostrar ao odontopediatra para confirmar.
-? Meu bebê nasceu com um dente. E agora?
-! Dentes presentes ao nascimento existem e precisam de avaliação, principalmente se estiverem moles ou atrapalharem a amamentação.
-? A ordem em que os dentes nascem importa?
-! Existe uma sequência mais comum, mas pequenas variações são normais. Acompanhamos o conjunto nas consultas.
+<!-- 07 O que avaliamos -->
+<section class="sec sec-neve" id="avaliamos"><div class="wrap nd-aval-in">
+<div class="nd-aval-cab"><div class="cab"><p class="sobre-k">Na consulta</p><h2>O que avaliamos durante a consulta?</h2><p>Uma consulta tranquila, com o bebê no colo da família, para acompanhar o desenvolvimento e orientar cada etapa.</p></div>
+<p><a class="liga" href="{{r}}odontopediatria/primeira-consulta-bebe/">Como é a consulta do bebê</a></p></div>
+<ol class="nd-aval">
+<li>Sequência e desenvolvimento da erupção dentária</li>
+<li>Condições dos primeiros dentes de leite</li>
+<li>Saúde das gengivas e estruturas da boca</li>
+<li>Possíveis alterações no nascimento dos dentes</li>
+<li>Desenvolvimento dos maxilares e da mordida</li>
+<li>Hábitos de sucção, chupeta e mamadeira</li>
+<li>Orientações sobre desconfortos da erupção dentária</li>
+<li>Escolha da escova e do creme dental</li>
+<li>Orientações alimentares e prevenção de cáries</li>
+<li>Planejamento dos retornos preventivos</li>
+</ol>
+</div></section>
+
+<!-- 08 Incentivo à prevenção -->
+<section class="sec nd-prev-sec"><div class="wrap nd-prev">
+<div class="nd-prev-foto foto-blob"><img src="{{r}}assets/img/consulta-04.webp" alt="Criança segura a própria escova de dentes no consultório" loading="lazy"><p class="nd-selo"><b>1º dente</b><span>hora da 1ª consulta</span></p></div>
+<div class="nd-prev-tx">
+<p class="sobre-k">Prevenção</p>
+<h2>Nasceu o primeiro dente? É hora de iniciar novos cuidados.</h2>
+<p>Os dentes de leite desempenham um <strong>papel fundamental na mastigação, na fala e no desenvolvimento da criança</strong>. Cuidar deles desde o nascimento contribui para uma infância mais saudável e para a prevenção de problemas bucais.</p>
+<p>Na Family Tree, orientamos as famílias para que esses cuidados façam parte da rotina desde cedo. A primeira consulta preventiva é recomendada com o nascimento do primeiro dente ou, no máximo, até o primeiro ano de vida.</p>
+<div class="acoes">{{btn:Agendar a primeira consulta}}</div>
+</div>
+</div></section>
+
+<!-- 09 Equipe -->
+<section class="sec sec-menta"><div class="wrap">
+<div class="cab"><h2>Quem acompanha essa fase</h2><p>Odontopediatras com experiência no atendimento de bebês e crianças pequenas.</p></div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho}}</div>
+</div></section>
+
+<!-- 10 Perguntas frequentes -->
+<section class="sec" id="duvidas"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+
+<!-- 11 Para continuar lendo -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Para continuar aprendendo</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta-bebe,prevencao-e-limpeza-infantil,avaliacao-freio-lingual}}</div><p style="margin-top:28px"><a class="liga" href="{{r}}blog/quando-levar-o-bebe-ao-dentista/">Leia também: quando levar o bebê ao dentista pela primeira vez</a></p><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? Com quantos meses nascem os primeiros dentes do bebê?
+! Geralmente, os primeiros dentes aparecem por volta dos seis meses de idade, mas existe uma variação natural entre os bebês.
+? Quais dentes nascem primeiro?
+! Na maioria dos bebês, os primeiros dentes a nascer são os incisivos centrais inferiores, embora a sequência possa variar.
+? O nascimento dos dentes causa febre?
+! A erupção dentária pode provocar desconforto e irritabilidade. A presença de febre não deve ser atribuída automaticamente ao nascimento dos dentes e precisa de orientação pediátrica.
+? Como aliviar o desconforto do nascimento dos dentes?
+! Mordedores adequados à idade e massagens delicadas na gengiva com as mãos limpas podem ajudar. Medicamentos e géis anestésicos não devem ser utilizados sem orientação profissional.
+? Quando começar a escovar os dentes do bebê?
+! A escovação deve começar assim que nascer o primeiro dente, utilizando uma escova de cerdas macias e uma pequena quantidade de creme dental fluoretado.
+? Bebês podem usar pasta de dente com flúor?
+! Sim. O creme dental fluoretado é recomendado desde o primeiro dente, em quantidade adequada à idade, equivalente a um pequeno grão de arroz cru para bebês.
+? Meu bebê tem um ano e ainda não tem dentes. É normal?
+! O ritmo de desenvolvimento pode variar. Entretanto, recomendamos uma avaliação odontopediátrica até o primeiro ano de vida, mesmo que nenhum dente tenha nascido.
+? Quantos dentes de leite uma criança tem?
+! A dentição de leite completa possui 20 dentes, que geralmente terminam de nascer entre os dois anos e meio e os três anos de idade.
+? Quando devo agendar a primeira consulta odontopediátrica?
+! Recomendamos a primeira consulta preventiva com o nascimento do primeiro dente ou, no máximo, até o primeiro ano de vida.
 
 === amamentacao
 tipo: servico
@@ -161,7 +327,7 @@ lead: Amamentar é natural, mas nem sempre é simples. Informação e apoio faze
 img: amamentacao.webp|Famílias com seus bebês na Family Tree
 wa: Olá! Gostaria de saber como funciona o preparo para a amamentação.
 equipe: fernanda-abreu
-rel: avaliacao-freio-lingual, pre-natal-odontologico, odontologia-para-bebes
+rel: avaliacao-freio-lingual, pre-natal-odontologico, odontopediatria/primeira-consulta-bebe
 ---
 > Na Family Tree, o preparo para a amamentação une orientação sobre aleitamento materno e conhecimento sobre a boca do bebê. Explicamos como a língua, os lábios e o palato participam da mamada, quais sinais merecem atenção e como buscar ajuda se surgirem dificuldades. O atendimento é conduzido pela Dra. Fernanda Abreu, odontopediatra habilitada em aleitamento materno.
 
@@ -208,7 +374,7 @@ lead: Nem todo freio curto precisa de cirurgia. A avaliação existe para descob
 img: amamentacao.webp|Mães com bebês em consulta na Family Tree
 wa: Olá! Gostaria de agendar uma avaliação do freio lingual.
 equipe: fernanda-abreu
-rel: frenectomia-a-laser, amamentacao, odontologia-para-bebes
+rel: frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta-bebe
 ---
 > Língua presa, ou anquiloglossia, é a limitação dos movimentos da língua causada pelo freio lingual. Pode afetar a amamentação, a alimentação e, mais tarde, alguns sons da fala. O diagnóstico considera a anatomia e, principalmente, a função da língua.
 
@@ -253,7 +419,7 @@ lead: Um procedimento preciso, indicado somente depois de uma avaliação comple
 img: consulta-08.webp|Dentista da Family Tree ao lado do equipamento de laser
 wa: Olá! Gostaria de informações sobre frenectomia a laser.
 equipe: fernanda-abreu
-rel: avaliacao-freio-lingual, amamentacao, odontologia-para-bebes
+rel: avaliacao-freio-lingual, amamentacao, odontopediatria/primeira-consulta-bebe
 ---
 > Frenectomia lingual é o procedimento que libera o freio da língua quando ele limita a função. Na Family Tree, é realizada com laser de alta potência, após avaliação, pela Dra. Fernanda Abreu (CROSP 116020), habilitada em laser e consultora em aleitamento materno.
 
@@ -381,38 +547,86 @@ marca: odonto
 fase: Para bebês, crianças e adolescentes
 nome: Prevenção e limpeza
 resumo: Acompanhamento periódico da saúde bucal, com limpeza profissional, orientações de higiene e cuidados para prevenir cáries e outras alterações.
-pontos: Prevenir é o melhor tratamento|Retornos regulares encontram pequenos problemas cedo, antes de doer.; Orientação para cada fase|Escovação, fio dental e alimentação adaptados à idade e à rotina.; Intervalo individual|A frequência dos retornos é definida pelo risco de cárie de cada paciente.
-title: Prevenção e limpeza dental infantil em São Paulo
-desc: Prevenção e limpeza para bebês, crianças e adolescentes: limpeza profissional, flúor quando indicado, orientação de higiene e acompanhamento do desenvolvimento dos dentes.
-h1: Prevenção e limpeza
-lead: Cuidar antes que o problema apareça e transformar a visita ao dentista em uma rotina leve.
+botao: nao
+title: Prevenção e limpeza dentária infantil em São Paulo
+desc: Prevenção e limpeza dentária infantil na Family Tree: limpeza profissional, flúor quando indicado, diagnóstico precoce e acompanhamento individualizado para cada fase da infância.
+h1: Prevenção e limpeza dentária infantil
+lead: Cuidar hoje para evitar problemas amanhã. Acompanhamos a saúde bucal e o desenvolvimento de cada criança, construindo hábitos saudáveis que durarão por toda a vida.
 img: consulta-04.webp|Criança de óculos de proteção segura a própria escova no consultório
 wa: Olá! Gostaria de agendar uma consulta de prevenção e limpeza.
-equipe: adriana-esteves, amanda-coelho, fernanda-abreu
-rel: odontopediatria/primeira-consulta, tratamento-de-caries-infantil, nascimento-dos-primeiros-dentes
+equipe: adriana-esteves, amanda-coelho, fernanda-abreu, iasmim-barros
+rel: odontopediatria/primeira-consulta, tratamento-de-caries-infantil, odontopediatria/nascimento-primeiros-dentes
 ---
-> A consulta preventiva avalia dentes, gengiva e mordida, remove a placa bacteriana e atualiza as orientações para casa. O retorno costuma ser a cada seis meses, mas o intervalo é definido pelo risco de cárie de cada criança ou adolescente.
+<!-- Página com layout próprio (HTML). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Destaques logo abaixo do topo -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><div><strong>Prevenção e diagnóstico precoce</strong><span>Identificação de alterações bucais antes que evoluam para problemas mais complexos.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><div><strong>Limpeza profissional</strong><span>Remoção de placa bacteriana e cuidados preventivos para preservar a saúde dos dentes e gengivas.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><strong>Acompanhamento individualizado</strong><span>Consultas periódicas planejadas conforme a idade, o desenvolvimento e as necessidades de cada criança.</span></div></li>
+</ul></div></section>
 
-A cárie é uma doença que pode ser prevenida. Ela depende de placa bacteriana, açúcar, tempo e exposição ao flúor, e todos esses fatores mudam com a idade. A consulta preventiva acompanha essas mudanças e ajusta os cuidados a cada fase.
+<!-- 01 Quadro verde -->
+<section class="sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><p class="sobre-k">A consulta preventiva</p><h2>Muito além da limpeza</h2></div>
+<p class="filo-tx">A consulta preventiva da Family Tree vai <strong>além da limpeza profissional</strong>. Avaliamos a saúde dos <strong>dentes e gengivas</strong>, o <strong>desenvolvimento da mordida</strong>, os <strong>hábitos de higiene</strong> e o <strong>risco de cárie</strong>, proporcionando um acompanhamento individualizado em cada fase da infância.</p></div>
+</div></section>
 
-## O que fazemos
-- Avaliação de cáries, gengiva e nascimento dos dentes.
-- Evidenciação de placa, para a criança enxergar onde a escova não alcança.
-- Limpeza profissional, adaptada à idade.
-- Aplicação de flúor e selantes, quando indicados.
-- Orientação de escovação, fio dental e alimentação.
-- Acompanhamento da mordida e do crescimento dos maxilares.
+<!-- 02 O que está contemplado -->
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><p class="sobre-k">O que está incluído</p><h2>O que está contemplado na consulta preventiva?</h2></div>
+<ul class="inclui">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><span>Avaliação completa da saúde bucal</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.6-6 10.8a6 6 0 0 0 12 0C18 10.1 12 3.5 12 3.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><span>Evidenciação de placa bacteriana</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><span>Profilaxia (limpeza profissional)</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span>Aplicação de flúor, quando indicada</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15M8.5 10.5v3M12 10.5v3.5M15.5 10.5v3"/></svg></span><span>Avaliação da mordida e do desenvolvimento dentário</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><circle cx="14.3" cy="8.8" r="1.8"/></svg></span><span>Identificação precoce de cáries e outras alterações</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9.5-9.5"/><rect x="12" y="3" width="9" height="5" rx="1.6" transform="rotate(45 16.5 5.5)"/><path d="M4.5 4.5c1.6 0 2.5 1 2.5 2.5M3.5 9.5c2.8 0 4-1.2 4-4"/></svg></span><span>Orientações de escovação e uso do fio dental</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7.5c-1.3-1.6-4.5-2-6 .2-1.6 2.3-.6 6.8 1.6 9.6 1.2 1.6 2.6 2.4 4.4 1.4 1.8 1 3.2.2 4.4-1.4 2.2-2.8 3.2-7.3 1.6-9.6-1.5-2.2-4.7-1.8-6-.2z"/><path d="M12 7.5c0-2 .8-3.5 2.5-4.3"/></svg></span><span>Orientações alimentares e avaliação de hábitos</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/><path d="M12 8v4l2.5 1.8"/></svg></span><span>Planejamento dos próximos retornos</span></li>
+<li class="inc-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Procedimentos realizados conforme a necessidade clínica e a adaptação da criança.</span></li>
+</ul>
+</div></section>
 
-## Em cada fase
-- **Bebês:** higiene desde o primeiro dente, mamadas noturnas e introdução alimentar.
-- **Crianças:** escovação supervisionada, troca dos dentes e proteção dos primeiros molares permanentes.
-- **Adolescentes:** mais autonomia, cuidados com aparelho, alimentação fora de casa e saúde da gengiva.
+<!-- 03 Retornos -->
+<section class="sec"><div class="wrap ret">
+<div><div class="cab"><p class="sobre-k">Retornos preventivos</p><h2>Não espere seu filho sentir dor para procurar o dentista.</h2></div>
+<div class="ret-tx"><p>Muitas alterações bucais podem se desenvolver <strong>sem apresentar sintomas</strong>. O acompanhamento periódico permite identificar problemas precocemente, reduzir a necessidade de tratamentos mais complexos e fortalecer a relação da criança com o dentista.</p>
+<p>Na Family Tree, os retornos preventivos geralmente acontecem <strong>a cada seis meses</strong>, respeitando as necessidades individuais de cada paciente.</p></div>
+<div class="acoes" style="margin-top:30px">{{btn:Agendar a consulta preventiva}}</div></div>
+<div class="ret-card">
+<div class="ret-anel" aria-hidden="true"><span><b>6</b><small>meses entre<br>os retornos</small></span></div>
+<ul class="ret-lista">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><span>Problemas encontrados cedo, antes de doer</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span>Menos necessidade de tratamentos complexos</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></span><span>Uma relação de confiança com o dentista</span></li>
+</ul></div>
+</div></section>
 
-## Por que o intervalo varia
-Uma criança com cáries recentes, aparelho ou dificuldade de higiene pode precisar de retornos mais próximos. Outra, com baixo risco, pode seguir um intervalo maior. Essa decisão é clínica e revisada a cada visita.
+<!-- 04 Em cada fase -->
+<section class="sec sec-menta"><div class="wrap">
+<div class="cab"><p class="sobre-k">Para cada idade</p><h2>Prevenção em cada fase</h2><p>Os cuidados mudam com a idade, e a consulta preventiva acompanha essas mudanças.</p></div>
+<ul class="fases3">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path d="M8.8 9.8v.4M15.2 9.8v.4"/></svg></span><h3>Bebês</h3><p>Higiene desde o primeiro dente, mamadas noturnas e introdução alimentar.</p></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9.5-9.5"/><rect x="12" y="3" width="9" height="5" rx="1.6" transform="rotate(45 16.5 5.5)"/><path d="M4.5 4.5c1.6 0 2.5 1 2.5 2.5M3.5 9.5c2.8 0 4-1.2 4-4"/></svg></span><h3>Crianças</h3><p>Escovação supervisionada, troca dos dentes e proteção dos primeiros molares permanentes.</p></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5c.8-4 3.6-6.2 7-6.2s6.2 2.2 7 6.2"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><h3>Adolescentes</h3><p>Mais autonomia, cuidados com aparelho, alimentação fora de casa e saúde da gengiva.</p></li>
+</ul>
+</div></section>
+
+<!-- 05 Equipe -->
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Quem cuida da prevenção</h2><p>Odontopediatras que acompanham cada criança do primeiro dente à adolescência.</p></div>
+<div class="equipe">{{equipe:adriana-esteves,amanda-coelho,fernanda-abreu,iasmim-barros}}</div>
+</div></section>
+
+<!-- 06 Perguntas frequentes -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+
+<!-- 07 Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta,tratamento-de-caries-infantil,odontopediatria/nascimento-primeiros-dentes}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? De quanto em quanto tempo devo levar meu filho ao dentista?
-! Em geral a cada seis meses. Quem tem maior risco de cárie pode precisar de retornos a cada três ou quatro meses.
+! Em geral a cada seis meses. Quem tem maior risco de cárie, usa aparelho ou tem dificuldade de higiene pode precisar de retornos a cada três ou quatro meses. Essa decisão é clínica e revisada a cada visita.
 ? O creme dental infantil deve ter flúor?
 ! Sim, desde o primeiro dente, em quantidade pequena: um grão de arroz cru para bebês e uma ervilha quando a criança já sabe cuspir.
 ? Dente de leite também precisa de limpeza?

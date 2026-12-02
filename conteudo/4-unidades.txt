@@ -23,7 +23,7 @@ Recebemos famílias do Jardim Paulistano, Jardins, Itaim Bibi, Pinheiros, Jardim
 
 ## Cuidados que as famílias mais procuram
 - [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
-- [Odontologia para bebês](odontologia-para-bebes)
+- [Odontologia para bebês](odontopediatria/primeira-consulta-bebe)
 - [Frenectomia a laser](frenectomia-a-laser)
 - [Atendimento de crianças com TEA](dentista-para-autismo)
 - [Invisalign®](invisalign)

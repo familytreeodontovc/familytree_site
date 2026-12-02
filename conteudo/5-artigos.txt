@@ -9,7 +9,7 @@ desc: O bebê deve ir ao dentista até o primeiro aniversário ou no nascimento 
 img: blog-exame.webp|Odontopediatra examina a boca de uma criança
 wa: Olá! Li o artigo sobre a primeira visita do bebê e gostaria de agendar.
 revisor: fernanda-abreu
-rel: odontologia-para-bebes, odontopediatria/primeira-consulta, avaliacao-freio-lingual
+rel: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, avaliacao-freio-lingual
 ref: American Academy of Pediatric Dentistry. Policy on the Dental Home.
 ---
 > Leve o bebê ao dentista quando nascer o primeiro dente ou, no máximo, até o primeiro aniversário. Procure antes se houver dificuldade para mamar, suspeita de língua presa ou qualquer alteração na boca.
