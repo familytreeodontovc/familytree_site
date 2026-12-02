@@ -100,6 +100,29 @@
     escolhe($('[data-quem][aria-pressed=true]', B));
   }
 
+  // Avaliações: setas, "Ler mais" e avanço automático (pausa quando a pessoa interage)
+  const AV = $('.avs');
+  if (AV) {
+    const cards = $$('.av', AV);
+    const marca = () => cards.forEach(c => { const p = $('p', c), b = $('.av-mais', c); if (!c.classList.contains('aberto')) b.hidden = p.scrollHeight <= p.clientHeight + 2; });
+    marca(); addEventListener('resize', marca); document.fonts && document.fonts.ready.then(marca);
+    cards.forEach(c => $('.av-mais', c).addEventListener('click', e => { const ab = c.classList.toggle('aberto'); e.currentTarget.textContent = ab ? 'Ler menos' : 'Ler mais'; parar(); }));
+    const passo = () => (cards[1] ? cards[1].offsetLeft - cards[0].offsetLeft : AV.clientWidth);
+    const anda = d => {
+      const fim = AV.scrollLeft + AV.clientWidth >= AV.scrollWidth - 8;
+      if (d > 0 && fim) AV.scrollTo({ left: 0, behavior: 'smooth' });
+      else AV.scrollBy({ left: d * passo(), behavior: 'smooth' });
+    };
+    $$('[data-avs]').forEach(b => b.addEventListener('click', () => { anda(+b.dataset.avs); parar(); }));
+    let timer = null, visivel = false, parado = false;
+    const parar = () => { parado = true; clearInterval(timer); timer = null; };
+    const liga = () => { if (!timer && visivel && !parado) timer = setInterval(() => anda(1), 5200); };
+    ['pointerdown', 'wheel', 'touchstart', 'focusin'].forEach(ev => AV.addEventListener(ev, parar, { passive: true }));
+    AV.addEventListener('pointerenter', () => { clearInterval(timer); timer = null; });
+    AV.addEventListener('pointerleave', liga);
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { visivel = e.isIntersecting; if (visivel) liga(); else { clearInterval(timer); timer = null; } }), { threshold: .4 }).observe(AV);
+  }
+
   // Abas (fases do crescimento)
   $$('[role=tablist]').forEach(l => {
     const t = $$('[role=tab]', l);
@@ -205,7 +228,7 @@
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.dest', '.prof', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.dest', '.prof', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
