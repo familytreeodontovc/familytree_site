@@ -269,6 +269,12 @@ iframe.mapa{padding:0;display:block}
 @media(max-width:1200px){.studio .logo img{width:143px}}
 .prof[data-marca=studio] .semfoto,.studio .semfoto{background:#F3EADC;box-shadow:8px 6px 0 #9C946B}
 .prof[data-marca=studio] .semfoto img,.studio .semfoto img{width:44%!important}
+/* Botões na Studio: oliva (tom escurecido para o texto branco ficar legível) */
+.studio{--verde:#CFC9A6;--verde-btn:#77704C;--verde-btn-h:#5F593C}
+.studio .btn>i svg{color:#3F3B27}
+.studio .fixo b{background:#9C946B}
+.studio .fixo b{animation-name:pulso-oliva}
+@keyframes pulso-oliva{0%{box-shadow:0 0 0 0 #9c946b99}70%,100%{box-shadow:0 0 0 14px #9c946b00}}
 .studio .serv,.studio .caixa,.studio .prosa .dest{border-radius:10px}
 
 /* Central de conhecimento */
