@@ -103,7 +103,7 @@
   // Abas (fases do crescimento)
   $$('[role=tablist]').forEach(l => {
     const t = $$('[role=tab]', l);
-    const sel = k => t.forEach((x, i) => { x.setAttribute('aria-selected', i === k); x.tabIndex = i === k ? 0 : -1; $('#' + x.getAttribute('aria-controls')).hidden = i !== k; });
+    const sel = k => t.forEach((x, i) => { x.setAttribute('aria-selected', i === k); x.tabIndex = i === k ? 0 : -1; const pn = $('#' + x.getAttribute('aria-controls')); pn.hidden = i !== k; if (i === k) { pn.classList.remove('troca'); void pn.offsetWidth; pn.classList.add('troca'); } });
     t.forEach((x, i) => { x.onclick = () => sel(i); x.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = (i + d + t.length) % t.length; sel(n); t[n].focus(); } }; });
   });
 
