@@ -16,7 +16,7 @@ Add-Type -AssemblyName System.Web
 
 # ---------- leitura dos textos ----------
 $P = [ordered]@{}
-foreach ($arq in Get-ChildItem "$PSScriptRoot\conteudo\*.txt" | Sort-Object Name) {
+foreach ($arq in Get-ChildItem "$PSScriptRoot\conteudo\*.txt" | Where-Object Name -ne 'depoimentos.txt' | Sort-Object Name) {
   $txt = [IO.File]::ReadAllText($arq.FullName, [Text.Encoding]::UTF8).Replace("`r", '')
   foreach ($bloco in [regex]::Split($txt, '(?m)^=== ') | Where-Object { $_.Trim() }) {
     $pt = [regex]::Split($bloco, '(?m)^---\s*$', [Text.RegularExpressions.RegexOptions]::Multiline)
@@ -33,6 +33,18 @@ foreach ($arq in Get-ChildItem "$PSScriptRoot\conteudo\*.txt" | Sort-Object Name
     $P[$o.slug] = $o
   }
 }
+
+# ---------- avaliações do Google (conteudo\depoimentos.txt) ----------
+$AVS = @(); $cores = '#5C3D67', '#44A394', '#E31832', '#81C06B', '#9a7aa6', '#256e62'
+$txtAv = [IO.File]::ReadAllText("$PSScriptRoot\conteudo\depoimentos.txt", [Text.Encoding]::UTF8).Replace("`r", '')
+foreach ($b in [regex]::Split($txtAv, '\n\s*\n')) {
+  $ls = @($b -split "`n" | Where-Object { $_.Trim() -and -not $_.StartsWith('#') })
+  if ($ls.Count -lt 2) { continue }
+  $nome = $ls[0].Trim(); $txAv = ($ls[1..($ls.Count - 1)] | ForEach-Object { [Web.HttpUtility]::HtmlEncode($_.Trim()) }) -join '<br>'
+  $cor = $cores[$AVS.Count % $cores.Count]
+  $AVS += "<article class='av'><header><span class='av-ini' style='background:$cor' aria-hidden='true'>$($nome.Substring(0,1).ToUpper())</span><div><b>$([Web.HttpUtility]::HtmlEncode($nome))</b><span class='av-est' role='img' aria-label='5 de 5 estrelas'>★★★★★</span></div><span class='av-g'>Google</span></header><p>$txAv</p><button type='button' class='av-mais' hidden>Ler mais</button></article>"
+}
+if (-not $AVS.Count) { throw 'Nenhum depoimento em conteudo\depoimentos.txt' }
 
 # ---------- utilidades ----------
 function Esc($s) { [System.Web.HttpUtility]::HtmlEncode("$s") }
@@ -212,12 +224,12 @@ function Corpo($x, $r) {
       $h = [regex]::Replace($h, '\{\{artigos:(\d+)\}\}', { param($m) ($arts | Select-Object -First ([int]$m.Groups[1].Value) | ForEach-Object { ArtCard $_.slug $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{figs:([^}]+)\}\}', { param($m) ($m.Groups[1].Value -split ';' | ForEach-Object { $a = $_ -split '\|'; "<figure>$(Img $a[0] $a[1] $r)<figcaption>$(Esc $a[1])</figcaption></figure>" }) -join '' })
       $gal = @('recepcao-balcao.webp|Recepção', 'recepcao-sofa.webp|Sofá e balões da recepção', 'casinha-infantil.webp|Casinha infantil', 'videogame-casinha.webp|Videogame', 'consultorio-arvore.webp|Consultório da árvore', 'consultorio-safari.webp|Consultório safári', 'espaco-ludico-arvore.webp|Espaço lúdico', 'sala-amamentacao.webp|Sala de amamentação', 'brinquedos-dentista.webp|Brincar de dentista') | ForEach-Object { $a = $_ -split '\|'; "<button type='button' data-leg='$($a[1])'>$(Img $a[0] $a[1] $r)<span>$($a[1])</span></button>" }
-      $dep = '02', '06', '08', '04', '07', '12' | ForEach-Object { "<button type='button' data-leg='Avaliação pública de família atendida'>$(Img "depoimento-$_.webp" 'Captura de avaliação pública de família atendida na Family Tree' $r)<span>Toque para ampliar</span></button>" }
+      $dep = $AVS
       $ab = ''; $pn = ''; for ($k = 0; $k -lt $FASES.Count; $k++) { $f = $FASES[$k]; $s = if ($k -eq 3) { 'true' } else { 'false' }
         $ab += "<button class='fase' role='tab' id='aba$k' aria-controls='fase$k' aria-selected='$s' tabindex='$(if($k -eq 3){0}else{-1})'><i>$IPESSOA</i>$($f[0])</button>"
         $pn += "<div class='fase-p' role='tabpanel' id='fase$k' aria-labelledby='aba$k' $(if($k -ne 3){'hidden'})>$(Img $f[1] $f[2] $r)<div><h3 style='font-size:1.5rem'>$($f[2])</h3><p>$($f[3])</p><ul>$(($f[4] | ForEach-Object { "<li>$_</li>" }) -join '')</ul><p><a class='liga' href='$r$($f[5])/'>Saber mais</a></p></div></div>" }
       $todas = ($servicos | Where-Object { $_.faq.Count } | ForEach-Object { "<div data-grupo style='margin-top:48px'><div class='cab' style='margin-bottom:20px'><h2><a href='$r$($_.slug)/' style='color:inherit;text-decoration:none'>$(Esc $_.nome)</a></h2></div>$(FaqHtml $_.faq)</div>" }) -join ''
-      $h.Replace('{{galeria}}', "<div class='gal'>$($gal -join '')</div>").Replace('{{depoimentos}}', "<div class='gal dep'>$($dep -join '')</div>").Replace('{{fases-abas}}', $ab).Replace('{{fases-paineis}}', $pn).Replace('{{unidades}}', (Unidades $r)).Replace('{{particular}}', (Particular $r)).Replace('{{lado}}', (Lado $r $x)).Replace('{{faqtodas}}', $todas).Replace('{{faq}}', (FaqHtml $x.faq)).Replace('{{ico-wa}}', $IWA).Replace('{{ico-seta}}', $ISETA).Replace('{{r}}', $r)
+      $h.Replace('{{galeria}}', "<div class='gal'>$($gal -join '')</div>").Replace('{{depoimentos}}', ($dep -join '')).Replace('{{fases-abas}}', $ab).Replace('{{fases-paineis}}', $pn).Replace('{{unidades}}', (Unidades $r)).Replace('{{particular}}', (Particular $r)).Replace('{{lado}}', (Lado $r $x)).Replace('{{faqtodas}}', $todas).Replace('{{faq}}', (FaqHtml $x.faq)).Replace('{{ico-wa}}', $IWA).Replace('{{ico-seta}}', $ISETA).Replace('{{r}}', $r)
     }
   }
 }
