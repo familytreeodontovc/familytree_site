@@ -130,8 +130,9 @@
   });
 
   // Movimento (inspirado em React Bits). Só com movimento permitido; o conteúdo nunca depende disso.
-  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  // Com "reduzir movimento" o CSS suaviza as animações; aqui só desligamos o que segue o mouse.
+  const calmo = false;
+  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ve = (els, fn, opt = { threshold: .18, rootMargin: '0px 0px -8% 0px' }) => {
     if (!('IntersectionObserver' in window)) return els.forEach(fn);
     const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(e.target); o.unobserve(e.target); } }), opt);
