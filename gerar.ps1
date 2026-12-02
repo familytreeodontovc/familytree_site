@@ -73,7 +73,7 @@ function Texto-Html($txt, $r) {
     if ($t -and -not $ab) { [void]$h.Append("<$t>"); $ab = $t }
     if ($t) { [void]$h.Append('<li>' + (Inline ($l -replace '^(- |\d+\. )', '') $r) + "</li>") }
     elseif ($l -match '^## (.+)') { [void]$h.Append("<h2>$(Inline $Matches[1] $r)</h2>") }
-    elseif ($l -match '^> (.+)') { [void]$h.Append("<p class='dest'>$(Inline $Matches[1] $r)</p>") }
+    elseif ($l -match '^> (.+)') { [void]$h.Append("<p class='chave'>$(Inline $Matches[1] $r)</p>") }
     elseif ($l.Trim()) { [void]$h.Append("<p>$(Inline $l $r)</p>") }
     [void]$h.Append("`n")
   }
@@ -94,11 +94,54 @@ $DEST = @{
   'invisalign' = @('#1f7a8c', '#8fd3df', '<path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path class="cor" d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
 }
 function Destaque($s, $r) { $x = $P[$s]; $d = $DEST[$s]; if (-not $x -or -not $d) { throw "Destaque sem cadastro: $s" }; "<a class='dest' href='$r$s/' style='--dc:$($d[0]);--dc2:$($d[1])'><span class='d-ic'><svg viewBox='0 0 24 24' aria-hidden='true'>$($d[2])</svg></span><span class='d-tx'><strong>$(Esc $x.nome)</strong><span>$(Esc $x.resumo)</span></span><i class='d-seta'>$ISETA</i></a>" }
+# Ícones das áreas de atuação (página de odontopediatria). O traço "cor" recebe a cor da área.
+$DENTE = '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/>'
+$ICO = @{
+  consulta   = '<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path class="cor" d="M12 17.6s-2.9-1.6-2.9-3.4c0-1.5 1.9-2 2.9-.8 1-1.2 2.9-.7 2.9.8 0 1.8-2.9 3.4-2.9 3.4z"/>'
+  limpeza    = $DEST['prevencao-e-limpeza-infantil'][2]
+  bebe       = $DEST['odontologia-para-bebes'][2]
+  erupcao    = '<path d="M3.5 20.5h17"/><path d="M6.5 20.5v-4M11 20.5v-7.5M15.5 20.5V10"/><path class="cor" d="M15.5 6.5c0-2 1.5-3.5 4-3.5 0 2.2-1.6 3.5-4 3.5zM15.5 6.5c0-1.6-1.2-2.8-3.2-2.8 0 1.8 1.3 2.8 3.2 2.8zM15.5 6.5V10"/>'
+  adaptacao  = '<path d="M2.5 13.5h3.5l3.5 3h4a1.8 1.8 0 0 0 0-3.6H11"/><path d="M6 21H2.5v-7.5"/><path d="M13.5 16.5l4.6-2.6a1.8 1.8 0 0 1 2 3L14.5 21H9l-3-2"/><path class="cor" d="M15 9.6s-3-1.7-3-3.6c0-1.6 2-2.1 3-.9 1-1.2 3-.7 3 .9 0 1.9-3 3.6-3 3.6z"/>'
+  medo       = '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path class="cor" d="M8.8 9.8v.4M15.2 9.8v.4"/>'
+  tea        = $DEST['dentista-para-autismo'][2]
+  sedacao    = $DEST['sedacao-infantil'][2]
+  caries     = $DEST['tratamento-de-caries-infantil'][2]
+  canal      = $DENTE + '<path class="cor" d="M10.2 9v6.5M13.8 9v6.5"/>'
+  extracao   = '<path d="M8.5 10c-1.6 0-2.5 1.2-2.5 2.9 0 2 .9 2.9 1.3 4.9.3 1.8.7 3.7 1.8 3.7 1.2 0 1-3.1 2.9-3.1s1.7 3.1 2.9 3.1c1.1 0 1.5-1.9 1.8-3.7.4-2 1.3-2.9 1.3-4.9 0-1.7-.9-2.9-2.5-2.9-1.4 0-1.9.7-3.5.7S9.9 10 8.5 10z"/><path class="cor" d="M12 7.5V2.5M9.8 4.6 12 2.4l2.2 2.2"/>'
+  trauma     = $DEST['traumatismo-dentario-infantil'][2]
+  freio      = '<path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path class="cor" d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/><circle cx="18" cy="4.5" r="2.2"/><path d="M19.6 6.1l1.6 1.6"/>'
+  laser      = $DEST['frenectomia-a-laser'][2]
+  ortodontia = '<path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M3.5 9h17"/><path class="cor" d="M8 11.2v2.4M12 11.8v2.6M16 11.2v2.4"/>'
+  ortopedia  = '<path d="M5.5 18.5c0-7 2.9-11.5 6.5-11.5s6.5 4.5 6.5 11.5"/><path d="M8.5 18.5c0-4.8 1.6-8 3.5-8s3.5 3.2 3.5 8"/><path class="cor" d="M2.5 10.5 4.8 8.2M4.8 8.2v2.6M4.8 8.2H2.2M21.5 10.5l-2.3-2.3M19.2 8.2v2.6M19.2 8.2h2.6"/>'
+  aparelho   = $DEST['ortodontia-infantil'][2]
+  invisalign = $DEST['invisalign'][2]
+}
+# {{pilar:Nº|âncora|Título|Frase|foto|descrição da foto|cor  + linhas "- Nome | página | ícone | texto opcional"}}
+function Pilar($txt, $r) {
+  $ls = @($txt -split "`n" | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+  $c = @($ls[0] -split '\|' | ForEach-Object { $_.Trim() })
+  $it = foreach ($l in $ls[1..($ls.Count - 1)]) {
+    $a = @(($l -replace '^-\s*', '') -split '\|' | ForEach-Object { $_.Trim() })
+    $s = $a[1]; $ic = $ICO[$a[2]]; if (-not $ic) { throw "Ícone inexistente: $($a[2])" }
+    if ($s -and -not $P.Contains($s)) { throw "Serviço inexistente: $s" }
+    $res = if ($a.Count -gt 3 -and $a[3]) { $a[3] } elseif ($s) { $P[$s].resumo } else { '' }
+    $tx = "<span class='pl-ic'><svg viewBox='0 0 24 24' aria-hidden='true'>$ic</svg></span><span class='pl-tx'><strong>$(Esc $a[0])</strong><span>$(Esc $res)</span></span>"
+    if ($s) { "<li><a class='pl' href='$r$s/'>$tx<i class='pl-seta'>$ISETA</i></a></li>" } else { "<li><div class='pl pl-sem'>$tx</div></li>" }
+  }
+  $inv = if ([int]$c[0] % 2 -eq 0) { ' inv' } else { '' }
+  "<section class='pilar t-$($c[6])$inv' id='$($c[1])' aria-labelledby='$($c[1])-t'><div class='wrap pilar-in'><div class='pilar-cab'><p class='pilar-n'><b>$($c[0])</b><span>Área de atuação</span></p><h2 id='$($c[1])-t'>$(Esc $c[2])</h2><p class='pilar-fr'>$(Esc $c[3])</p><div class='pilar-foto'>$(Img $c[4] $c[5] $r)</div></div><ul class='pilar-lista'>$($it -join '')</ul></div></section>"
+}
 function Card($s, $r) { $x = $P[$s]; if (-not $x) { throw "Serviço inexistente: $s" }; "<a class='serv' href='$r$s/'><h3>$(Esc $x.nome) $ISETA</h3><p>$(Esc $x.resumo)</p></a>" }
 function FotoProf($x, $r) { if ($x.foto) { Img $x.foto $x.nome $r } else { "<span class='semfoto'>$(Img $(if ($x.marca -eq 'studio') { 'logo-studio-marca.webp' } else { 'logo-branco.webp' }) '' $r)</span>" } }
 function Cro($x) { if ($x.crosp) { "CROSP $($x.crosp)" } else { 'CROSP a confirmar' } }
 function ProfCard($s, $r) { $x = $P["equipe/$s"]; if (-not $x) { throw "Prof: $s" }; "<a class='prof' data-cat='$($x.cat)' data-marca='$($x.marca)' href='${r}equipe/$s/'><span class='ft'>$(FotoProf $x $r)</span><h3>$(Esc $x.nome)</h3><span>$(Esc $x.area)</span><span class='reg'>$(Cro $x)</span></a>" }
-function ArtCard($s, $r) { $x = $P[$s]; $c = if ($x.img -match '^blog-') { '' } else { 'class="forma"' }; $i = $x.img -split '\|'; "<a class='art' href='$r$s/'>$(Img $i[0] $i[1] $r "loading='lazy' $c")<small>$(Esc $x.tema)</small><h3>$(Esc $x.nome)</h3><p>$(Esc $x.desc)</p></a>" }
+function ArtCard($s, $r) {
+  # Cartão do artigo: usa "capa:" (ilustração padronizada) e "cartao:" (texto curto) quando existirem
+  $x = $P[$s]; $i = $x.img -split '\|'
+  if ($x.capa) { $foto = Img $x.capa '' $r "loading='lazy' class='capa'" } else { $c = if ($x.img -match '^blog-') { '' } else { 'class="forma"' }; $foto = Img $i[0] $i[1] $r "loading='lazy' $c" }
+  $txt = if ($x.cartao) { $x.cartao } else { $x.desc }
+  "<a class='art' href='$r$s/'>$foto<small>$(Esc $x.tema)</small><h3>$(Esc $x.nome)</h3><p>$(Esc $txt)</p></a>"
+}
 $servicos = @($P.Values | Where-Object { $_.tipo -eq 'servico' })
 $profs = @($P.Values | Where-Object { $_.tipo -eq 'prof' })
 $arts = @($P.Values | Where-Object { $_.tipo -eq 'artigo' })
@@ -122,7 +165,7 @@ function Lado($r, $x) {
 $FASES = @(
   @('Gestação', 'gestante.webp', 'Antes de nascer', 'A saúde bucal da gestante e o preparo para amamentar.', @('Avaliação e limpeza da gestante', 'Conversa sobre amamentação e bicos artificiais', 'Primeiros cuidados com o bebê'), 'pre-natal-odontologico'),
   @('0 a 6 meses', 'amamentacao.webp', 'Primeiros meses', 'Mesmo sem dentes, a boca do bebê já pode ser avaliada.', @('Freio lingual e amamentação', 'Higiene, chupeta e mamadeira', 'Preparo para os primeiros dentes'), 'odontologia-para-bebes'),
-  @('6 meses a 2 anos', 'sala-amamentacao.webp', 'Primeiros dentes', 'O melhor momento para a primeira consulta de rotina.', @('Escova, pasta e quantidade certa de flúor', 'Introdução alimentar e açúcar', 'Vínculo com o dentista'), 'primeira-consulta-infantil'),
+  @('6 meses a 2 anos', 'sala-amamentacao.webp', 'Primeiros dentes', 'O melhor momento para a primeira consulta de rotina.', @('Escova, pasta e quantidade certa de flúor', 'Introdução alimentar e açúcar', 'Vínculo com o dentista'), 'odontopediatria/primeira-consulta'),
   @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'dentista-infantil-com-medo'),
   @('6 a 9 anos', 'ortodontia-5-anos.webp', 'A troca dos dentes', 'Dentes permanentes chegando e a mordida se formando.', @('Avaliação de crescimento e mordida', 'Proteção dos molares permanentes', 'Trauma e cuidados no esporte'), 'ortopedia-funcional-dos-maxilares'),
   @('10 a 17 anos', 'ortodontia-adolescente.webp', 'Adolescência', 'Mais autonomia e novas necessidades.', @('Aparelhos e alinhadores', 'Higiene com ortodontia', 'Prevenção de cárie e gengivite'), 'ortodontia-infantil'),
@@ -130,7 +173,7 @@ $FASES = @(
 function Trilha($x) { $t = @(, @('Início', 'home')); if ($x.tipo -eq 'servico') { $t += , $(if ($x.marca -eq 'studio') { @('Family Tree Studio', 'family-tree-studio') } else { @('Odontopediatria', 'odontopediatria') }) } elseif ($x.tipo -eq 'prof') { $t += , @('Nossa equipe', 'equipe') } elseif ($x.tipo -eq 'unidade') { $t += , @('Unidades', 'unidades') } elseif ($x.tipo -eq 'artigo') { $t += , @('Central de conhecimento', 'blog') }; $t += , @($x.nome, $x.slug); , $t }
 function Migas($x, $r) { $t = Trilha $x; $o = @(); for ($i = 0; $i -lt $t.Count; $i++) { $n = Esc $t[$i][0]; if ($i -eq $t.Count - 1) { $o += "<span aria-current='page'>$n</span>" } else { $h = if ($t[$i][1] -eq 'home') { if ($r) { $r } else { './' } } else { "$r$($t[$i][1])/" }; $o += "<a href='$h'>$n</a><span aria-hidden='true'>/</span>" } }; "<nav class='migas' aria-label='Você está em'>$($o -join '')</nav>" }
 function Topo($x, $r, $h1, $lead, $img, $alt, $btn = $true) {
-  $tag = if ($x.marca -eq 'studio') { '<span class="tag">Family Tree Studio</span>' } else { '' }
+  $tag = if ($x.fase) { "<span class='tag'>$(Esc $x.fase)</span>" } elseif ($x.marca -eq 'studio') { '<span class="tag">Family Tree Studio</span>' } else { '' }
   "<section class='heroi'><div class='wrap heroi-in' $(if(-not $img){'style="grid-template-columns:minmax(0,1fr)"'})><div class='heroi-tx'>$(Migas $x $r)$tag<h1>$(Esc $h1)</h1><p class='lead'>$(Esc $lead)</p>$(if($btn){"<div class='acoes'>$(Btn 'Quero agendar' $x.wa '' 'topo')</div>"})</div>$(if($img){Img $img $alt $r 'fetchpriority="high"'})</div></section>"
 }
 function Menu($r, $x) {
@@ -139,9 +182,9 @@ function Menu($r, $x) {
   @"
 <nav class="nav" id="menu" aria-label="Principal">
 <div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('primeira-consulta-infantil','prevencao-e-limpeza-infantil','odontologia-para-bebes','pre-natal-odontologico'))</ul></div>
+<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil','odontologia-para-bebes','nascimento-dos-primeiros-dentes','pre-natal-odontologico'))</ul></div>
 <div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
-<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','extracao-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil'))</ul></div>
+<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil','estetica-e-saude-bucal-adolescentes'))</ul></div>
 <div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('amamentacao','avaliacao-freio-lingual','frenectomia-a-laser'))</ul></div></div></div></div>
 <div><button aria-expanded="false">A clínica $ICHEV</button><div class="drop"><div class="wrap">
 <div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
@@ -194,7 +237,15 @@ function Corpo($x, $r) {
   $i = "$($x.img)" -split '\|'
   switch ($x.tipo) {
     'servico' {
-      "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1])<section class='sec'><div class='wrap corpo'><article class='prosa'>$(Texto-Html $x.corpo $r)</article>$(Lado $r $x)</div></section>" +
+      # Faixa com 3 destaques ("pontos: Título|Texto; Título|Texto; Título|Texto"), logo abaixo do topo
+      $pts = ''
+      if ($x.pontos) {
+        $k = 0
+        $pts = "<section class='pontos-sec'><div class='wrap'><ul class='pontos'>" + ((($x.pontos -split ';') | ForEach-Object { $a = $_.Trim() -split '\|', 2; $k++; "<li style='--k:$k'><span class='pt-n' aria-hidden='true'>0$k</span><strong>$(Esc $a[0].Trim())</strong><span>$(Esc $a[1].Trim())</span></li>" }) -join '') + "</ul></div></section>"
+      }
+      # Layout próprio: o texto da página é HTML (blocos como os da página de odontopediatria)
+      if ($x.corpo -match '^\s*<') { return "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1] ($x.botao -ne 'nao'))$pts$(Html-Livre $x $r)" }
+      "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1])$pts<section class='sec'><div class='wrap corpo'><article class='prosa'>$(Texto-Html $x.corpo $r)</article>$(Lado $r $x)</div></section>" +
       "<section class='sec sec-neve'><div class='wrap'><div class='cab'><h2>Perguntas frequentes</h2></div>$(FaqHtml $x.faq)</div></section>" +
       "<section class='sec'><div class='wrap'><div class='cab'><h2>Cuidados relacionados</h2></div><div class='grade'>$((Lista $x.rel | ForEach-Object { Card $_ $r }) -join '')</div><div style='margin-top:40px'>$(Particular $r)</div></div></section>"
     }
@@ -214,11 +265,18 @@ function Corpo($x, $r) {
       $ref = if ($x.ref) { "<h2>Referência</h2><p class='refs'>$(Esc $x.ref)</p>" } else { '' }
       "$(Topo $x $r $x.nome $x.desc $null $null $false)<section class='sec'><div class='wrap corpo'><article class='prosa'><div class='autoria'><span>Por Equipe Family Tree. Atualizado em $(Get-Date -Format 'dd/MM/yyyy').</span><span>Revisão clínica: <a href='${r}equipe/$($x.revisor)/'>$(Esc $rv.nome)</a>, $(Cro $rv)</span></div><p class='pend'>Rascunho: aguardando a revisão clínica de $(Esc $rv.nome) antes da publicação.</p>$(Img $i[0] $i[1] $r 'style="max-height:360px;width:auto;border-radius:24px"')$(Texto-Html $x.corpo $r)$ref</article>$(Lado $r $x)</div></section><section class='sec sec-neve'><div class='wrap'><div class='cab'><h2>Cuidados relacionados</h2></div><div class='grade'>$((Lista $x.rel | ForEach-Object { Card $_ $r }) -join '')</div></div></section>"
     }
-    default {
+    default { Html-Livre $x $r }
+  }
+}
+# Páginas montadas em HTML (tipo html, ou serviço cujo texto começa com "<"): resolve os marcadores {{...}}
+function Html-Livre($x, $r) {
+  & {
+    & {
       $h = $x.corpo
       $h = [regex]::Replace($h, '\{\{topo:([^}]+)\}\}', { param($m) $a = $m.Groups[1].Value -split '\|'; Topo $x $r $a[0] $a[1] $a[2] $a[3] })
       $h = [regex]::Replace($h, '\{\{btn:([^}]+)\}\}', { param($m) Btn $m.Groups[1].Value $x.wa })
       $h = [regex]::Replace($h, '\{\{grade:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Card $_ $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{pilar:([^}]+)\}\}', { param($m) Pilar $m.Groups[1].Value $r })
       $h = [regex]::Replace($h, '\{\{destaques:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Destaque $_ $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{equipe:([^}]+)\}\}', { param($m) $l = if ($m.Groups[1].Value -eq '*') { $profs | ForEach-Object { $_.slug -replace '^equipe/', '' } } else { Lista $m.Groups[1].Value }; ($l | ForEach-Object { ProfCard $_ $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{artigos:(\d+)\}\}', { param($m) ($arts | Select-Object -First ([int]$m.Groups[1].Value) | ForEach-Object { ArtCard $_.slug $r }) -join '' })
@@ -246,7 +304,7 @@ foreach ($x in $P.Values) {
   $noindex = ($x.tipo -eq 'prof' -and -not $x.crosp) -or ($x.tipo -eq 'artigo' -and $x.revisado -ne 'sim') -or $x.slug -in '404', 'politica-de-privacidade' -or $PREVIA
   $corpo = Corpo $x $r
   $canon = Url $x.slug
-  $final = if ($x.slug -in 'contato', 'politica-de-privacidade') { '' } else { "<section class='final'><div class='wrap'><h2>$(if($x.marca -eq 'studio'){'Vamos conversar sobre o seu tratamento?'}else{'Vamos conversar sobre o cuidado da sua família?'})</h2><p>Conte o que vocês precisam. Indicamos o profissional, a unidade e o melhor horário.</p>$(Btn 'Quero agendar' $x.wa '' 'final')</div></section>" }
+  $final = if ($x.slug -in 'contato', 'politica-de-privacidade') { '' } else { if ($x.marca -eq 'studio') { "<section class='final'><div class='wrap'><h2>Vamos conversar sobre o seu tratamento?</h2><p>Conte o que vocês precisam. Indicamos o profissional, a unidade e o melhor horário.</p>$(Btn 'Quero agendar' $x.wa '' 'final')</div></section>" } else { "<section class='final'><div class='wrap'><h2>O cuidado com o sorriso da sua família começa aqui.</h2><p>Conheça uma odontologia que une especialização, acolhimento e atenção a cada detalhe. Nossa equipe está pronta para receber sua família.</p>$(Btn 'Agende sua consulta' $x.wa '' 'final')<p class='final-un'><a href='${r}odontopediatra-faria-lima/'>Faria Lima</a><span aria-hidden='true'>•</span><a href='${r}odontopediatra-vila-clementino/'>Vila Clementino</a></p><p class='final-obs'>Atendimento particular · Nota fiscal para reembolso</p></div></section>" } }
   $html = @"
 <!doctype html>
 <html lang="pt-BR">
@@ -301,6 +359,6 @@ $bots = 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot'
 [IO.File]::WriteAllText((Join-Path $OUT 'robots.txt'), (($bots | ForEach-Object { "User-agent: $_`nAllow: /`n" }) -join "`n") + "`nUser-agent: *`nAllow: /`n`nSitemap: ${BASE}sitemap.xml`n", $utf8)
 $ll = "# Family Tree Odontologia`n`n> Clínica odontológica particular em São Paulo, especializada em odontopediatria (Family Tree Odontopediatria) e com atendimento para adultos (Family Tree Studio). Unidades: Av. Brigadeiro Faria Lima, 1572, conj. 1619, e Rua Pedro de Toledo, 980, conj. 124 (Vila Clementino). WhatsApp (11) 97575-8205. Não atende convênios; emite nota fiscal para reembolso.`n`n## Serviços`n" + (($servicos | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)): $($_.resumo)" }) -join "`n") + "`n`n## Equipe`n" + (($profs | Where-Object { $_.crosp } | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)), CROSP $($_.crosp): $($_.area)" }) -join "`n") + "`n"
 [IO.File]::WriteAllText((Join-Path $OUT 'llms.txt'), $ll, $utf8)
-$red = [ordered]@{ 'primeira-consulta' = 'primeira-consulta-infantil'; 'frenectomia' = 'frenectomia-a-laser'; 'frenectomia-lingual' = 'frenectomia-a-laser'; 'ortodontia' = 'ortodontia-infantil'; 'pre-natal' = 'pre-natal-odontologico'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
+$red = [ordered]@{ 'primeira-consulta' = 'odontopediatria/primeira-consulta'; 'primeira-consulta-infantil' = 'odontopediatria/primeira-consulta'; 'frenectomia' = 'frenectomia-a-laser'; 'frenectomia-lingual' = 'frenectomia-a-laser'; 'ortodontia' = 'ortodontia-infantil'; 'pre-natal' = 'pre-natal-odontologico'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
 [IO.File]::WriteAllText((Join-Path $OUT '.htaccess'), "# Para hospedagem Apache. Ative somente na publicação.`nRewriteEngine On`nRewriteCond %{HTTPS} off [OR]`nRewriteCond %{HTTP_HOST} !^www\. [NC]`nRewriteRule ^ https://www.familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]`n" + (($red.Keys | ForEach-Object { "RewriteRule ^$_/?$ /$($red[$_])/ [L,R=301]" }) -join "`n") + "`nErrorDocument 404 /404.html`nAddType image/webp .webp`nAddType font/woff2 .woff2`n<IfModule mod_expires.c>`nExpiresActive On`nExpiresByType image/webp 'access plus 1 year'`nExpiresByType font/woff2 'access plus 1 year'`nExpiresByType text/css 'access plus 1 week'`nExpiresByType text/javascript 'access plus 1 week'`n</IfModule>`n<IfModule mod_deflate.c>`nAddOutputFilterByType DEFLATE text/html text/css text/javascript application/xml`n</IfModule>`n", $utf8)
 "OK: $($P.Count) páginas, $($mapa.Count) no sitemap"

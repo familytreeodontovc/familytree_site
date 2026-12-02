@@ -49,12 +49,41 @@
   // Encontre o atendimento
   const B = $('[data-busca]');
   if (B) {
+    // [título da opção, página de destino, explicação]
     const N = {
-      bebe: [['Primeira avaliação do bebê', 'odontologia-para-bebes', 'Bebês podem ser avaliados desde os primeiros dias, mesmo sem dentes. Orientamos higiene, hábitos, alimentação e nascimento dos dentes.'], ['Dificuldade para mamar ou língua presa', 'avaliacao-freio-lingual', 'A avaliação observa a mamada, a mobilidade da língua e a história do bebê antes de qualquer decisão sobre intervenção.'], ['Apoio na amamentação', 'amamentacao', 'Consultoria com profissional habilitada em aleitamento materno, com orientação de pega e posicionamento.']],
-      crianca: [['Primeira consulta ou check-up', 'primeira-consulta-infantil', 'Uma consulta completa pode durar até 1 hora e meia: tempo para acolher, examinar, orientar e planejar.'], ['Tem medo ou não deixa examinar', 'dentista-infantil-com-medo', 'A adaptação é feita por etapas, no ritmo da criança, com vínculo antes do procedimento.'], ['Está no espectro autista', 'dentista-para-autismo', 'Conversamos antes sobre sensibilidades, comunicação e experiências anteriores para planejar a visita.'], ['Dor, cárie ou canal', 'tratamento-de-caries-infantil', 'Avaliamos a extensão da lesão e o comportamento da criança para escolher o tratamento adequado.'], ['Caiu e bateu o dente', 'traumatismo-dentario-infantil', 'Chame agora. Priorizamos traumas conforme a gravidade e a disponibilidade da equipe.'], ['Mordida, respiração ou aparelho', 'ortopedia-funcional-dos-maxilares', 'Alterações de crescimento podem ser acompanhadas ainda na dentição de leite.']],
-      adol: [['Aparelho ou Invisalign®', 'ortodontia-infantil', 'Avaliação com ortodontista, escaneamento digital e opções de aparelhos e alinhadores.'], ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento preventivo com orientação adequada à fase.'], ['Dor ou canal', 'canal-em-dente-de-leite', 'A equipe avalia casos de endodontia em dentes de leite e em pacientes jovens.']],
-      gest: [['Pré-natal odontológico', 'pre-natal-odontologico', 'Consulta no segundo ou terceiro trimestre: saúde bucal da gestante e preparo para o bebê.'], ['Preparo para amamentar', 'amamentacao', 'Orientação antes e depois do nascimento, com abordagem individual.']],
-      adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign®', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
+      gest: [
+        ['Pré-natal odontológico', 'pre-natal-odontologico', 'Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.'],
+        ['Orientações sobre a saúde bucal do bebê', 'odontologia-para-bebes', 'Saiba como cuidar da saúde bucal do seu bebê desde os primeiros dias de vida e como se preparar para o nascimento dos primeiros dentes.'],
+        ['Preparo para a amamentação', 'amamentacao', 'Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.']],
+      bebe: [
+        ['Primeira consulta odontopediátrica', 'odontologia-para-bebes', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
+        ['Avaliação de língua presa', 'avaliacao-freio-lingual', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
+        ['Frenectomia a laser', 'frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
+        ['Nascimento dos primeiros dentes', 'nascimento-dos-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
+        ['Prevenção e higiene bucal', 'prevencao-e-limpeza-infantil', 'Orientações individualizadas sobre escovação, alimentação e hábitos para construir uma rotina saudável desde os primeiros anos de vida.']],
+      crianca: [
+        ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta', 'Uma consulta completa que une adaptação, construção de vínculo, avaliação da saúde bucal, prevenção e orientações à família, respeitando o tempo e as particularidades de cada criança.'],
+        ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento periódico da saúde bucal, com limpeza profissional, orientações de higiene e cuidados para prevenir cáries e outras alterações.'],
+        ['Tratamento de cáries', 'tratamento-de-caries-infantil', 'Avaliação e tratamento de lesões de cárie em dentes de leite e permanentes, com planejamento individualizado e estratégias de manejo infantil.'],
+        ['Adaptação e medo de dentista', 'dentista-infantil-com-medo', 'Uma abordagem que respeita o ritmo da criança, utilizando técnicas de manejo comportamental para construir confiança e desenvolver uma relação positiva com o dentista.'],
+        ['Atendimento de crianças com autismo (TEA)', 'dentista-para-autismo', 'Atendimento especializado que considera as particularidades sensoriais, comportamentais e individuais de cada criança, com estratégias personalizadas de adaptação.'],
+        ['Tratamento de canal infantil', 'canal-em-dente-de-leite', 'Tratamento endodôntico em dentes de leite, quando indicado, buscando preservar o dente e restabelecer a saúde bucal da criança.'],
+        ['Sedação odontológica', 'sedacao-infantil', 'Recursos de sedação que podem auxiliar no controle da ansiedade e na realização de tratamentos odontológicos, mediante avaliação individualizada.'],
+        ['Traumatismo dentário', 'traumatismo-dentario-infantil', 'Avaliação de crianças que sofreram quedas, pancadas ou outros acidentes envolvendo os dentes e estruturas da boca.'],
+        ['Aparelhos e desenvolvimento da mordida', 'ortopedia-funcional-dos-maxilares', 'Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.']],
+      adol: [
+        ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Cuidados preventivos e acompanhamento da saúde bucal durante a adolescência, com orientações adequadas aos hábitos e necessidades dessa fase.'],
+        ['Ortodontia', 'ortodontia-infantil', 'Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.'],
+        ['Invisalign®', 'invisalign', 'Tratamento ortodôntico com alinhadores transparentes e removíveis, associado ao planejamento digital e às necessidades individuais de cada paciente.'],
+        ['Tratamento de cáries', 'tratamento-de-caries-infantil', 'Avaliação e tratamento de lesões de cárie, com foco na preservação dos dentes e no restabelecimento da saúde bucal.'],
+        ['Estética e saúde bucal', 'estetica-e-saude-bucal-adolescentes', 'Cuidados individualizados que valorizam a saúde, a harmonia e a aparência do sorriso, respeitando a idade e o desenvolvimento do adolescente.']],
+      adulto: [
+        ['Avaliação odontológica', 'studio/clinica-geral', 'Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.'],
+        ['Prevenção e limpeza', 'studio/prevencao-e-limpeza', 'Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.'],
+        ['Odontologia estética', 'studio/odontologia-estetica', 'Tratamentos que buscam valorizar a harmonia, a naturalidade e a beleza do sorriso, respeitando as características individuais de cada paciente.'],
+        ['Invisalign®', 'invisalign', 'Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.'],
+        ['Cirurgias odontológicas', 'studio/cirurgias-odontologicas', 'Procedimentos cirúrgicos conduzidos com planejamento individualizado, atenção ao conforto e acompanhamento profissional.'],
+        ['Reabilitação oral', 'studio/reabilitacao-oral', 'Tratamentos personalizados que buscam restabelecer a função mastigatória, a saúde bucal e a harmonia do sorriso.']]
     };
     // O texto explicativo abre logo abaixo da opção escolhida (sanfona).
     const c2 = $('[data-nec]', B), out = $('.achado', B), btn0 = $('.btn', out);
@@ -82,7 +111,7 @@
         it.innerHTML = `<button type="button" class="nec" aria-expanded="false" aria-controls="${id}"><b class="nec-n">${i + 1}</b><span></span>${seta}<em class="nec-onda" aria-hidden="true"></em></button><div class="nec-pn" id="${id}" role="region"><div class="nec-in"><span class="nec-ic" aria-hidden="true">${icone}</span><p></p><div class="acoes"></div></div></div>`;
         $('.nec span', it).textContent = t; $('p', it).textContent = d; $('.nec-pn', it).setAttribute('aria-label', t);
         const w = btn0.cloneNode(true); w.href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
-        const l = document.createElement('a'); l.className = 'liga'; l.href = ir(root + s + '/'); l.textContent = 'Entender melhor';
+        const l = document.createElement('a'); l.className = 'liga'; l.href = ir(root + s + '/'); l.textContent = 'Saiba como funciona';
         $('.acoes', it).append(w, l);
         $('.nec', it).onclick = e => abre(it, !it.classList.contains('aberto'), e);
         c2.append(it);
@@ -196,7 +225,7 @@
       el.textContent = '0'; requestAnimationFrame(passo);
     });
   };
-  const nums = $$('.nums');
+  const nums = $$('.nums, .indic');
   if (calmo) nums.forEach(n => n.classList.add('vis'));
   else ve(nums, n => setTimeout(() => { n.classList.add('vis'); conta(n); }, n.closest('.heroi') ? 700 : 0));
 
@@ -223,12 +252,12 @@
     };
     const h1 = $('.heroi h1');
     if (h1) { parte(h1); requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add('vis'))); }
-    const tits = $$('main .sec .cab h2, main .sec .duo h2');
+    const tits = $$('main .sec .cab h2, main .sec .duo h2, main .pilar-cab h2');
     tits.forEach(parte);
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.dest', '.prof', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
@@ -245,7 +274,7 @@
         $('.heroi').addEventListener('pointerleave', () => fs.forEach(f => { f.style.setProperty('--px', '0px'); f.style.setProperty('--py', '0px'); }));
       }
       // Spotlight
-      $$('.serv, .dest').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
+      $$('.serv, .dest, .pl').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
       // Magnet
       $$('.btn, .fixo').forEach(b => {
         b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.setProperty('--bx', ((e.clientX - r.left - r.width / 2) * .12).toFixed(1) + 'px'); b.style.setProperty('--by', ((e.clientY - r.top - r.height / 2) * .25).toFixed(1) + 'px'); });

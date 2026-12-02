@@ -1,264 +1,537 @@
-=== primeira-consulta-infantil
+=== pre-natal-odontologico
 tipo: servico
 marca: odonto
-nome: Primeira consulta
-resumo: Até 1 hora e meia para acolher, examinar, orientar e planejar os próximos cuidados.
-title: Primeira consulta odontopediátrica em São Paulo
-desc: Como é a primeira consulta do seu filho na Family Tree: até 1 hora e meia de acolhimento, adaptação, avaliação completa e orientação.
-h1: Primeira consulta odontopediátrica
-lead: Uma consulta sem pressa, para a criança conhecer o dentista e a família entender a saúde bucal dela.
-img: consulta-03.webp|Criança de macacão azul brinca com um modelo de dentes no consultório
-wa: Olá! Gostaria de agendar a primeira consulta odontopediátrica.
-equipe: fernanda-abreu, adriana-esteves, amanda-coelho, iasmim-barros
-rel: dentista-infantil-com-medo, prevencao-e-limpeza-infantil, odontologia-para-bebes
+fase: Para gestantes
+nome: Pré-natal odontológico
+resumo: Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.
+pontos: Cuidado com a gestante|Avaliação de dentes e gengiva, com limpeza quando indicada e atendimento planejado para cada fase da gestação.; Preparo para o bebê|Conversa sobre amamentação, chupeta, mamadeira e os primeiros cuidados com a boca do recém-nascido.; Em parceria com o obstetra|Quando necessário, alinhamos condutas com o médico que acompanha a sua gestação.
+title: Pré-natal odontológico em São Paulo
+desc: Pré-natal odontológico na Family Tree: saúde bucal da gestante, limpeza quando indicada e orientações sobre amamentação e os primeiros cuidados com o bebê.
+h1: Pré-natal odontológico
+lead: Cuidar do seu sorriso durante a gestação também é preparar a chegada do bebê.
+img: gestante.webp|Gestante em consulta de pré-natal odontológico
+wa: Olá! Gostaria de agendar o pré-natal odontológico.
+equipe: fernanda-abreu
+rel: odontologia-para-bebes, amamentacao, avaliacao-freio-lingual
 ---
-> A primeira consulta odontopediátrica da Family Tree é um atendimento particular que pode durar cerca de 1 hora e meia. Inclui acolhimento da família, adaptação da criança, avaliação completa da saúde bucal e orientação de higiene e alimentação. Limpeza e flúor são feitos quando há indicação e colaboração.
+> O pré-natal odontológico acompanha a saúde bucal da gestante e prepara a família para os primeiros cuidados com o bebê. Costuma ser feito no segundo trimestre, que é o período mais confortável para consultas eletivas, mas dores e urgências podem e devem ser atendidas em qualquer fase da gestação.
 
-Para muitas crianças, é a primeira vez naquele ambiente, com aquelas luzes e aqueles sons. Por isso começamos pelo vínculo. Seu filho conhece a sala, toca nos instrumentos, brinca e entende o que vai acontecer. O exame vem depois.
+A gestação traz mudanças hormonais, de alimentação e de rotina que podem afetar a boca. A gengiva fica mais sensível e pode sangrar com facilidade, os enjoos aumentam a acidez na boca e os lanches ficam mais frequentes. Cuidar disso agora é cuidar de você e também do ambiente em que o bebê vai crescer.
 
-## O que acontece durante a consulta
-1. **Conversa com a família.** Ouvimos a história de saúde, a rotina, os hábitos e o que preocupa vocês.
-2. **Adaptação da criança.** Brincamos, mostramos os equipamentos e deixamos que ela participe.
-3. **Avaliação completa.** Observamos dentes, gengiva, mordida, desenvolvimento dentário, sinais de cárie e hábitos orais.
-4. **Evidenciação de placa, limpeza e flúor.** Quando indicados, e se a criança estiver confortável.
-5. **Orientação e planejamento.** Vocês saem sabendo como cuidar em casa, com um guia e um kit de higiene, e quais são os próximos passos.
+## O que acontece na consulta
+1. **Conversa.** Ouvimos como está a gestação, os medicamentos em uso, o histórico de saúde bucal e as suas dúvidas.
+2. **Avaliação.** Examinamos dentes, gengiva e mucosas, observando sinais de inflamação e de cárie.
+3. **Limpeza e cuidados.** Quando indicados, são feitos com conforto, respeitando a posição mais adequada para a sua fase.
+4. **Orientações para a família.** Amamentação, bicos artificiais, higiene do bebê e quando agendar a primeira consulta dele.
 
-## E se meu filho não colaborar?
-Pode acontecer, e faz parte. Quando a criança ainda não está pronta, dividimos o cuidado em mais de uma visita, a menos que exista uma urgência. Forçar um procedimento sem necessidade costuma dificultar as próximas consultas.
+## Alterações comuns na gestação
+- **Gengivite gestacional:** gengiva vermelha, inchada e que sangra na escovação.
+- **Sensibilidade e desgaste:** associados à acidez dos enjoos e do refluxo.
+- **Maior risco de cárie:** por mudanças na alimentação e na saliva.
+- **Granuloma gravídico:** um aumento de gengiva benigno, que deve ser avaliado.
 
-## Como se preparar
-- Conte que vocês vão conhecer alguém que cuida dos dentes, sem prometer que "não vai doer".
-- Escolha um horário em que a criança costuma estar descansada.
-- Traga exames anteriores, lista de medicamentos e a escova que ela usa.
-- Se ela tem um brinquedo preferido, pode vir junto.
+## Dicas para o dia a dia
+- Depois de vomitar, enxágue a boca com água e espere cerca de 30 minutos para escovar.
+- Mantenha a escovação com creme dental com flúor e use fio dental diariamente.
+- Prefira lanches pouco açucarados e beba água ao longo do dia.
+- Se a escova provocar enjoo, experimente uma cabeça menor e escove com calma.
 
-? Com que idade devo levar meu filho pela primeira vez?
-! O ideal é até o primeiro aniversário ou assim que nascer o primeiro dente. Também avaliamos recém-nascidos, principalmente quando há dúvidas sobre freio lingual ou amamentação.
-? A limpeza é feita na primeira consulta?
-! Pode ser feita no mesmo dia quando há indicação e a criança está confortável. Se não for o momento, ela fica para a próxima visita.
-? Radiografias fazem parte da consulta?
-! Não automaticamente. São solicitadas apenas quando o exame clínico mostra necessidade.
+## Pensando no bebê
+Na consulta também conversamos sobre o que esperar nos primeiros dias: como observar a mamada, quando suspeitar de [língua presa](avaliacao-freio-lingual), como limpar a boca do bebê e quando fazer a [primeira consulta dele](odontologia-para-bebes). Se quiser se preparar para amamentar, conheça o nosso [preparo para a amamentação](amamentacao).
 
-=== prevencao-e-limpeza-infantil
-tipo: servico
-marca: odonto
-nome: Prevenção e limpeza
-resumo: Retornos periódicos, limpeza profissional, flúor quando indicado e orientação para casa.
-title: Prevenção e limpeza dental infantil em São Paulo
-desc: Consultas preventivas para crianças com limpeza profissional, flúor quando indicado, orientação de higiene e acompanhamento do desenvolvimento dos dentes.
-h1: Prevenção e limpeza infantil
-lead: O acompanhamento regular encontra pequenos problemas cedo e transforma a visita ao dentista em rotina.
-img: consulta-04.webp|Criança de óculos de proteção segura a própria escova no consultório
-wa: Olá! Gostaria de agendar uma consulta de prevenção e limpeza infantil.
-equipe: adriana-esteves, amanda-coelho, fernanda-abreu
-rel: primeira-consulta-infantil, tratamento-de-caries-infantil, ortodontia-infantil
----
-> A consulta preventiva infantil avalia dentes, gengiva e mordida, remove a placa bacteriana e atualiza as orientações de casa. O retorno costuma ser a cada seis meses, mas o intervalo é definido pelo risco de cárie de cada criança.
-
-Cárie é uma doença que pode ser prevenida. Ela depende de placa, açúcar, tempo e exposição ao flúor, e todos esses fatores mudam com a idade. A consulta preventiva acompanha essas mudanças.
-
-## O que fazemos
-- Avaliação de cáries, gengiva e erupção dos dentes.
-- Evidenciação de placa, para a criança enxergar onde a escova não alcança.
-- Limpeza profissional, adaptada à idade.
-- Aplicação de flúor, quando indicada.
-- Orientação de escovação, fio dental e alimentação para a fase atual.
-- Acompanhamento da mordida e do crescimento dos maxilares.
-
-## Por que o intervalo varia
-Uma criança com cáries recentes, aparelho ou dificuldade de higiene pode precisar de retornos mais próximos. Outra, com baixo risco, pode seguir um intervalo maior. Essa decisão é clínica e revisada a cada visita.
-
-? De quanto em quanto tempo a criança deve ir ao dentista?
-! Em geral a cada seis meses. Crianças com maior risco de cárie podem precisar de retornos a cada três ou quatro meses.
-? A pasta de dente infantil deve ter flúor?
-! Sim, desde o primeiro dente, em quantidade pequena: do tamanho de um grão de arroz cru para bebês e de uma ervilha quando a criança já sabe cuspir. Na consulta, orientamos a concentração adequada.
-? Dente de leite também precisa de limpeza?
-! Sim. Os dentes de leite guardam espaço para os permanentes, participam da fala e da mastigação e podem doer e infeccionar.
+? Grávida pode ir ao dentista?
+! Sim, e é recomendado. O atendimento é planejado conforme a fase da gestação e, se necessário, em contato com o obstetra.
+? Posso fazer limpeza durante a gravidez?
+! Na maioria dos casos, sim. A avaliação confirma o melhor momento e a forma mais confortável de fazer.
+? Anestesia e radiografia são permitidas?
+! Quando há necessidade clínica, podem ser utilizadas com segurança, com indicação criteriosa e os cuidados adequados. Cada caso é avaliado individualmente.
+? Em que fase da gestação devo agendar?
+! O segundo trimestre costuma ser o mais confortável. Dor, inchaço ou sangramento devem ser avaliados em qualquer momento.
 
 === odontologia-para-bebes
 tipo: servico
 marca: odonto
-nome: Odontologia para bebês
-resumo: Cuidado desde os primeiros dias de vida, mesmo antes do primeiro dente.
-title: Dentista para bebês e recém-nascidos em São Paulo
-desc: Odontologia para bebês na Family Tree: avaliação desde os primeiros dias de vida, primeiros dentes, higiene, hábitos, alimentação e freio lingual.
-h1: Odontologia para bebês e recém-nascidos
-lead: Atendemos bebês desde os primeiros dias, inclusive antes do primeiro dente.
+fase: Para bebês
+nome: Primeira consulta do bebê
+resumo: Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.
+pontos: Desde os primeiros dias|Mesmo antes do primeiro dente, a boca do bebê já pode ser avaliada.; Orientação para a rotina|Higiene, alimentação, chupeta, mamadeira e sono, de um jeito que funcione na sua casa.; Um ambiente para bebês|Exame breve, no colo, com espaço para amamentar e trocar conforme a unidade.
+title: Dentista para bebês e primeira consulta odontopediátrica em São Paulo
+desc: Primeira consulta odontológica do bebê na Family Tree: avaliação do desenvolvimento oral, freio lingual, primeiros dentes, higiene, alimentação e hábitos.
+h1: Primeira consulta odontopediátrica do bebê
+lead: Um começo tranquilo para o sorriso do seu filho, com orientações para cada fase dos primeiros anos.
 img: sala-amamentacao.webp|Sala de amamentação com poltrona e trocador
 wa: Olá! Gostaria de agendar uma avaliação odontológica para o meu bebê.
 equipe: fernanda-abreu, adriana-esteves, amanda-coelho
-rel: avaliacao-freio-lingual, amamentacao, primeira-consulta-infantil
+rel: nascimento-dos-primeiros-dentes, avaliacao-freio-lingual, prevencao-e-limpeza-infantil
 ---
-> Bebês podem ser atendidos por odontopediatra desde o nascimento. Antes dos dentes, a consulta avalia boca, língua, freios e função oral. Depois, acompanha a erupção, a higiene, os hábitos e a alimentação. A primeira visita de rotina é recomendada até o primeiro aniversário.
+> Bebês podem ser atendidos por odontopediatra desde o nascimento. Antes dos dentes, a consulta avalia boca, língua, freios e função oral. Depois, acompanha o nascimento dos dentes, a higiene, os hábitos e a alimentação. A primeira consulta de rotina é recomendada quando nasce o primeiro dente ou, no máximo, até o primeiro ano de vida.
 
-Os primeiros meses concentram dúvidas: limpar a boca antes dos dentes, oferecer chupeta, aliviar o nascimento dos dentinhos, escolher a pasta. A consulta organiza tudo isso para a realidade da sua família.
+Os primeiros meses concentram muitas dúvidas: como limpar a boca antes dos dentes, se a chupeta pode atrapalhar, como aliviar o nascimento dos dentinhos, qual creme dental usar e em que quantidade. A consulta organiza essas respostas para a realidade da sua família, sem regras impossíveis de seguir.
 
 ## O que avaliamos
 - Gengiva, língua, bochechas, palato e freios orais.
 - Sucção, pega e sinais relacionados à amamentação.
-- Nascimento dos primeiros dentes.
+- Nascimento e formação dos primeiros dentes.
 - Uso de chupeta, mamadeira e outros hábitos.
-- Introdução alimentar e exposição ao açúcar.
+- Introdução alimentar, consumo de açúcar e rotina de sono.
 
-## Um ambiente para bebês
-Dependendo da unidade, há um espaço reservado para amamentar e trocar o bebê. O exame costuma ser feito com ele no colo, em posição confortável, e é breve. A maior parte da consulta é conversa e orientação.
+## Como é a consulta
+1. **Conversa com a família.** Gestação, parto, saúde do bebê, alimentação e o que preocupa vocês.
+2. **Exame no colo.** O bebê fica com a mãe ou o pai, em posição confortável. O exame é breve e delicado.
+3. **Orientação prática.** Mostramos como fazer a higiene, a quantidade certa de creme dental e o que observar em casa.
+4. **Próximos passos.** Definimos quando voltar, de acordo com o risco e a fase do desenvolvimento.
+
+## Por que começar cedo
+A cárie na primeira infância pode aparecer logo que os dentes nascem, principalmente quando há açúcar frequente e mamadas noturnas sem higiene. Começar cedo permite prevenir, em vez de tratar, e faz com que a ida ao dentista se torne parte natural da rotina da criança.
+
+## Um ambiente pensado para bebês
+Dependendo da unidade, há um espaço reservado para amamentar e trocar o bebê. A maior parte da consulta é conversa e orientação, no ritmo dele.
 
 ? Meu bebê ainda não tem dentes. Vale a pena consultar?
 ! Sim, especialmente se há dificuldade para mamar, suspeita de língua presa ou dúvidas sobre higiene, chupeta e alimentação.
 ? Quando nascem os primeiros dentes?
-! Em geral por volta dos seis meses, com grande variação entre bebês. Se não houver nenhum dente até cerca de um ano, vale uma avaliação.
+! Em geral por volta dos seis meses, com grande variação entre os bebês. Se não houver nenhum dente até cerca de um ano, vale uma avaliação.
 ? O bebê pode mamar durante a consulta?
 ! Pode. A mamada, inclusive, ajuda na avaliação quando há queixa de pega ou sucção.
+? Desde quando usar creme dental com flúor?
+! Desde o primeiro dente, em quantidade equivalente a um grão de arroz cru. Na consulta, mostramos como fazer.
+
+=== nascimento-dos-primeiros-dentes
+tipo: servico
+marca: odonto
+fase: Para bebês
+nome: Nascimento dos primeiros dentes
+resumo: Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.
+pontos: Cada bebê no seu tempo|A idade em que os dentes nascem varia bastante. Acompanhamos a sequência e o desenvolvimento.; Alívio com segurança|Orientamos o que realmente ajuda no desconforto e o que deve ser evitado.; Higiene desde o primeiro dente|Escova, creme dental com flúor na quantidade certa e uma rotina possível.
+title: Nascimento dos primeiros dentes do bebê | Odontopediatra em São Paulo
+desc: Primeiros dentes do bebê: quando nascem, sinais, como aliviar o desconforto com segurança e como cuidar da higiene desde o primeiro dente. Family Tree, São Paulo.
+h1: Nascimento dos primeiros dentes
+lead: Uma fase cheia de novidades e de dúvidas. Estamos aqui para acompanhar cada dentinho.
+img: consulta-09.webp|Criança pequena abraça a odontopediatra ao lado de um bolo de aniversário
+wa: Olá! Gostaria de orientação sobre o nascimento dos dentes do meu bebê.
+equipe: fernanda-abreu, adriana-esteves, amanda-coelho
+rel: odontologia-para-bebes, prevencao-e-limpeza-infantil, avaliacao-freio-lingual
+---
+> Os primeiros dentes costumam nascer por volta dos seis meses, mas é normal que apareçam alguns meses antes ou depois. Em geral, os incisivos inferiores chegam primeiro, e os 20 dentes de leite estão completos entre dois e três anos de idade. Se não houver nenhum dente até cerca de um ano, vale uma avaliação.
+
+O nascimento dos dentes, chamado de erupção dentária, é um marco do desenvolvimento. Alguns bebês passam por essa fase quase sem perceber. Outros ficam mais irritados, babam mais e querem morder tudo. Conhecer o que é esperado ajuda a família a cuidar com tranquilidade e a reconhecer quando é preciso procurar ajuda.
+
+## Sinais comuns
+- Aumento da salivação.
+- Gengiva avermelhada ou mais elevada no local do dente.
+- Vontade de morder objetos e as mãos.
+- Irritabilidade e alterações leves no sono ou no apetite.
+
+## O que costuma ajudar
+- Mordedores limpos e gelados na geladeira, nunca congelados.
+- Massagem suave na gengiva com o dedo limpo ou uma gaze.
+- Colo, carinho e paciência nos dias mais difíceis.
+
+## O que evitar
+- Colares de âmbar ou de outros materiais, pelo risco de engasgo e estrangulamento.
+- Géis anestésicos e medicamentos sem orientação profissional.
+- Biscoitos ou alimentos açucarados para aliviar o desconforto.
+
+## Quando procurar o pediatra
+Febre alta, diarreia, vômitos ou recusa importante de alimentos não devem ser atribuídos aos dentes sem avaliação. Esses sinais podem ter outras causas e precisam ser examinados pelo pediatra.
+
+## A higiene começa com o primeiro dente
+Assim que o primeiro dente aparece, a escovação passa a ser feita com escova infantil macia e creme dental com flúor, na quantidade de um grão de arroz cru, duas vezes ao dia. A escovação da noite é a mais importante. Nesta fase, também é o momento ideal para a [primeira consulta do bebê](odontologia-para-bebes).
+
+? Os dentes estão nascendo tortos. Isso é normal?
+! Muitas vezes sim. Os dentes de leite podem nascer inclinados e se acomodar com o tempo. A avaliação mostra se há algo a acompanhar.
+? Nasceu uma bolinha arroxeada na gengiva. O que é?
+! Pode ser um cisto de erupção, que costuma desaparecer quando o dente nasce. Vale mostrar ao odontopediatra para confirmar.
+? Meu bebê nasceu com um dente. E agora?
+! Dentes presentes ao nascimento existem e precisam de avaliação, principalmente se estiverem moles ou atrapalharem a amamentação.
+? A ordem em que os dentes nascem importa?
+! Existe uma sequência mais comum, mas pequenas variações são normais. Acompanhamos o conjunto nas consultas.
+
+=== amamentacao
+tipo: servico
+marca: odonto
+fase: Para gestantes e bebês
+nome: Preparo para a amamentação
+resumo: Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.
+pontos: Antes do nascimento|Entender como o bebê mama ajuda a família a começar com mais segurança.; Olhar para a boca do bebê|Língua, freios, palato e sucção também fazem parte da amamentação.; Apoio depois do parto|Pega, posição, dor e ganho de peso, em parceria com o pediatra.
+title: Preparo para a amamentação e consultoria em São Paulo
+desc: Preparo para a amamentação na Family Tree: desenvolvimento oral do bebê, função da língua, pega, posição e apoio depois do nascimento, com profissional habilitada em aleitamento.
+h1: Preparo para a amamentação
+lead: Amamentar é natural, mas nem sempre é simples. Informação e apoio fazem diferença desde a gestação.
+img: amamentacao.webp|Famílias com seus bebês na Family Tree
+wa: Olá! Gostaria de saber como funciona o preparo para a amamentação.
+equipe: fernanda-abreu
+rel: avaliacao-freio-lingual, pre-natal-odontologico, odontologia-para-bebes
+---
+> Na Family Tree, o preparo para a amamentação une orientação sobre aleitamento materno e conhecimento sobre a boca do bebê. Explicamos como a língua, os lábios e o palato participam da mamada, quais sinais merecem atenção e como buscar ajuda se surgirem dificuldades. O atendimento é conduzido pela Dra. Fernanda Abreu, odontopediatra habilitada em aleitamento materno.
+
+A mamada é um trabalho coordenado entre o bebê e quem amamenta. O bebê precisa abrir bem a boca, posicionar a língua, criar vácuo e coordenar sucção, deglutição e respiração. Quando alguma parte desse conjunto não funciona bem, podem surgir dor, fissuras, mamadas muito longas ou dificuldade no ganho de peso.
+
+## Na gestação
+- Como o bebê mama e o que é uma boa pega.
+- Posições para amamentar com conforto.
+- O que esperar dos primeiros dias e da descida do leite.
+- Uso de chupeta e mamadeira e seus possíveis impactos.
+- Sinais que merecem avaliação logo nos primeiros dias.
+
+## Depois do nascimento
+- Ajuste de pega e de posicionamento.
+- Avaliação da boca, da língua e dos freios do bebê.
+- Técnicas de ordenha e armazenamento do leite.
+- Orientação sobre translactação, quando indicada.
+
+## Sinais que merecem atenção
+- Dor durante toda a mamada ou machucados nas mamas.
+- Pega que escapa, estalos ou mamadas muito longas.
+- Bebê que parece sempre com fome ou ganho de peso abaixo do esperado.
+
+Nesses casos, avaliamos se a dificuldade tem relação com a [língua presa](avaliacao-freio-lingual) ou se existem outras causas que podem ser ajustadas com orientação. Trabalhamos em conjunto com o pediatra do bebê e, quando necessário, com fonoaudiólogos.
+
+? Quando procurar o preparo para a amamentação?
+! Ainda na gestação, para se preparar, ou a qualquer momento depois do nascimento, sempre que houver dor, insegurança ou dificuldade.
+? A consulta substitui o pediatra?
+! Não. Ela complementa o acompanhamento pediátrico.
+? Toda dificuldade para mamar é por causa do freio da língua?
+! Não. Pega, posição, fluxo de leite e outras condições também influenciam. A avaliação busca a causa real.
 
 === avaliacao-freio-lingual
 tipo: servico
 marca: odonto
-nome: Avaliação do freio lingual
-resumo: Investigação cuidadosa da língua presa, para indicar cirurgia só quando ela faz sentido.
-title: Avaliação de freio lingual em São Paulo
-desc: Avaliação de língua presa em bebês e crianças: mobilidade da língua, mamada e história clínica. Cirurgia somente quando indicada.
-h1: Avaliação do freio lingual em bebês e crianças
+fase: Para bebês
+nome: Avaliação de língua presa
+resumo: Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.
+pontos: Função antes da aparência|A decisão considera como a língua se movimenta e funciona, não só como o freio parece.; História completa|Gestação, parto, mamadas e ganho de peso fazem parte da avaliação.; Decisão compartilhada|Explicamos se há indicação, quais são as alternativas e o que esperar de cada uma.
+title: Avaliação de língua presa (freio lingual) em São Paulo
+desc: Avaliação de língua presa em bebês e crianças na Family Tree: mobilidade da língua, função, amamentação e história clínica. Cirurgia somente quando indicada.
+h1: Avaliação de língua presa
 lead: Nem todo freio curto precisa de cirurgia. A avaliação existe para descobrir o que o seu filho realmente precisa.
 img: amamentacao.webp|Mães com bebês em consulta na Family Tree
 wa: Olá! Gostaria de agendar uma avaliação do freio lingual.
 equipe: fernanda-abreu
 rel: frenectomia-a-laser, amamentacao, odontologia-para-bebes
 ---
-> Língua presa (anquiloglossia) é a limitação dos movimentos da língua causada pelo freio lingual. Pode afetar a mamada, a alimentação e, mais tarde, alguns sons da fala. O diagnóstico considera a anatomia e, principalmente, a função.
+> Língua presa, ou anquiloglossia, é a limitação dos movimentos da língua causada pelo freio lingual. Pode afetar a amamentação, a alimentação e, mais tarde, alguns sons da fala. O diagnóstico considera a anatomia e, principalmente, a função da língua.
 
-Recebemos muitos bebês encaminhados por pediatras, fonoaudiólogos e consultoras de amamentação. Nosso papel é entender se o freio explica a dificuldade ou se existe outra causa que pode ser manejada sem procedimento.
+Recebemos muitos bebês encaminhados por pediatras, fonoaudiólogos e consultoras de amamentação. Nosso papel é entender se o freio explica a dificuldade ou se existe outra causa que pode ser manejada sem procedimento. Por isso a avaliação é cuidadosa e sem pressa.
 
 ## Sinais que merecem avaliação
 - Dor ou machucados nas mamas durante a amamentação.
 - Pega que escapa, estalos ou mamadas muito longas e cansativas.
 - Ganho de peso abaixo do esperado, acompanhado pelo pediatra.
-- Dificuldade de elevar ou projetar a língua.
+- Dificuldade de elevar a língua ou de colocá-la para fora.
 - Em crianças maiores, dificuldade com alguns sons ou alimentos.
 
 ## Como é a avaliação
 1. **História completa.** Da gestação ao parto e aos primeiros dias ou meses de vida.
 2. **Exame da língua e do freio.** Observamos forma, inserção e mobilidade.
 3. **Observação da função.** Quando possível, acompanhamos a mamada.
-4. **Decisão compartilhada.** Explicamos se há indicação, quais são as alternativas e o que esperar de cada uma.
+4. **Decisão compartilhada.** Explicamos se há indicação de [frenectomia](frenectomia-a-laser), quais são as alternativas e o que esperar de cada uma.
+
+## Um cuidado em rede
+A amamentação e a fala envolvem diferentes profissionais. Sempre que necessário, conversamos com o pediatra e o fonoaudiólogo da família, para que todos sigam o mesmo plano.
 
 ? Todo bebê com freio curto precisa operar?
 ! Não. A indicação depende do impacto na função. Muitos casos melhoram com ajuste de pega, orientação ou acompanhamento fonoaudiológico.
 ? Com que idade posso avaliar?
 ! Desde os primeiros dias de vida. Crianças maiores também podem ser avaliadas, em geral junto com fonoaudiólogo.
+? O teste da linguinha da maternidade não basta?
+! Ele é uma triagem importante. Quando há dúvida ou dificuldade na amamentação, uma avaliação mais detalhada ajuda a decidir com segurança.
 ? O procedimento pode ser feito no mesmo dia?
 ! Pode, quando há indicação, a família está segura e as condições clínicas permitem. Isso é conversado na avaliação.
 
 === frenectomia-a-laser
 tipo: servico
 marca: odonto
+fase: Para bebês e crianças
 nome: Frenectomia a laser
-resumo: Liberação do freio lingual com laser de alta potência, quando há indicação.
+resumo: Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.
+pontos: Indicação criteriosa|O procedimento só é proposto depois de uma avaliação completa da função da língua.; Laser de alta potência|Corte preciso e controle do sangramento, com protocolo adequado à idade.; Acompanhamento depois|Reavaliamos a cicatrização e a função, em parceria com outros profissionais.
 title: Frenectomia a laser em São Paulo para bebês e crianças
-desc: Frenectomia lingual a laser de alta potência em São Paulo, com avaliação prévia, indicação criteriosa e acompanhamento. Faria Lima e Vila Clementino.
-h1: Frenectomia lingual a laser em São Paulo
+desc: Frenectomia lingual com laser de alta potência em São Paulo, com avaliação prévia, indicação criteriosa e acompanhamento. Family Tree, Faria Lima e Vila Clementino.
+h1: Frenectomia a laser
 lead: Um procedimento preciso, indicado somente depois de uma avaliação completa da função da língua.
 img: consulta-08.webp|Dentista da Family Tree ao lado do equipamento de laser
 wa: Olá! Gostaria de informações sobre frenectomia a laser.
 equipe: fernanda-abreu
 rel: avaliacao-freio-lingual, amamentacao, odontologia-para-bebes
 ---
-> Frenectomia lingual é a cirurgia que libera o freio da língua quando ele limita a função. Na Family Tree, é realizada com laser de alta potência, após avaliação, e conduzida pela Dra. Fernanda Abreu (CROSP 116020), habilitada em laser e consultora em aleitamento materno.
+> Frenectomia lingual é o procedimento que libera o freio da língua quando ele limita a função. Na Family Tree, é realizada com laser de alta potência, após avaliação, pela Dra. Fernanda Abreu (CROSP 116020), habilitada em laser e consultora em aleitamento materno.
 
 ## Por que laser
-O laser de alta potência permite um corte preciso e ajuda a controlar o sangramento. O conforto e a recuperação variam de paciente para paciente, e toda cirurgia tem cuidados e riscos, que explicamos antes da decisão.
+O laser de alta potência permite um corte preciso e ajuda a controlar o sangramento durante o procedimento. O conforto e a recuperação variam de paciente para paciente, e toda cirurgia tem cuidados e riscos, que explicamos com clareza antes da decisão.
 
 ## Como funciona
 1. **Avaliação.** Confirmamos se existe indicação e se é o momento adequado.
 2. **Preparo.** Orientamos a família sobre alimentação, posicionamento e cuidados. Todos usam proteção ocular.
-3. **Procedimento.** O protocolo de anestesia e contenção é definido conforme idade e condição clínica.
+3. **Procedimento.** O protocolo de anestesia e de contenção é definido conforme a idade e a condição clínica.
 4. **Logo depois.** O bebê pode mamar assim que liberado, com apoio da equipe.
 5. **Acompanhamento.** Reavaliamos a cicatrização e a função, em parceria com pediatra e fonoaudiólogo quando necessário.
 
 ## O que a cirurgia não faz sozinha
-Liberar o freio aumenta a possibilidade de movimento. Aprender a usar esse movimento pode exigir ajuste de pega, exercícios orientados ou terapia fonoaudiológica. Por isso olhamos para a função antes e depois.
+Liberar o freio aumenta a possibilidade de movimento da língua. Aprender a usar esse movimento pode exigir ajuste de pega, exercícios orientados ou terapia fonoaudiológica. Por isso olhamos para a função antes e depois do procedimento.
+
+## Cuidados em casa
+Depois da frenectomia, a família recebe orientações por escrito sobre alimentação, alívio do desconforto, sinais de alerta e exercícios, quando indicados. Ficamos disponíveis para tirar dúvidas durante a recuperação.
 
 ? A frenectomia a laser dói?
 ! O procedimento é feito com medidas de controle da dor adequadas à idade. É comum algum incômodo nos primeiros dias, com orientação individual para alívio.
 ? Quanto tempo leva a recuperação?
-! Os primeiros dias costumam concentrar o desconforto, e a cicatrização segue nas semanas seguintes. O tempo varia e é acompanhado em retorno.
+! Os primeiros dias costumam concentrar o desconforto, e a cicatrização segue nas semanas seguintes. O tempo varia e é acompanhado nos retornos.
 ? Meu filho precisa de encaminhamento do pediatra?
 ! Não é obrigatório. Se houver encaminhamento ou relatório de fonoaudiólogo, traga para a avaliação.
 ? O plano de saúde reembolsa?
 ! Depende do contrato. Somos uma clínica particular e emitimos nota fiscal e documentação para você solicitar reembolso.
 
-=== amamentacao
+=== odontopediatria/primeira-consulta
 tipo: servico
 marca: odonto
-nome: Consultoria de amamentação
-resumo: Orientação de pega, posição e manejo, com olhar para a boca do bebê.
-title: Consultoria de amamentação em São Paulo
-desc: Consultoria de amamentação com odontopediatra habilitada em aleitamento materno e neonatologia: pega, posicionamento, ordenha e freio lingual.
-h1: Consultoria de amamentação
-lead: Quando amamentar está difícil, vocês não precisam resolver sozinhos.
-img: amamentacao.webp|Famílias com seus bebês na Family Tree
-wa: Olá! Gostaria de saber como funciona a consultoria de amamentação.
-equipe: fernanda-abreu
-rel: avaliacao-freio-lingual, pre-natal-odontologico, odontologia-para-bebes
+nome: Primeira consulta odontopediátrica
+resumo: Uma consulta completa que une adaptação, construção de vínculo, avaliação da saúde bucal, prevenção e orientações à família, respeitando o tempo e as particularidades de cada criança.
+botao: nao
+title: Primeira Consulta Odontopediátrica em São Paulo
+desc: Primeira consulta odontopediátrica com adaptação infantil, avaliação completa e prevenção. Conheça a Family Tree na Faria Lima e Vila Clementino.
+h1: Primeira consulta odontopediátrica
+lead: Muito além de uma avaliação dos dentes. Uma consulta que une adaptação, prevenção e cuidado individualizado, construindo uma relação positiva com o dentista desde a infância.
+img: consulta-03.webp|Criança de macacão azul brinca com um modelo de dentes no consultório
+wa: Olá! Gostaria de agendar a primeira consulta odontopediátrica.
+equipe: fernanda-abreu, adriana-esteves, amanda-coelho, iasmim-barros
+rel: dentista-infantil-com-medo, prevencao-e-limpeza-infantil, tratamento-de-caries-infantil
 ---
-> A consultoria de amamentação orienta famílias com dor, dificuldade de pega, baixa transferência de leite ou dúvidas de manejo. Na Family Tree, a avaliação une aleitamento materno e saúde bucal do bebê.
+<!-- Página com layout próprio (HTML). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Destaques logo abaixo do topo -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9.5 2.5h5"/></svg></span><div><strong>Cerca de 1h30 de atendimento</strong><span>Tempo dedicado à adaptação, avaliação clínica, prevenção e orientações à família.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/><path d="M8 13h2.5l1-2 2 4 1-2H16"/></svg></span><div><strong>Adaptação e construção de vínculo</strong><span>Técnicas de manejo comportamental que respeitam o tempo e as particularidades da criança.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5c.8-4 3.6-6.2 7-6.2s6.2 2.2 7 6.2"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><div><strong>Cuidado individualizado</strong><span>Avaliação completa e orientações personalizadas para cada fase do desenvolvimento infantil.</span></div></li>
+</ul></div></section>
 
-## Como podemos ajudar
-- Ajuste de pega e de posicionamento.
-- Técnicas de ordenha e armazenamento do leite.
-- Orientação sobre translactação, quando indicada.
-- Avaliação da boca, da língua e dos freios do bebê.
-- Conversa sobre chupeta e mamadeira.
+<!-- 01 Apresentação -->
+<section class="sec"><div class="wrap">
+<div class="filo"><div class="cab"><p class="sobre-k">Nossa primeira consulta</p><h2>Tempo para conhecer cada criança</h2></div>
+<p class="filo-tx">Na Family Tree, dedicamos tempo para <strong>conhecer cada criança</strong>, compreender sua rotina e estabelecer uma <strong>relação de confiança</strong>. Nossa primeira consulta odontopediátrica combina <strong>avaliação clínica, prevenção e adaptação</strong>, com um olhar individualizado para a saúde bucal e o desenvolvimento infantil.</p></div>
+</div></section>
 
-Trabalhamos em conjunto com o pediatra do bebê e, quando preciso, com fonoaudiólogos. O objetivo é definido com vocês, respeitando a história e as escolhas de cada família.
+<!-- 02 O que está contemplado -->
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><p class="sobre-k">O que está incluído</p><h2>O que está contemplado na primeira consulta?</h2><p>Tudo o que acontece nos cerca de 90 minutos de atendimento.</p></div>
+<ul class="inclui">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></svg></span><span>Acolhimento e adaptação da criança</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><span>Anamnese e histórico de saúde</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><span>Avaliação completa da saúde bucal</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15M8.5 10.5v3M12 10.5v3.5M15.5 10.5v3"/></svg></span><span>Avaliação da dentição, mordida e desenvolvimento oral</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><circle cx="14.3" cy="8.8" r="1.8"/></svg></span><span>Identificação de cáries e outras alterações</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.6-6 10.8a6 6 0 0 0 12 0C18 10.1 12 3.5 12 3.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><span>Evidenciação de placa bacteriana</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><span>Profilaxia (limpeza profissional)</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span>Aplicação de flúor, quando indicada</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9.5-9.5"/><rect x="12" y="3" width="9" height="5" rx="1.6" transform="rotate(45 16.5 5.5)"/><path d="M4.5 4.5c1.6 0 2.5 1 2.5 2.5M3.5 9.5c2.8 0 4-1.2 4-4"/></svg></span><span>Orientações de higiene bucal e alimentação</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path d="M8.8 9.8v.4M15.2 9.8v.4"/></svg></span><span>Avaliação de hábitos orais</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><span>Planejamento e acompanhamento preventivo</span></li>
+<li class="inc-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Os procedimentos são realizados conforme a indicação clínica e a adaptação da criança.</span></li>
+</ul>
+</div></section>
 
-? Quando procurar a consultoria?
-! Sempre que houver dor, fissuras, mamadas muito longas, preocupação com ganho de peso ou simplesmente insegurança. Também é possível se preparar ainda na gestação.
-? A consultoria substitui o pediatra?
-! Não. Ela complementa o acompanhamento pediátrico.
+<!-- 03 Adaptação -->
+<section class="sec"><div class="wrap etapas-in">
+<div class="etapas-foto"><img src="{{r}}assets/img/consulta-11.webp" alt="Dentista da Family Tree brinca no chão com uma criança antes da consulta" loading="lazy"><p class="etapas-selo"><b>No ritmo</b><span>de cada criança</span></p></div>
+<div><div class="cab"><p class="sobre-k">Adaptação</p><h2>Antes de cuidar dos dentes, construímos confiança.</h2><p>Cada criança possui seu próprio ritmo. Por isso, utilizamos <strong>técnicas de manejo comportamental</strong> e uma <strong>abordagem lúdica e gradual</strong>, permitindo que ela conheça o ambiente, os instrumentos e a profissional antes dos procedimentos, sempre que possível.</p></div>
+<ol class="etapas">
+<li><h3>Conhecer o ambiente</h3><p>A recepção lúdica e o consultório são apresentados aos poucos, com brincadeira.</p></li>
+<li><h3>Conhecer os instrumentos</h3><p>A criança pode ver, tocar e perguntar antes de cada etapa.</p></li>
+<li><h3>Conhecer a profissional</h3><p>O vínculo vem antes dos procedimentos. Quando a criança ainda não está pronta, dividimos o cuidado em mais de uma visita, a menos que exista uma urgência.</p></li>
+</ol>
+<p><a class="liga" href="{{r}}dentista-infantil-com-medo/">Saiba mais sobre a adaptação para crianças com medo</a></p></div>
+</div></section>
 
-=== pre-natal-odontologico
+<!-- 04 Como se preparar -->
+<section class="sec sec-menta"><div class="wrap">
+<div class="cab"><p class="sobre-k">Para a família</p><h2>Como se preparar</h2></div>
+<ol class="dicas">
+<li>Conte que vocês vão conhecer alguém que cuida dos dentes, sem prometer que "não vai doer".</li>
+<li>Escolha um horário em que a criança costuma estar descansada.</li>
+<li>Traga exames anteriores, a lista de medicamentos e a escova que ela usa.</li>
+<li>Se ela tem um brinquedo preferido, ele pode vir junto.</li>
+</ol>
+<div class="acoes" style="margin-top:36px">{{btn:Agendar a consulta}}</div>
+</div></section>
+
+<!-- 05 Equipe -->
+<section class="sec"><div class="wrap">
+<div class="cab"><h2>Quem cuida da primeira consulta</h2><p>Odontopediatras com diferentes áreas de atuação, para cada idade e necessidade.</p></div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho,iasmim-barros}}</div>
+</div></section>
+
+<!-- 06 Perguntas frequentes -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
+
+<!-- 07 Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:dentista-infantil-com-medo,prevencao-e-limpeza-infantil,tratamento-de-caries-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? Com que idade devo levar meu filho pela primeira vez?
+! Assim que nascer o primeiro dente ou, no máximo, até o primeiro ano de vida. Também avaliamos recém-nascidos quando há dúvidas sobre freio lingual ou amamentação.
+? A limpeza é feita na primeira consulta?
+! Pode ser feita no mesmo dia quando há indicação e a criança está confortável. Se não for o momento, ela fica para a próxima visita.
+? Radiografias fazem parte da consulta?
+! Não automaticamente. São solicitadas apenas quando o exame clínico mostra necessidade.
+? Os pais podem acompanhar?
+! Sim. A presença da família costuma trazer segurança para a criança.
+
+=== prevencao-e-limpeza-infantil
 tipo: servico
 marca: odonto
-nome: Pré-natal odontológico
-resumo: Saúde bucal da gestante e preparo para os primeiros cuidados com o bebê.
-title: Pré-natal odontológico em São Paulo
-desc: Pré-natal odontológico na Family Tree: avaliação e limpeza da gestante, orientação sobre amamentação, chupeta, mamadeira e primeiros cuidados.
-h1: Pré-natal odontológico
-lead: Cuidar da sua boca na gestação é também preparar a chegada do bebê.
-img: gestante.webp|Gestante em consulta de pré-natal odontológico
-wa: Olá! Gostaria de agendar o pré-natal odontológico.
-equipe: fernanda-abreu
-rel: amamentacao, odontologia-para-bebes, avaliacao-freio-lingual
+fase: Para bebês, crianças e adolescentes
+nome: Prevenção e limpeza
+resumo: Acompanhamento periódico da saúde bucal, com limpeza profissional, orientações de higiene e cuidados para prevenir cáries e outras alterações.
+pontos: Prevenir é o melhor tratamento|Retornos regulares encontram pequenos problemas cedo, antes de doer.; Orientação para cada fase|Escovação, fio dental e alimentação adaptados à idade e à rotina.; Intervalo individual|A frequência dos retornos é definida pelo risco de cárie de cada paciente.
+title: Prevenção e limpeza dental infantil em São Paulo
+desc: Prevenção e limpeza para bebês, crianças e adolescentes: limpeza profissional, flúor quando indicado, orientação de higiene e acompanhamento do desenvolvimento dos dentes.
+h1: Prevenção e limpeza
+lead: Cuidar antes que o problema apareça e transformar a visita ao dentista em uma rotina leve.
+img: consulta-04.webp|Criança de óculos de proteção segura a própria escova no consultório
+wa: Olá! Gostaria de agendar uma consulta de prevenção e limpeza.
+equipe: adriana-esteves, amanda-coelho, fernanda-abreu
+rel: odontopediatria/primeira-consulta, tratamento-de-caries-infantil, nascimento-dos-primeiros-dentes
 ---
-> O pré-natal odontológico avalia a saúde bucal da gestante e orienta a família sobre amamentação, hábitos e primeiros cuidados. Costuma ser feito no segundo ou terceiro trimestre, e urgências podem ser atendidas em qualquer fase.
+> A consulta preventiva avalia dentes, gengiva e mordida, remove a placa bacteriana e atualiza as orientações para casa. O retorno costuma ser a cada seis meses, mas o intervalo é definido pelo risco de cárie de cada criança ou adolescente.
 
-## O que está incluído na conversa
-- Avaliação de dentes e gengiva e limpeza, quando indicada.
-- Alterações gengivais comuns na gestação.
-- Preparo para amamentar e dificuldades que podem surgir.
-- Uso de bicos artificiais.
-- Como cuidar da boca do bebê desde o nascimento.
+A cárie é uma doença que pode ser prevenida. Ela depende de placa bacteriana, açúcar, tempo e exposição ao flúor, e todos esses fatores mudam com a idade. A consulta preventiva acompanha essas mudanças e ajusta os cuidados a cada fase.
 
-? Grávida pode ir ao dentista?
-! Sim, e é recomendado. O atendimento é planejado conforme a fase da gestação e, se necessário, em contato com o obstetra.
-? Posso fazer limpeza durante a gravidez?
-! Na maioria dos casos, sim. A avaliação confirma o melhor momento.
+## O que fazemos
+- Avaliação de cáries, gengiva e nascimento dos dentes.
+- Evidenciação de placa, para a criança enxergar onde a escova não alcança.
+- Limpeza profissional, adaptada à idade.
+- Aplicação de flúor e selantes, quando indicados.
+- Orientação de escovação, fio dental e alimentação.
+- Acompanhamento da mordida e do crescimento dos maxilares.
+
+## Em cada fase
+- **Bebês:** higiene desde o primeiro dente, mamadas noturnas e introdução alimentar.
+- **Crianças:** escovação supervisionada, troca dos dentes e proteção dos primeiros molares permanentes.
+- **Adolescentes:** mais autonomia, cuidados com aparelho, alimentação fora de casa e saúde da gengiva.
+
+## Por que o intervalo varia
+Uma criança com cáries recentes, aparelho ou dificuldade de higiene pode precisar de retornos mais próximos. Outra, com baixo risco, pode seguir um intervalo maior. Essa decisão é clínica e revisada a cada visita.
+
+? De quanto em quanto tempo devo levar meu filho ao dentista?
+! Em geral a cada seis meses. Quem tem maior risco de cárie pode precisar de retornos a cada três ou quatro meses.
+? O creme dental infantil deve ter flúor?
+! Sim, desde o primeiro dente, em quantidade pequena: um grão de arroz cru para bebês e uma ervilha quando a criança já sabe cuspir.
+? Dente de leite também precisa de limpeza?
+! Sim. Os dentes de leite guardam espaço para os permanentes, participam da fala e da mastigação e podem doer e infeccionar.
+? Até que idade a criança precisa de ajuda para escovar?
+! Em geral até por volta dos seis a oito anos, quando ela ganha coordenação suficiente. Depois disso, a supervisão ainda é importante.
+
+=== tratamento-de-caries-infantil
+tipo: servico
+marca: odonto
+fase: Para crianças e adolescentes
+nome: Tratamento de cáries
+resumo: Avaliação e tratamento de lesões de cárie em dentes de leite e permanentes, com planejamento individualizado e estratégias de manejo infantil.
+pontos: Preservar o dente|Sempre que possível, optamos por abordagens conservadoras.; No ritmo da criança|O tratamento é dividido em etapas e conduzido com técnicas de manejo.; Evitar novas cáries|Tratamos a lesão e também o que levou a ela.
+title: Tratamento de cárie infantil em São Paulo
+desc: Tratamento de cárie em dentes de leite e permanentes com odontopediatras. Abordagem conservadora, manejo infantil e prevenção de novas lesões. Family Tree, São Paulo.
+h1: Tratamento de cáries
+lead: Tratar a lesão, entender por que ela apareceu e reduzir o risco de novas cáries.
+img: consulta-10.webp|Odontopediatra mostra a um menino, no computador, como a cárie começa
+wa: Olá! Gostaria de agendar uma avaliação de cárie.
+equipe: adriana-esteves, amanda-coelho, iasmim-barros
+rel: canal-em-dente-de-leite, prevencao-e-limpeza-infantil, sedacao-infantil
+---
+> O tratamento da cárie depende da profundidade, da atividade da lesão, da idade e do comportamento da criança ou do adolescente. As opções vão do controle da lesão com flúor e higiene até restaurações, tratamento de canal e, em último caso, extração. Buscamos preservar o dente sempre que possível.
+
+Quando a cárie é descoberta, muitas famílias se sentem culpadas. Não é o momento para isso. A cárie é comum, tem causas conhecidas e pode ser controlada. Nosso trabalho é tratar com cuidado e ajudar vocês a ajustar a rotina para que ela não volte.
+
+## Sinais de alerta
+- Manchas brancas opacas, amarronzadas ou escuras.
+- Buraquinhos ou bordas quebradas nos dentes.
+- Sensibilidade ao frio, ao doce ou ao mastigar.
+- Gengiva inchada ou uma "bolinha" perto do dente.
+- Recusa de alimentos ou dor à noite.
+
+## Como definimos o tratamento
+1. **Exame e, se preciso, radiografia.** Para conhecer a extensão da lesão.
+2. **Plano individual.** Priorizamos dor e infecção e dividimos as etapas conforme a criança.
+3. **Tratamento.** Com anestesia e apoio comportamental quando necessários.
+4. **Prevenção.** Ajustamos higiene, flúor, alimentação e intervalo de retorno.
+
+## Opções de tratamento
+- Controle de lesões iniciais com flúor, selantes e mudanças de hábitos.
+- Restaurações em materiais adequados para dentes de leite e permanentes.
+- [Tratamento de canal](canal-em-dente-de-leite), quando a cárie atinge a polpa.
+- Recursos de [sedação](sedacao-infantil), quando indicados para tornar o tratamento possível com conforto.
+
+? Precisa tratar cárie em dente de leite, se ele vai cair?
+! Na maioria dos casos, sim. A cárie pode causar dor e infecção, e a perda precoce pode atrapalhar o espaço do dente permanente.
+? Toda mancha é cárie?
+! Não. Pode ser pigmentação ou alteração na formação do esmalte. O exame diferencia.
+? Precisa de anestesia?
+! Depende da profundidade. Quando usada, é aplicada com técnica adequada à idade.
+? Cárie passa de um dente para outro?
+! As bactérias e os hábitos que causam a cárie afetam a boca toda. Por isso tratamos o dente e também o risco.
+
+=== dentista-infantil-com-medo
+tipo: servico
+marca: odonto
+fase: Para crianças
+nome: Adaptação e medo de dentista
+resumo: Uma abordagem que respeita o ritmo da criança, utilizando técnicas de manejo comportamental para construir confiança e desenvolver uma relação positiva com o dentista.
+pontos: Vínculo primeiro|A criança conhece o ambiente e a equipe antes de qualquer procedimento.; Falar, mostrar e fazer|Cada etapa é explicada e mostrada antes de acontecer.; Pequenas conquistas|Cada visita termina com um passo à frente, mesmo que pequeno.
+title: Dentista infantil para crianças com medo em São Paulo
+desc: Seu filho tem medo de dentista ou não deixa examinar? Conheça a adaptação e o manejo comportamental da Family Tree, feitos por etapas e no ritmo da criança.
+h1: Adaptação e medo de dentista
+lead: A adaptação não é uma etapa antes da consulta. Ela é parte da consulta.
+img: consulta-07.webp|Menino sorri no colo da dentista
+wa: Olá! Meu filho tem medo de dentista e gostaria de saber como funciona a adaptação.
+equipe: adriana-esteves, amanda-coelho, fernanda-abreu
+rel: odontopediatria/primeira-consulta, dentista-para-autismo, sedacao-infantil
+---
+> A adaptação odontológica é um conjunto de técnicas de manejo comportamental que ajuda a criança a conhecer o ambiente, entender o que vai acontecer e construir confiança antes dos procedimentos. Na Family Tree, o ritmo é definido pela idade, pela personalidade, pelo histórico e pela urgência de cada caso.
+
+Medo de dentista na infância é comum. Pode vir de uma experiência anterior, de algo que a criança ouviu ou apenas da estranheza do lugar. Não prometemos que ela nunca vai chorar. Chorar também é uma forma de comunicação, e a nossa equipe sabe escutar.
+
+## O que fazemos diferente
+- Conversamos com a família antes, para entender o que já aconteceu.
+- Deixamos a criança explorar a recepção, a casinha e os brinquedos.
+- Usamos a técnica de falar, mostrar e só então fazer.
+- Damos escolhas reais e combinamos sinais de pausa.
+- Valorizamos cada conquista com reforço positivo.
+- Terminamos a visita com um passo à frente, mesmo que pequeno.
+
+## Como a família pode ajudar
+1. **Antes da consulta.** Use frases simples e verdadeiras, como "vamos conhecer uma pessoa que cuida dos dentes".
+2. **Durante.** Fique por perto, transmita calma e deixe que a equipe conduza a conversa.
+3. **Depois.** Comemore o que deu certo e evite usar o dentista como ameaça.
+
+## Se existe dor ou urgência
+Quando há infecção, trauma ou dor intensa, pode não haver tempo para várias visitas de adaptação. Explicamos as opções com clareza, incluindo recursos de [sedação](sedacao-infantil), se forem indicados.
+
+? O que dizer ao meu filho antes da consulta?
+! Use frases simples e verdadeiras. Evite "não vai doer" e nunca use o dentista como ameaça.
+? E se ele se recusar a entrar no consultório?
+! Começamos pela recepção. Muitas vezes o primeiro vínculo nasce brincando ali.
+? Quantas consultas de adaptação são necessárias?
+! Varia de criança para criança. Algumas se sentem seguras na primeira visita, outras precisam de alguns encontros.
+? Devo entrar junto?
+! Em geral, sim. Em alguns momentos podemos sugerir que você fique mais próximo ou mais afastado, sempre em combinação.
 
 === dentista-para-autismo
 tipo: servico
 marca: odonto
-nome: Atendimento de crianças com TEA
-resumo: Preparação prévia, adaptação gradual e respeito ao perfil sensorial de cada criança.
-title: Dentista infantil para autistas (TEA) em São Paulo
-desc: Atendimento odontológico para crianças com autismo em São Paulo: conversa prévia com a família, adaptação gradual e manejo individualizado.
-h1: Dentista infantil para crianças com autismo
-lead: Antes de olhar os dentes, conhecemos a criança: o que ela gosta, o que incomoda e como se comunica.
+fase: Para crianças e adolescentes
+nome: Atendimento de crianças com autismo (TEA)
+resumo: Atendimento especializado que considera as particularidades sensoriais, comportamentais e individuais de cada criança, com estratégias personalizadas de adaptação.
+pontos: Planejamento antes da visita|Conhecemos o perfil sensorial, a comunicação e as preferências da criança.; Passos previsíveis|Mostramos cada etapa antes de realizar e combinamos pausas.; Experiência registrada|A próxima visita começa de onde a anterior terminou.
+title: Dentista para crianças com autismo (TEA) em São Paulo
+desc: Atendimento odontológico para crianças e adolescentes com autismo em São Paulo: conversa prévia com a família, adaptação gradual e estratégias individualizadas.
+h1: Atendimento de crianças com autismo (TEA)
+lead: Antes de olhar os dentes, conhecemos a criança: do que ela gosta, o que incomoda e como se comunica.
 img: consulta-05.webp|Criança examina os dentes de um boneco com ajuda da dentista
 wa: Olá! Gostaria de saber como funciona o atendimento de crianças com TEA.
 equipe: adriana-esteves, fernanda-abreu
-rel: dentista-infantil-com-medo, sedacao-infantil, primeira-consulta-infantil
+rel: dentista-infantil-com-medo, sedacao-infantil, odontopediatria/primeira-consulta
 ---
-> A Family Tree atende crianças com Transtorno do Espectro Autista em São Paulo, com odontopediatras experientes em manejo comportamental e adaptação. O atendimento é gradual e planejado com a família. O valor da consulta de avaliação é o mesmo das demais crianças.
+> A Family Tree atende crianças e adolescentes com Transtorno do Espectro Autista, com odontopediatras experientes em manejo comportamental e adaptação. O atendimento é gradual, considera as características sensoriais de cada criança e é planejado junto com a família.
+
+Cada criança no espectro é única. Algumas se incomodam com luzes e sons, outras com texturas, cheiros ou com o toque. Algumas se comunicam com palavras, outras com gestos ou apoios visuais. Conhecer esse perfil é o primeiro passo para uma experiência odontológica mais tranquila.
 
 ## Antes da consulta
 Pelo WhatsApp, conversamos sobre o perfil do seu filho. Essas informações ajudam a escolher o profissional, o horário e o ritmo da visita.
@@ -270,13 +543,16 @@ Pelo WhatsApp, conversamos sobre o perfil do seu filho. Essas informações ajud
 - Queixas atuais, terapias e medicamentos.
 
 ## Como conduzimos a adaptação
-1. **Chegada no ritmo da criança.** Ela pode explorar o ambiente antes de entrar na sala.
+1. **Chegada no ritmo da criança.** Ela pode explorar o ambiente antes de entrar no consultório.
 2. **Passos curtos e previsíveis.** Mostramos cada etapa antes de realizar e combinamos pausas.
-3. **Aproximação gradual.** Pode começar com contar dentes, usar a própria escova ou apenas sentar na cadeira.
+3. **Aproximação gradual.** Pode começar com contar os dentes, usar a própria escova ou apenas sentar na cadeira.
 4. **Registro do que funcionou.** A próxima visita começa de onde esta terminou.
 
+## Cuidados em casa
+A escovação pode ser um desafio sensorial. Na consulta, sugerimos estratégias práticas: escovas com cerdas diferentes, cremes dentais com sabor suave, rotinas visuais e posições que tragam mais segurança para a criança e para quem escova.
+
 ## Quando o tratamento não pode esperar
-Dor e infecção exigem decisões diferentes. Nesses casos, avaliamos com a família as alternativas, incluindo [sedação com óxido nitroso](sedacao-infantil) quando há indicação, ou encaminhamento para outro ambiente de atendimento se for mais seguro.
+Dor e infecção exigem decisões diferentes. Nesses casos, avaliamos com a família as alternativas, incluindo [sedação com óxido nitroso](sedacao-infantil) quando há indicação, ou o encaminhamento para outro ambiente de atendimento se for mais seguro.
 
 ? Quantas consultas são necessárias até o tratamento?
 ! Varia muito. Algumas crianças permitem o exame na primeira visita. Outras precisam de algumas sessões de adaptação.
@@ -287,56 +563,69 @@ Dor e infecção exigem decisões diferentes. Nesses casos, avaliamos com a fam�
 ? Vocês atendem adolescentes no espectro?
 ! Sim. O cuidado é ajustado à idade, à comunicação e à autonomia de cada um.
 
-=== dentista-infantil-com-medo
+=== canal-em-dente-de-leite
 tipo: servico
 marca: odonto
-nome: Adaptação para crianças com medo
-resumo: Vínculo e confiança para crianças com medo, ansiedade ou experiências difíceis.
-title: Dentista infantil para crianças com medo em São Paulo
-desc: Seu filho tem medo de dentista ou não deixa examinar? Conheça a adaptação odontológica da Family Tree, feita por etapas e no ritmo da criança.
-h1: Dentista para crianças com medo ou que não deixam examinar
-lead: A adaptação não é uma etapa antes da consulta. Ela é parte da consulta.
-img: consulta-07.webp|Menino sorri no colo da dentista
-wa: Olá! Meu filho tem medo de dentista e gostaria de saber como funciona a adaptação.
-equipe: adriana-esteves, amanda-coelho, fernanda-abreu
-rel: primeira-consulta-infantil, sedacao-infantil, dentista-para-autismo
+fase: Para crianças
+nome: Tratamento de canal infantil
+resumo: Tratamento endodôntico em dentes de leite, quando indicado, buscando preservar o dente e restabelecer a saúde bucal da criança.
+pontos: Preservar quando possível|Manter o dente de leite até a época certa da troca protege o espaço do permanente.; Profissionais dedicados|Equipe com experiência em endodontia infantil e em casos mais complexos.; Conforto e manejo|Anestesia adequada e técnicas para que a criança se sinta segura.
+title: Tratamento de canal em dente de leite em São Paulo
+desc: Tratamento de canal infantil em São Paulo: quando o dente de leite precisa de canal, quais são os sinais e como é o procedimento na Family Tree.
+h1: Tratamento de canal infantil
+lead: Para controlar a infecção e, quando possível, manter o dente até a hora certa da troca.
+img: consulta-06.webp|Odontopediatra acolhe criança durante o atendimento
+wa: Olá! Gostaria de informações sobre tratamento de canal infantil.
+equipe: gil, iasmim-barros
+rel: tratamento-de-caries-infantil, sedacao-infantil, traumatismo-dentario-infantil
 ---
-> A adaptação odontológica é um conjunto de técnicas que ajuda a criança a conhecer o ambiente, entender o que vai acontecer e construir confiança antes dos procedimentos. Na Family Tree, o ritmo é definido por idade, personalidade, histórico e urgência do caso.
+> O dente de leite pode precisar de tratamento de canal quando a cárie ou um trauma atinge a polpa, a parte interna do dente. A decisão depende do exame clínico e, em geral, de radiografia, que mostram se ainda vale a pena manter o dente.
 
-Medo de dentista na infância é comum. Pode vir de uma experiência anterior, de algo que a criança ouviu ou apenas da estranheza do lugar. Não prometemos que ela nunca vai chorar. Chorar também é uma forma de comunicação, e nossa equipe sabe escutar.
+Os dentes de leite têm funções importantes: ajudam na mastigação e na fala e guardam espaço para os permanentes. Quando um deles é perdido antes da hora, os dentes vizinhos podem se movimentar e atrapalhar a chegada do permanente. Por isso, sempre que possível, o tratamento busca preservá-lo.
 
-## O que fazemos diferente
-- Conversamos com a família antes, para entender o que já aconteceu.
-- Deixamos a criança explorar a recepção, a casinha e os brinquedos.
-- Usamos a técnica de dizer, mostrar e só então fazer.
-- Damos escolhas reais e combinamos sinais de pausa.
-- Terminamos a visita com uma conquista, mesmo que pequena.
+## Quando suspeitar
+- Dor espontânea ou que acorda a criança.
+- Bolinha de pus (fístula) ou inchaço na gengiva.
+- Dente escurecido depois de uma queda.
+- Cárie profunda ou restauração que voltou a incomodar.
 
-## Se existe dor ou urgência
-Quando há infecção, trauma ou dor intensa, pode não haver tempo para várias visitas. Explicamos as opções com clareza, incluindo recursos de [sedação](sedacao-infantil), se forem indicados.
+## Como é o tratamento
+1. **Avaliação.** Exame clínico e radiografia para entender a extensão do problema.
+2. **Planejamento.** Definimos a técnica e o número de sessões, considerando o comportamento da criança.
+3. **Tratamento.** Com anestesia local e técnicas de manejo, no ritmo da criança.
+4. **Restauração e acompanhamento.** O dente é restaurado e acompanhado até a troca.
 
-? O que dizer ao meu filho antes da consulta?
-! Use frases simples e verdadeiras: "vamos conhecer uma pessoa que cuida dos dentes". Evite "não vai doer" ou usar o dentista como ameaça.
-? E se ele se recusar a entrar na sala?
-! Começamos pela recepção. Muitas vezes o primeiro vínculo nasce brincando ali.
-? Devo entrar junto?
-! Em geral, sim. Em alguns momentos podemos sugerir que você fique mais próximo ou mais afastado, sempre em combinação.
+## Pulpotomia, canal ou extração?
+Na **pulpotomia**, tratamos apenas a parte superior da polpa. No **tratamento de canal** (pulpectomia), toda a polpa comprometida é removida. Se a raiz já está muito reabsorvida ou a infecção ameaça o permanente, a **extração** pode ser a opção mais segura, e avaliamos a necessidade de manter o espaço.
+
+? O canal em dente de leite dói?
+! É realizado com anestesia local. Pode haver sensibilidade depois, com orientação para controlar o desconforto.
+? O material atrapalha a troca do dente?
+! Usamos materiais próprios para dentes de leite, que acompanham a reabsorção natural da raiz. O acompanhamento é importante.
+? Quantas sessões são necessárias?
+! Depende do caso e da colaboração da criança. Algumas situações são resolvidas em uma sessão, outras em mais.
+? Vocês fazem canal em adolescentes?
+! Sim, há atendimento endodôntico para pacientes jovens, conforme avaliação.
 
 === sedacao-infantil
 tipo: servico
 marca: odonto
-nome: Sedação infantil
-resumo: Óxido nitroso e outros recursos, com indicação individual e monitoramento.
-title: Dentista infantil com sedação em São Paulo
-desc: Sedação odontológica infantil com óxido nitroso em São Paulo. Saiba quando é indicada, como funciona e quais são as alternativas.
-h1: Sedação odontológica infantil
-lead: Um apoio para determinados procedimentos, indicado depois de avaliar a criança e o tratamento.
+fase: Para crianças
+nome: Sedação odontológica
+resumo: Recursos de sedação que podem auxiliar no controle da ansiedade e na realização de tratamentos odontológicos, mediante avaliação individualizada.
+pontos: Sedação consciente|Com óxido nitroso, a criança permanece acordada e respirando sozinha.; Avaliação antes|Saúde geral, respiração e tipo de tratamento definem a indicação.; Monitoramento|A equipe acompanha a criança durante todo o procedimento.
+title: Sedação odontológica infantil em São Paulo
+desc: Sedação odontológica infantil com óxido nitroso em São Paulo: quando é indicada, como funciona, cuidados e alternativas. Family Tree Odontopediatria.
+h1: Sedação odontológica
+lead: Um apoio para determinados tratamentos, indicado depois de avaliar a criança e o procedimento.
 img: consultorio-safari.webp|Consultório infantil com tema de safári
 wa: Olá! Gostaria de informações sobre sedação odontológica infantil.
 equipe: fernanda-abreu, adriana-esteves
-rel: dentista-infantil-com-medo, dentista-para-autismo, canal-em-dente-de-leite
+rel: dentista-infantil-com-medo, dentista-para-autismo, tratamento-de-caries-infantil
 ---
-> A sedação com óxido nitroso é uma técnica de sedação consciente: a criança respira uma mistura de óxido nitroso e oxigênio por uma máscara nasal, permanece acordada e responde aos comandos. O efeito costuma passar rapidamente depois que o gás é interrompido.
+> A sedação com óxido nitroso é uma técnica de sedação consciente: a criança respira uma mistura de óxido nitroso e oxigênio por uma máscara nasal, permanece acordada e responde aos comandos. O efeito costuma passar rapidamente depois que o gás é interrompido. A indicação depende de uma avaliação individual.
+
+A sedação não substitui a adaptação. Ela é um recurso a mais, que pode reduzir a ansiedade e tornar possível um tratamento necessário com mais conforto. Antes de indicá-la, avaliamos se a criança se beneficiaria e se há alguma contraindicação.
 
 ## Quando pode ser indicada
 - Ansiedade que dificulta um tratamento necessário.
@@ -345,11 +634,11 @@ rel: dentista-infantil-com-medo, dentista-para-autismo, canal-em-dente-de-leite
 - Reflexo de vômito acentuado.
 
 ## O que avaliamos antes
-Saúde geral, medicamentos, alergias, respiração nasal, comportamento, idade e tipo de tratamento. Obstrução nasal, algumas doenças respiratórias e outras condições podem contraindicar a técnica. Quando necessário, pedimos parecer do pediatra.
+Saúde geral, medicamentos, alergias, respiração nasal, comportamento, idade e tipo de tratamento. Obstrução nasal, algumas doenças respiratórias e outras condições podem contraindicar a técnica. Quando necessário, pedimos o parecer do pediatra.
 
 ## Como é no dia
 1. **Orientações prévias.** Informamos alimentação e cuidados por escrito.
-2. **Máscara nasal.** A criança a conhece antes, com calma.
+2. **Máscara nasal.** A criança a conhece antes, com calma e de forma lúdica.
 3. **Monitoramento.** A equipe acompanha os sinais durante o procedimento.
 4. **Recuperação.** Oxigênio ao final e observação até a liberação.
 
@@ -358,199 +647,187 @@ Saúde geral, medicamentos, alergias, respiração nasal, comportamento, idade e
 ? A sedação garante que a criança vai colaborar?
 ! Não. Ela ajuda a reduzir a ansiedade, mas depende de a criança aceitar a máscara e respirar pelo nariz.
 ? Toda criança com medo precisa de sedação?
-! Não. A maior parte se beneficia primeiro da adaptação. A sedação entra quando há indicação clínica.
-
-=== tratamento-de-caries-infantil
-tipo: servico
-marca: odonto
-nome: Tratamento de cáries
-resumo: Restaurações e abordagens conservadoras para dentes de leite e permanentes.
-title: Tratamento de cárie infantil em São Paulo
-desc: Tratamento de cárie em dente de leite e permanente com odontopediatras. Abordagem conservadora, adaptação da criança e prevenção de novas lesões.
-h1: Tratamento de cáries em crianças
-lead: Tratar a lesão, entender por que ela apareceu e reduzir o risco de novas cáries.
-img: consulta-01.webp|Odontopediatra examina os dentes de uma criança
-wa: Olá! Gostaria de agendar uma avaliação de cárie infantil.
-equipe: adriana-esteves, amanda-coelho, iasmim-barros
-rel: canal-em-dente-de-leite, prevencao-e-limpeza-infantil, sedacao-infantil
----
-> O tratamento da cárie infantil depende da profundidade, da atividade da lesão, da idade e do comportamento da criança. As opções vão de flúor e controle da lesão até restauração, tratamento de canal ou extração. Buscamos preservar o dente sempre que possível.
-
-## Sinais de alerta
-- Manchas brancas opacas, amarronzadas ou escuras.
-- Buraquinhos ou bordas quebradas.
-- Sensibilidade ao frio, ao doce ou ao mastigar.
-- Gengiva inchada ou uma "bolinha" perto do dente.
-- Recusa de alimentos ou dor à noite.
-
-## Como definimos o tratamento
-1. **Exame e, se preciso, radiografia.** Para conhecer a extensão da lesão.
-2. **Plano individual.** Priorizamos dor e infecção, e dividimos as etapas conforme a criança.
-3. **Tratamento.** Com anestesia e apoio comportamental quando necessários.
-4. **Prevenção.** Ajustamos higiene, flúor, alimentação e intervalo de retorno.
-
-? Precisa tratar cárie em dente de leite, se ele vai cair?
-! Na maioria dos casos, sim. A cárie pode causar dor e infecção, e a perda precoce pode atrapalhar o espaço do permanente.
-? Toda mancha é cárie?
-! Não. Pode ser pigmentação ou alteração na formação do esmalte. O exame diferencia.
-? Precisa de anestesia?
-! Depende da profundidade. Quando usada, é aplicada com técnica adequada à criança.
-
-=== canal-em-dente-de-leite
-tipo: servico
-marca: odonto
-nome: Canal em dente de leite
-resumo: Endodontia em dentes de leite e em pacientes jovens, após avaliação.
-title: Tratamento de canal em dente de leite em São Paulo
-desc: Tratamento de canal infantil em São Paulo. Saiba quando o dente de leite precisa de canal, quais são os sinais e como é o procedimento.
-h1: Tratamento de canal em dente de leite
-lead: Para controlar a infecção e, quando possível, manter o dente até a hora certa da troca.
-img: consulta-06.webp|Odontopediatra acolhe criança durante o atendimento
-wa: Olá! Gostaria de informações sobre tratamento de canal infantil.
-equipe: gil, iasmim-barros
-rel: tratamento-de-caries-infantil, sedacao-infantil, extracao-dente-de-leite
----
-> Dente de leite pode precisar de tratamento de canal quando a cárie ou um trauma atinge a polpa, a parte interna do dente. A decisão depende de exame clínico e, em geral, de radiografia, que mostram se ainda vale a pena manter o dente.
-
-## Quando suspeitar
-- Dor espontânea ou que acorda a criança.
-- Bolinha de pus (fístula) ou inchaço na gengiva.
-- Dente escurecido depois de uma queda.
-- Cárie profunda ou restauração que voltou a incomodar.
-
-## Canal, pulpotomia ou extração?
-Na **pulpotomia**, tratamos apenas a parte superior da polpa. No **tratamento de canal** (pulpectomia), toda a polpa comprometida é removida. Se a raiz já está muito reabsorvida ou a infecção ameaça o permanente, a **extração** pode ser mais segura.
-
-? O canal em dente de leite dói?
-! É realizado com anestesia local. Pode haver sensibilidade depois, com orientação para controlar o desconforto.
-? O material atrapalha a troca do dente?
-! Usamos materiais próprios para dentes de leite, planejados para acompanhar a reabsorção natural da raiz. O acompanhamento é importante.
-? Vocês atendem canal em adolescentes?
-! Sim, há atendimento endodôntico para pacientes jovens, conforme avaliação.
-
-=== extracao-dente-de-leite
-tipo: servico
-marca: odonto
-nome: Extrações e cirurgias
-resumo: Extração de dentes de leite e cirurgias orais menores, quando indicadas.
-title: Extração de dente de leite em São Paulo
-desc: Extração de dente de leite e cirurgia oral infantil em São Paulo, com adaptação, anestesia e planejamento do espaço para o dente permanente.
-h1: Extração de dente de leite e cirurgia infantil
-lead: Indicada quando manter o dente deixou de ser a melhor opção para a criança.
-img: consulta-02.webp|Dentista com crianças vestidas de jaleco no consultório
-wa: Olá! Gostaria de agendar uma avaliação para extração infantil.
-equipe: amanda-coelho, iasmim-barros, juliana-camargo
-rel: traumatismo-dentario-infantil, canal-em-dente-de-leite, ortodontia-infantil
----
-> A extração de dente de leite pode ser indicada por infecção, fratura extensa, trauma, falta de espaço ou quando o dente não cai e o permanente já nasce atrás. Avaliamos se será preciso manter o espaço depois.
-
-## O que realizamos
-- Extração de dentes de leite.
-- Cirurgias orais menores, como frenectomias.
-- Avaliação de dentes supranumerários e anquilosados, com planejamento conforme a complexidade.
-
-## Cuidados depois
-Orientamos alimentação, higiene, repouso e sinais de alerta por escrito. Se a perda for precoce, um mantenedor de espaço pode ser necessário, em conjunto com a [ortodontia](ortodontia-infantil).
-
-? O permanente está nascendo atrás do de leite. Preciso extrair?
-! Nem sempre. Em alguns casos, o dente de leite amolece e cai sozinho. Vale avaliar para decidir se é o caso de esperar.
-? É preciso sedação para extrair?
-! Nem sempre. Anestesia local e adaptação costumam bastar, e a sedação é avaliada caso a caso.
+! Não. A maior parte se beneficia primeiro da [adaptação](dentista-infantil-com-medo). A sedação entra quando há indicação clínica.
+? A criança pode voltar para a escola no mesmo dia?
+! Em geral, o efeito passa rapidamente. As orientações para o restante do dia são dadas conforme o procedimento realizado.
 
 === traumatismo-dentario-infantil
 tipo: servico
 marca: odonto
+fase: Para crianças
 nome: Traumatismo dentário
-resumo: Quedas, fraturas e dentes deslocados. Orientação e prioridade conforme a gravidade.
-title: Criança bateu o dente: traumatismo dentário infantil em SP
-desc: Seu filho caiu e bateu o dente? Veja o que fazer agora e como a Family Tree prioriza traumas dentários infantis em São Paulo.
-h1: Meu filho bateu o dente: o que fazer agora
+resumo: Avaliação de crianças que sofreram quedas, pancadas ou outros acidentes envolvendo os dentes e estruturas da boca.
+pontos: Orientação imediata|Pelo WhatsApp, ajudamos a família a agir nos primeiros minutos.; Prioridade conforme a gravidade|Organizamos o atendimento de acordo com o tipo de trauma.; Acompanhamento|Alterações podem surgir semanas depois, por isso acompanhamos o dente.
+title: Criança bateu o dente: traumatismo dentário infantil em São Paulo
+desc: Seu filho caiu e bateu o dente? Veja o que fazer agora e como a Family Tree avalia e acompanha traumatismos dentários infantis em São Paulo.
+h1: Traumatismo dentário
 lead: Mantenha a calma, veja os primeiros cuidados abaixo e fale com a nossa equipe.
-img: consulta-07.webp|Criança acolhida por odontopediatra
+img: consulta-01.webp|Odontopediatra examina criança
 wa: Olá! Meu filho bateu o dente e preciso de orientação para atendimento.
 equipe: adriana-esteves, fernanda-abreu
-rel: dentista-infantil-com-medo, canal-em-dente-de-leite, extracao-dente-de-leite
+rel: dentista-infantil-com-medo, canal-em-dente-de-leite, tratamento-de-caries-infantil
 ---
 > Se houve desmaio, vômito, sonolência, sangramento que não para ou suspeita de trauma na cabeça, procure um pronto-socorro primeiro. Dente permanente que saiu da boca é urgência: o ideal é recolocá-lo em minutos. Dente de leite que saiu inteiro não deve ser recolocado.
+
+Quedas fazem parte da infância, principalmente quando a criança começa a andar, corre, pratica esportes ou brinca no parquinho. A boca é uma das regiões mais atingidas. Saber o que fazer nos primeiros minutos pode fazer diferença no resultado.
 
 ## Primeiros cuidados
 1. **Limpe com calma.** Água corrente ou gaze úmida, sem esfregar.
 2. **Controle o sangramento.** Pressione com gaze ou pano limpo. Compressa fria por fora ajuda no inchaço.
-3. **Dente permanente que saiu:** segure pela coroa, nunca pela raiz. Se estiver sujo, lave por poucos segundos em água, sem esfregar. Se conseguir, recoloque e peça que a criança morda um pano. Se não, transporte em leite frio ou soro.
-4. **Dente de leite que saiu:** guarde e traga, mas não recoloque.
-5. **Fragmento quebrado:** guarde em água ou soro. Às vezes pode ser colado.
-6. **Fale com a equipe.** Envie idade, horário e o que aconteceu.
+3. **Dente permanente que saiu.** Segure pela coroa, nunca pela raiz. Se estiver sujo, lave por poucos segundos em água, sem esfregar. Se conseguir, recoloque e peça que a criança morda um pano. Se não, transporte em leite ou soro.
+4. **Dente de leite que saiu.** Guarde e traga, mas não recoloque.
+5. **Fragmento quebrado.** Guarde em água ou soro. Às vezes pode ser colado.
+6. **Fale com a equipe.** Envie a idade, o horário e o que aconteceu.
 
-## O que tratamos
-Fraturas, dentes amolecidos, deslocados ou que entraram na gengiva, lesões nos lábios e nos freios. Mesmo pancadas aparentemente leves devem ser avaliadas e acompanhadas, porque alterações podem aparecer semanas depois.
+## O que avaliamos e tratamos
+- Fraturas de esmalte e de dentina.
+- Dentes amolecidos, deslocados ou que entraram na gengiva.
+- Dentes que saíram da boca.
+- Lesões nos lábios, na gengiva e nos freios.
+
+## Por que acompanhar
+Mesmo pancadas aparentemente leves devem ser avaliadas e acompanhadas, porque alterações como escurecimento, inflamação ou mudança na posição podem aparecer semanas ou meses depois. No dente de leite, o trauma também pode afetar o permanente, que está se formando logo abaixo.
+
+## Prevenção
+Protetores bucais em esportes de contato, cadeirinha adequada no carro e atenção em escadas e parquinhos ajudam a evitar acidentes.
 
 ? O dente ficou escuro depois da batida. O que significa?
-! Pode indicar alteração na polpa, mas nem sempre exige tratamento de canal. É preciso examinar e acompanhar.
+! Pode indicar alteração na polpa, mas nem sempre exige [tratamento de canal](canal-em-dente-de-leite). É preciso examinar e acompanhar.
 ? Vocês atendem no mesmo dia?
 ! Priorizamos de acordo com a gravidade e a disponibilidade da equipe. Fora do horário de atendimento, em situações graves, procure um pronto-socorro.
 ? Um trauma no dente de leite pode afetar o permanente?
-! Pode, porque o germe do permanente está próximo. Por isso o acompanhamento é importante.
+! Pode, porque o permanente está se formando bem perto. Por isso o acompanhamento é importante.
 
 === ortopedia-funcional-dos-maxilares
 tipo: servico
 marca: odonto
-nome: Ortopedia funcional dos maxilares
-resumo: Avaliação do crescimento, da mordida e das funções orais na infância.
-title: Ortopedia funcional dos maxilares em São Paulo
-desc: Ortopedia funcional dos maxilares para crianças em São Paulo: avaliação do crescimento, mordida cruzada, mordida aberta, hábitos e funções orais.
-h1: Ortopedia funcional dos maxilares
-lead: Acompanhar o crescimento permite intervir no momento certo, e também reconhecer quando é melhor esperar.
+fase: Para crianças
+nome: Aparelhos e desenvolvimento da mordida
+resumo: Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.
+pontos: O momento certo|Acompanhar o crescimento permite intervir na hora certa e reconhecer quando é melhor esperar.; Olhar para as funções|Respiração, mastigação, deglutição e hábitos influenciam a mordida.; Especialistas em ortodontia|Avaliação com ortodontistas e planejamento digital quando indicado.
+title: Aparelho infantil e desenvolvimento da mordida em São Paulo
+desc: Ortopedia funcional e ortodontia para crianças em São Paulo: acompanhamento do crescimento, mordida cruzada, mordida aberta, hábitos e o momento certo para usar aparelho.
+h1: Aparelhos e desenvolvimento da mordida
+lead: Nem toda criança precisa de aparelho cedo. Uma boa avaliação mostra quando, como e por quê.
 img: ortodontia-5-anos.webp|Menino de cinco anos acena, com imagem de avaliação ortodôntica ao lado
-wa: Olá! Gostaria de agendar uma avaliação de ortopedia funcional dos maxilares.
+wa: Olá! Gostaria de agendar uma avaliação da mordida do meu filho.
 equipe: flavia-caires, juliana-camargo
-rel: ortodontia-infantil, invisalign, prevencao-e-limpeza-infantil
+rel: ortodontia-infantil, prevencao-e-limpeza-infantil, invisalign
 ---
-> A ortopedia funcional dos maxilares acompanha e orienta o crescimento dos ossos da face e as funções de mastigar, engolir e respirar. A avaliação costuma ser feita por volta dos cinco anos, ou antes se houver sinais.
+> A ortopedia funcional dos maxilares acompanha o crescimento dos ossos da face e as funções de mastigar, engolir e respirar. A ortodontia movimenta os dentes. Na infância, as duas se complementam. A primeira avaliação costuma ser recomendada entre cinco e sete anos, ou antes se houver sinais.
+
+Durante a infância, os maxilares crescem e os dentes de leite dão lugar aos permanentes. É uma fase de grandes mudanças, e algumas alterações de mordida podem ser orientadas com mais facilidade enquanto o crescimento acontece. Outras podem esperar. Saber diferenciar é o papel da avaliação.
 
 ## Sinais para avaliar
 - Mordida cruzada, aberta ou muito profunda.
-- Queixo muito à frente ou muito atrás.
+- Queixo muito à frente ou muito para trás.
 - Respiração predominantemente pela boca ou ronco frequente.
 - Sucção prolongada de dedo ou chupeta.
 - Perda precoce de dentes de leite.
 - Mastigação de um lado só.
 
 ## Como trabalhamos
-Analisamos a mordida, as funções e o crescimento, com exames quando necessários. Se há indicação, propomos aparelhos e acompanhamento. Quando a respiração ou a fala estão envolvidas, o cuidado pode incluir otorrinolaringologista e fonoaudiólogo.
+1. **Avaliação.** Mordida, funções, hábitos e crescimento, com exames quando necessários.
+2. **Planejamento.** Definimos se é o momento de intervir ou de acompanhar.
+3. **Tratamento.** Aparelhos ortopédicos móveis ou fixos, mantenedores de espaço ou outras opções, conforme o caso.
+4. **Acompanhamento.** Revisões periódicas ao longo da troca dos dentes.
 
-? Qual a diferença para a ortodontia?
+## Um cuidado em equipe
+Quando a respiração ou a fala estão envolvidas, o cuidado pode incluir otorrinolaringologista e fonoaudiólogo. Conversamos com esses profissionais para que o tratamento faça sentido no conjunto.
+
+? Qual a diferença entre ortopedia e ortodontia?
 ! A ortopedia foca o crescimento dos ossos e as funções. A ortodontia movimenta os dentes. Em muitas crianças, as duas se complementam.
 ? Dá para tratar ainda com dentes de leite?
 ! Sim, em situações específicas, como algumas mordidas cruzadas. A avaliação define se vale intervir ou acompanhar.
+? Chupeta entorta os dentes?
+! O uso prolongado pode alterar a mordida. Quanto mais cedo o hábito é retirado, maior a chance de melhora espontânea.
 
 === ortodontia-infantil
 tipo: servico
 marca: odonto
-nome: Ortodontia infantil
-resumo: Acompanhamento, aparelhos e alinhadores para crianças e adolescentes.
-title: Ortodontia infantil e aparelho para crianças em São Paulo
-desc: Ortodontia para crianças e adolescentes em São Paulo: avaliação, aparelhos móveis e fixos, Invisalign® e scanner iTero. Faria Lima e Vila Clementino.
-h1: Ortodontia para crianças e adolescentes
-lead: Nem toda criança precisa de aparelho cedo. Uma boa avaliação mostra quando e por quê.
+fase: Para adolescentes
+nome: Ortodontia
+resumo: Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.
+pontos: Avaliação completa|Dentes, mordida, crescimento e as expectativas do adolescente.; Opções para cada caso|Aparelhos fixos, móveis e alinhadores, quando indicados.; Planejamento digital|Escaneamento intraoral iTero, na maioria dos casos sem moldagem com massa.
+title: Ortodontia para adolescentes e crianças em São Paulo
+desc: Ortodontia para adolescentes e crianças em São Paulo: avaliação, aparelhos fixos e móveis, Invisalign® e escaneamento iTero. Family Tree, Faria Lima e Vila Clementino.
+h1: Ortodontia
+lead: Um sorriso alinhado e uma mordida equilibrada, com um tratamento que se encaixa na rotina do adolescente.
 img: ortodontia-adolescente.webp|Adolescente sorri com aparelho ortodôntico
 wa: Olá! Gostaria de agendar uma avaliação ortodôntica.
 equipe: flavia-caires, juliana-camargo
-rel: ortopedia-funcional-dos-maxilares, invisalign, prevencao-e-limpeza-infantil
+rel: invisalign, ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
 ---
-> A primeira avaliação ortodôntica é recomendada por volta dos cinco a sete anos. Ela identifica problemas de mordida que se beneficiam de tratamento precoce e aqueles que podem esperar a troca dos dentes.
+> A ortodontia corrige a posição dos dentes e a relação entre as arcadas. Na adolescência, a maior parte dos dentes permanentes já nasceu e o crescimento ainda pode ser aproveitado. A avaliação define se é o momento de tratar, qual aparelho faz mais sentido e quanto tempo o tratamento deve levar.
+
+O tratamento ortodôntico vai além da estética. Dentes bem posicionados são mais fáceis de limpar, a mordida fica mais equilibrada e a mastigação mais eficiente. E, para muitos adolescentes, sorrir com confiança faz diferença no dia a dia.
 
 ## Opções de tratamento
-- Aparelhos ortopédicos móveis e fixos.
-- Mantenedores de espaço.
-- Aparelhos com bráquetes.
-- Alinhadores transparentes, como [Invisalign®](invisalign), quando indicados.
+- Aparelhos fixos com bráquetes metálicos ou estéticos.
+- Aparelhos móveis e ortopédicos, quando indicados.
+- Alinhadores transparentes, como o [Invisalign®](invisalign), conforme o caso.
+- Contenções para manter o resultado depois do tratamento.
 
-## Planejamento digital
-O scanner intraoral iTero registra a boca em 3D e ajuda a família a enxergar o que está sendo avaliado. Em muitos casos, substitui a moldagem com massa.
+## Como funciona
+1. **Avaliação.** Dentes, mordida, crescimento, hábitos e objetivos.
+2. **Escaneamento iTero.** Registro digital da boca em 3D.
+3. **Plano de tratamento.** Apresentamos as opções, os prazos estimados e os cuidados.
+4. **Acompanhamento.** Consultas periódicas até a contenção.
 
-? Quando uma criança precisa usar aparelho?
-! Quando há um problema cujo tratamento traz benefício naquele momento do crescimento, como certas mordidas cruzadas. A idade sozinha não define.
-? Chupeta entorta os dentes?
-! O uso prolongado pode alterar a mordida. Quanto mais cedo o hábito é retirado, maior a chance de melhora espontânea.
+## Cuidados durante o tratamento
+Com aparelho, a higiene precisa de mais atenção. Orientamos escovação, fio dental e alimentação e acompanhamos a saúde da gengiva e o risco de cárie nas consultas de [prevenção](prevencao-e-limpeza-infantil).
+
+? Quando é o melhor momento para usar aparelho?
+! Depende do problema e do crescimento. Algumas alterações são tratadas ainda na infância, outras na adolescência. A avaliação define.
+? Quanto tempo dura o tratamento?
+! Varia com a complexidade de cada caso. A estimativa é apresentada depois do planejamento.
 ? Adolescentes podem usar Invisalign®?
-! Muitos podem. A indicação depende do caso e do compromisso com o uso diário.
+! Muitos podem. A indicação depende do caso e do compromisso com o uso diário dos alinhadores.
+? Preciso usar contenção depois?
+! Sim. A contenção ajuda a manter os dentes na nova posição.
+
+=== estetica-e-saude-bucal-adolescentes
+tipo: servico
+marca: odonto
+fase: Para adolescentes
+nome: Estética e saúde bucal
+resumo: Cuidados individualizados que valorizam a saúde, a harmonia e a aparência do sorriso, respeitando a idade e o desenvolvimento do adolescente.
+pontos: Saúde em primeiro lugar|Gengiva saudável e dentes bem cuidados são a base de qualquer sorriso bonito.; Respeito à fase|Indicamos apenas o que é adequado para a idade e o desenvolvimento.; Mínima intervenção|Preferimos soluções conservadoras, que preservam a estrutura do dente.
+title: Estética e saúde bucal para adolescentes em São Paulo
+desc: Estética do sorriso para adolescentes com segurança: manchas, dentes quebrados, saúde da gengiva e orientação sobre clareamento, respeitando a idade. Family Tree, São Paulo.
+h1: Estética e saúde bucal para adolescentes
+lead: Um sorriso bonito começa com um sorriso saudável e com escolhas adequadas para cada idade.
+img: odontopediatria.webp|Três crianças sorrindo
+wa: Olá! Gostaria de uma avaliação de estética e saúde bucal para adolescente.
+equipe: adriana-esteves, amanda-coelho
+rel: ortodontia-infantil, prevencao-e-limpeza-infantil, tratamento-de-caries-infantil
+---
+> Na adolescência, a aparência do sorriso ganha importância. Os cuidados estéticos nessa fase priorizam a saúde da gengiva e dos dentes e utilizam técnicas conservadoras, adequadas à idade e ao desenvolvimento. Algumas opções, como o clareamento, dependem de uma avaliação individual e nem sempre são indicadas.
+
+É natural que o adolescente queira um sorriso mais bonito. O nosso papel é ouvir esse desejo, explicar o que é possível e seguro para a fase e propor um caminho que cuide da saúde e da autoestima ao mesmo tempo.
+
+## O que podemos tratar
+- Manchas brancas ou amareladas no esmalte.
+- Dentes fraturados ou com formato irregular.
+- Restaurações antigas e escurecidas.
+- Gengiva inflamada ou que sangra.
+- Manchas que surgem depois do uso de aparelho.
+
+## Como cuidamos
+1. **Avaliação.** Saúde bucal, hábitos e o que incomoda o adolescente.
+2. **Saúde primeiro.** Tratamos cáries e inflamações antes de qualquer cuidado estético.
+3. **Plano conservador.** Restaurações em resina, polimentos e outras técnicas que preservam o dente.
+4. **Orientação.** Higiene, alimentação e hábitos que mantêm o resultado.
+
+## Sobre o clareamento
+O clareamento dental pode ser considerado em alguns casos, depois de avaliação, quando a dentição permanente está completa e não há contraindicações. Ele não é indicado para todos os adolescentes, e produtos vendidos sem orientação podem causar sensibilidade e danos. Por isso, a decisão é sempre individual.
+
+## Quando o alinhamento é a solução
+Muitas queixas estéticas estão ligadas à posição dos dentes. Nesses casos, a [ortodontia](ortodontia-infantil) pode ser o caminho mais conservador para um sorriso harmonioso.
+
+? Adolescente pode clarear os dentes?
+! Em alguns casos, sim, depois de avaliação e com acompanhamento profissional. Nem todos têm indicação.
+? Dente quebrado tem conserto?
+! Na maioria dos casos, sim. Pequenas fraturas costumam ser restauradas com resina, com aparência natural.
+? As manchas brancas nos dentes têm tratamento?
+! Depende da causa. Algumas melhoram com remineralização, outras com técnicas restauradoras conservadoras. O exame define.

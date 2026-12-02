@@ -3,28 +3,29 @@
 > Clínica odontológica particular em São Paulo, especializada em odontopediatria (Family Tree Odontopediatria) e com atendimento para adultos (Family Tree Studio). Unidades: Av. Brigadeiro Faria Lima, 1572, conj. 1619, e Rua Pedro de Toledo, 980, conj. 124 (Vila Clementino). WhatsApp (11) 97575-8205. Não atende convênios; emite nota fiscal para reembolso.
 
 ## Serviços
-- [Primeira consulta](https://www.familytreeodontologia.com.br/primeira-consulta-infantil/): Até 1 hora e meia para acolher, examinar, orientar e planejar os próximos cuidados.
-- [Prevenção e limpeza](https://www.familytreeodontologia.com.br/prevencao-e-limpeza-infantil/): Retornos periódicos, limpeza profissional, flúor quando indicado e orientação para casa.
-- [Odontologia para bebês](https://www.familytreeodontologia.com.br/odontologia-para-bebes/): Cuidado desde os primeiros dias de vida, mesmo antes do primeiro dente.
-- [Avaliação do freio lingual](https://www.familytreeodontologia.com.br/avaliacao-freio-lingual/): Investigação cuidadosa da língua presa, para indicar cirurgia só quando ela faz sentido.
-- [Frenectomia a laser](https://www.familytreeodontologia.com.br/frenectomia-a-laser/): Liberação do freio lingual com laser de alta potência, quando há indicação.
-- [Consultoria de amamentação](https://www.familytreeodontologia.com.br/amamentacao/): Orientação de pega, posição e manejo, com olhar para a boca do bebê.
-- [Pré-natal odontológico](https://www.familytreeodontologia.com.br/pre-natal-odontologico/): Saúde bucal da gestante e preparo para os primeiros cuidados com o bebê.
-- [Atendimento de crianças com TEA](https://www.familytreeodontologia.com.br/dentista-para-autismo/): Preparação prévia, adaptação gradual e respeito ao perfil sensorial de cada criança.
-- [Adaptação para crianças com medo](https://www.familytreeodontologia.com.br/dentista-infantil-com-medo/): Vínculo e confiança para crianças com medo, ansiedade ou experiências difíceis.
-- [Sedação infantil](https://www.familytreeodontologia.com.br/sedacao-infantil/): Óxido nitroso e outros recursos, com indicação individual e monitoramento.
-- [Tratamento de cáries](https://www.familytreeodontologia.com.br/tratamento-de-caries-infantil/): Restaurações e abordagens conservadoras para dentes de leite e permanentes.
-- [Canal em dente de leite](https://www.familytreeodontologia.com.br/canal-em-dente-de-leite/): Endodontia em dentes de leite e em pacientes jovens, após avaliação.
-- [Extrações e cirurgias](https://www.familytreeodontologia.com.br/extracao-dente-de-leite/): Extração de dentes de leite e cirurgias orais menores, quando indicadas.
-- [Traumatismo dentário](https://www.familytreeodontologia.com.br/traumatismo-dentario-infantil/): Quedas, fraturas e dentes deslocados. Orientação e prioridade conforme a gravidade.
-- [Ortopedia funcional dos maxilares](https://www.familytreeodontologia.com.br/ortopedia-funcional-dos-maxilares/): Avaliação do crescimento, da mordida e das funções orais na infância.
-- [Ortodontia infantil](https://www.familytreeodontologia.com.br/ortodontia-infantil/): Acompanhamento, aparelhos e alinhadores para crianças e adolescentes.
-- [Clínica geral](https://www.familytreeodontologia.com.br/studio/clinica-geral/): Diagnóstico completo, restaurações e um plano de tratamento claro.
-- [Prevenção e limpeza](https://www.familytreeodontologia.com.br/studio/prevencao-e-limpeza/): Profilaxia e cuidado gengival com periodicidade individual.
-- [Odontologia estética](https://www.familytreeodontologia.com.br/studio/odontologia-estetica/): Clareamento, resinas e cerâmicas com planejamento e conservação do dente.
-- [Cirurgias odontológicas](https://www.familytreeodontologia.com.br/studio/cirurgias-odontologicas/): Extrações, sisos, implantes e cirurgias gengivais com planejamento.
-- [Reabilitação oral](https://www.familytreeodontologia.com.br/studio/reabilitacao-oral/): Implantes, próteses e restaurações para recuperar função e estética.
-- [Invisalign®](https://www.familytreeodontologia.com.br/invisalign/): Alinhadores transparentes com escaneamento iTero e acompanhamento ortodôntico.
+- [Pré-natal odontológico](https://www.familytreeodontologia.com.br/pre-natal-odontologico/): Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.
+- [Primeira consulta do bebê](https://www.familytreeodontologia.com.br/odontologia-para-bebes/): Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.
+- [Nascimento dos primeiros dentes](https://www.familytreeodontologia.com.br/nascimento-dos-primeiros-dentes/): Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.
+- [Preparo para a amamentação](https://www.familytreeodontologia.com.br/amamentacao/): Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.
+- [Avaliação de língua presa](https://www.familytreeodontologia.com.br/avaliacao-freio-lingual/): Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.
+- [Frenectomia a laser](https://www.familytreeodontologia.com.br/frenectomia-a-laser/): Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.
+- [Primeira consulta odontopediátrica](https://www.familytreeodontologia.com.br/odontopediatria/primeira-consulta/): Uma consulta completa que une adaptação, construção de vínculo, avaliação da saúde bucal, prevenção e orientações à família, respeitando o tempo e as particularidades de cada criança.
+- [Prevenção e limpeza](https://www.familytreeodontologia.com.br/prevencao-e-limpeza-infantil/): Acompanhamento periódico da saúde bucal, com limpeza profissional, orientações de higiene e cuidados para prevenir cáries e outras alterações.
+- [Tratamento de cáries](https://www.familytreeodontologia.com.br/tratamento-de-caries-infantil/): Avaliação e tratamento de lesões de cárie em dentes de leite e permanentes, com planejamento individualizado e estratégias de manejo infantil.
+- [Adaptação e medo de dentista](https://www.familytreeodontologia.com.br/dentista-infantil-com-medo/): Uma abordagem que respeita o ritmo da criança, utilizando técnicas de manejo comportamental para construir confiança e desenvolver uma relação positiva com o dentista.
+- [Atendimento de crianças com autismo (TEA)](https://www.familytreeodontologia.com.br/dentista-para-autismo/): Atendimento especializado que considera as particularidades sensoriais, comportamentais e individuais de cada criança, com estratégias personalizadas de adaptação.
+- [Tratamento de canal infantil](https://www.familytreeodontologia.com.br/canal-em-dente-de-leite/): Tratamento endodôntico em dentes de leite, quando indicado, buscando preservar o dente e restabelecer a saúde bucal da criança.
+- [Sedação odontológica](https://www.familytreeodontologia.com.br/sedacao-infantil/): Recursos de sedação que podem auxiliar no controle da ansiedade e na realização de tratamentos odontológicos, mediante avaliação individualizada.
+- [Traumatismo dentário](https://www.familytreeodontologia.com.br/traumatismo-dentario-infantil/): Avaliação de crianças que sofreram quedas, pancadas ou outros acidentes envolvendo os dentes e estruturas da boca.
+- [Aparelhos e desenvolvimento da mordida](https://www.familytreeodontologia.com.br/ortopedia-funcional-dos-maxilares/): Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.
+- [Ortodontia](https://www.familytreeodontologia.com.br/ortodontia-infantil/): Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.
+- [Estética e saúde bucal](https://www.familytreeodontologia.com.br/estetica-e-saude-bucal-adolescentes/): Cuidados individualizados que valorizam a saúde, a harmonia e a aparência do sorriso, respeitando a idade e o desenvolvimento do adolescente.
+- [Avaliação odontológica](https://www.familytreeodontologia.com.br/studio/clinica-geral/): Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.
+- [Prevenção e limpeza](https://www.familytreeodontologia.com.br/studio/prevencao-e-limpeza/): Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.
+- [Odontologia estética](https://www.familytreeodontologia.com.br/studio/odontologia-estetica/): Tratamentos que buscam valorizar a harmonia, a naturalidade e a beleza do sorriso, respeitando as características individuais de cada paciente.
+- [Cirurgias odontológicas](https://www.familytreeodontologia.com.br/studio/cirurgias-odontologicas/): Procedimentos cirúrgicos conduzidos com planejamento individualizado, atenção ao conforto e acompanhamento profissional.
+- [Reabilitação oral](https://www.familytreeodontologia.com.br/studio/reabilitacao-oral/): Tratamentos personalizados que buscam restabelecer a função mastigatória, a saúde bucal e a harmonia do sorriso.
+- [Invisalign®](https://www.familytreeodontologia.com.br/invisalign/): Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.
 
 ## Equipe
 - [Dra. Fernanda Abreu](https://www.familytreeodontologia.com.br/equipe/fernanda-abreu/), CROSP 116020: Odontopediatria, bebês e freio lingual

@@ -22,7 +22,7 @@ A unidade foi planejada para dois públicos. As crianças encontram um ambiente 
 Recebemos famílias do Jardim Paulistano, Jardins, Itaim Bibi, Pinheiros, Jardim Europa, Vila Nova Conceição e outras regiões de São Paulo.
 
 ## Cuidados que as famílias mais procuram
-- [Primeira consulta odontopediátrica](primeira-consulta-infantil)
+- [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
 - [Odontologia para bebês](odontologia-para-bebes)
 - [Frenectomia a laser](frenectomia-a-laser)
 - [Atendimento de crianças com TEA](dentista-para-autismo)
@@ -57,7 +57,7 @@ Estamos perto de hospitais, clínicas e consultórios. Isso facilita a rotina de
 Recebemos famílias da Vila Clementino, Moema, Vila Mariana, Chácara Klabin, Saúde, Paraíso e outros bairros.
 
 ## Cuidados que as famílias mais procuram
-- [Primeira consulta odontopediátrica](primeira-consulta-infantil)
+- [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
 - [Avaliação do freio lingual](avaliacao-freio-lingual)
 - [Adaptação para crianças com medo](dentista-infantil-com-medo)
 - [Prevenção e limpeza](prevencao-e-limpeza-infantil)

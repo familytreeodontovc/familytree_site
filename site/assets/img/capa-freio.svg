@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<rect width="640" height="400" fill="#F2EDF4"/>
+<path d="M318 58c72-6 140 30 152 98 12 66-30 150-104 172-70 21-158-6-186-70-26-60-2-138 50-176 26-18 56-22 88-24z" fill="#e2d4e8"/>
+<path d="M118 300c-34-58-24-140 30-196" fill="none" stroke="#5C3D67" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round" opacity=".55"/>
+<path d="M528 112c30 52 22 126-28 176" fill="none" stroke="#E31832" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+<circle cx="132" cy="82" r="10" fill="#E31832"/><circle cx="520" cy="318" r="7" fill="#E31832" opacity=".8"/><circle cx="560" cy="84" r="5" fill="#5C3D67" opacity=".5"/><circle cx="96" cy="330" r="6" fill="#7EC7BE"/>
+<g transform="translate(212 92) scale(4.5)" fill="none" stroke="#5C3D67" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 17h34c0 11-7.500 19-17 19S7 28 7 17z" fill="#fff"/>
+<path d="M12 17.200v3.300M18 17.200v3.800M24 17.200v4M30 17.200v3.800M36 17.200v3.300" stroke-width="1.300"/>
+<path d="M14 29.500c2.500-4.500 6-6 10-6s7.500 1.500 10 6c-2.700 3.300-6 4.900-10 4.900s-7.300-1.600-10-4.900z" fill="#f3a3ae"/>
+<path d="M24 24v6" stroke="#E31832"/>
+<path d="M42 3c2.200 3.200 3.300 4.800 3.300 6.500a3.300 3.300 0 0 1-6.600 0c0-1.700 1.100-3.300 3.300-6.500z" fill="#fff"/>
+</g>
+</svg>

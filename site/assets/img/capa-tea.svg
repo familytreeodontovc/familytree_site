@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<rect width="640" height="400" fill="#EEF4FB"/>
+<path d="M318 58c72-6 140 30 152 98 12 66-30 150-104 172-70 21-158-6-186-70-26-60-2-138 50-176 26-18 56-22 88-24z" fill="#d5e5f4"/>
+<path d="M118 300c-34-58-24-140 30-196" fill="none" stroke="#5C3D67" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round" opacity=".55"/>
+<path d="M528 112c30 52 22 126-28 176" fill="none" stroke="#7EC7BE" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+<circle cx="132" cy="82" r="10" fill="#7EC7BE"/><circle cx="520" cy="318" r="7" fill="#E31832" opacity=".8"/><circle cx="560" cy="84" r="5" fill="#5C3D67" opacity=".5"/><circle cx="96" cy="330" r="6" fill="#7EC7BE"/>
+<g transform="translate(212 92) scale(4.5)" fill="none" stroke="#5C3D67" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 28c-3 4.500-6 7-10 7-4.500 0-8-3.500-8-8s3.500-8 8-8c4 0 7 2.500 10 7 3 4.500 6 7 10 7 4.500 0 8-3.500 8-8s-3.500-8-8-8c-4 0-7 2.500-10 7" stroke="#44A394" stroke-width="3"/>
+<path d="M24 7.500c-1.300-2.200-5-1.800-5 1.100 0 2.400 5 5.100 5 5.100s5-2.700 5-5.100c0-2.900-3.700-3.300-5-1.100z" fill="#E31832" stroke="none"/>
+</g>
+</svg>
