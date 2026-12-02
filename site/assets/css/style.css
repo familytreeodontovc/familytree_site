@@ -300,7 +300,6 @@ iframe.mapa{padding:0;display:block}
   .busca::before{width:300px;height:300px;right:-110px;top:-130px}
   .pessoa{flex:0 0 31%;padding-inline:0}.pessoa small{display:none}.pessoa b{font-size:.86rem}.pe-ic{width:70px}
 }
-@media(prefers-reduced-motion:reduce){*:not(.busca *){transition:none!important}*{scroll-behavior:auto!important}}
 /* Buscador: animações curtas, disparadas pelo toque, valem também no celular com "reduzir movimento" */
 .pe-ic{position:relative}
 .pessoa[aria-pressed=true] .pe-ic svg{animation:pula .7s cubic-bezier(.3,1.6,.5,1)}
@@ -314,8 +313,9 @@ iframe.mapa{padding:0;display:block}
 @keyframes gira{from{transform:rotate(-20deg) scale(.7);opacity:0}}
 .pessoa{-webkit-tap-highlight-color:transparent}.nec{-webkit-tap-highlight-color:transparent}
 .pessoa:active .pe-ic{transform:scale(.92)}.nec:active{transform:scale(.98)}
-/* Movimento (inspirado em React Bits: SplitText, BlurText, CountUp, Aurora, Spotlight, Magnet, Tilt) */
-@media(prefers-reduced-motion:no-preference){
+/* Movimento (inspirado em React Bits: SplitText, BlurText, CountUp, Aurora, Spotlight, Magnet, Tilt).
+   Vale para todos; com "reduzir movimento" ligado, o bloco no fim do arquivo deixa só as versões suaves. */
+@media all{
   /* Aurora suave no herói */
   .heroi-in{position:relative;z-index:1}
   .heroi::before,.heroi::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none;z-index:0}
@@ -384,4 +384,15 @@ iframe.mapa{padding:0;display:block}
   @keyframes blob{to{transform:translate(-60px,40px) rotate(25deg) scale(1.1)}}
   .fase i{transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .2s,border-color .2s}
   .faq details>div{animation:borra .45s ease-out}
+}
+/* "Reduzir movimento" ligado (comum no modo economia de bateria): mantém entradas suaves e trocas de cor,
+   tira o que fica em movimento contínuo e os deslocamentos grandes. */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .heroi::before,.heroi::after,.traco,.busca::before,.fixo b{animation:none}
+  .brilho{animation:none;background:none;color:inherit;-webkit-background-clip:border-box;background-clip:border-box}
+  .colagem img,.colagem .a,.colagem .b,.colagem .c{animation:sobe .9s ease-out backwards}
+  @keyframes sobe{from{opacity:0;transform:translateY(14px)}}
+  .js [data-rv],.js .duo>.foto[data-rv]{transform:translateY(14px)}
+  .w>span{transform:translateY(40%)}
 }
