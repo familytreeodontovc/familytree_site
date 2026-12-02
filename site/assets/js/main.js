@@ -53,10 +53,10 @@
     const N = {
       gest: [
         ['Pré-natal odontológico', 'pre-natal-odontologico', 'Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.'],
-        ['Orientações sobre a saúde bucal do bebê', 'odontologia-para-bebes', 'Saiba como cuidar da saúde bucal do seu bebê desde os primeiros dias de vida e como se preparar para o nascimento dos primeiros dentes.'],
+        ['Orientações sobre a saúde bucal do bebê', 'odontopediatria/primeira-consulta-bebe', 'Saiba como cuidar da saúde bucal do seu bebê desde os primeiros dias de vida e como se preparar para o nascimento dos primeiros dentes.'],
         ['Preparo para a amamentação', 'amamentacao', 'Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.']],
       bebe: [
-        ['Primeira consulta odontopediátrica', 'odontologia-para-bebes', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
+        ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta-bebe', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
         ['Avaliação de língua presa', 'avaliacao-freio-lingual', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
         ['Frenectomia a laser', 'frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
         ['Nascimento dos primeiros dentes', 'odontopediatria/nascimento-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
@@ -78,12 +78,12 @@
         ['Tratamento de cáries', 'tratamento-de-caries-infantil', 'Avaliação e tratamento de lesões de cárie, com foco na preservação dos dentes e no restabelecimento da saúde bucal.'],
         ['Estética e saúde bucal', 'estetica-e-saude-bucal-adolescentes', 'Cuidados individualizados que valorizam a saúde, a harmonia e a aparência do sorriso, respeitando a idade e o desenvolvimento do adolescente.']],
       adulto: [
-        ['Avaliação odontológica', 'studio/clinica-geral', 'Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.'],
-        ['Prevenção e limpeza', 'studio/prevencao-e-limpeza', 'Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.'],
-        ['Odontologia estética', 'studio/odontologia-estetica', 'Tratamentos que buscam valorizar a harmonia, a naturalidade e a beleza do sorriso, respeitando as características individuais de cada paciente.'],
-        ['Invisalign®', 'invisalign', 'Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.'],
-        ['Cirurgias odontológicas', 'studio/cirurgias-odontologicas', 'Procedimentos cirúrgicos conduzidos com planejamento individualizado, atenção ao conforto e acompanhamento profissional.'],
-        ['Reabilitação oral', 'studio/reabilitacao-oral', 'Tratamentos personalizados que buscam restabelecer a função mastigatória, a saúde bucal e a harmonia do sorriso.']]
+        ['Avaliação odontológica', 'family-tree-studio', 'Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.'],
+        ['Prevenção e limpeza', 'family-tree-studio', 'Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.'],
+        ['Odontologia estética', 'family-tree-studio', 'Tratamentos que buscam valorizar a harmonia, a naturalidade e a beleza do sorriso, respeitando as características individuais de cada paciente.'],
+        ['Invisalign®', 'family-tree-studio', 'Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.'],
+        ['Cirurgias odontológicas', 'family-tree-studio', 'Procedimentos cirúrgicos conduzidos com planejamento individualizado, atenção ao conforto e acompanhamento profissional.'],
+        ['Reabilitação oral', 'family-tree-studio', 'Tratamentos personalizados que buscam restabelecer a função mastigatória, a saúde bucal e a harmonia do sorriso.']]
     };
     // O texto explicativo abre logo abaixo da opção escolhida (sanfona).
     const c2 = $('[data-nec]', B), out = $('.achado', B), btn0 = $('.btn', out);

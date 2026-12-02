@@ -110,7 +110,7 @@ foto: equipe-vinicius-braz.webp
 area: Clínica geral, adultos
 cat: adultos
 resumo: Clínica geral e atendimento de adultos na Family Tree Studio.
-servicos: studio/clinica-geral, studio/prevencao-e-limpeza, studio/reabilitacao-oral
+servicos: family-tree-studio
 ---
 - Formação pela USP
 
@@ -123,7 +123,7 @@ foto: equipe-cybele-goncalves.webp
 area: Clínica geral e implantodontia
 cat: adultos
 resumo: Clínica geral e implantodontia na Family Tree Studio.
-servicos: studio/clinica-geral, studio/cirurgias-odontologicas, studio/reabilitacao-oral
+servicos: family-tree-studio
 ---
 - Clínica geral
 - Especialização em Implantodontia pelo IOA

@@ -190,9 +190,7 @@ function Menu($r, $x) {
 <div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
 <div><h3>Unidades</h3><ul>$(& $li @('odontopediatra-faria-lima','odontopediatra-vila-clementino'))</ul></div></div></div></div>
 <a href="${r}equipe/" $(& $a 'equipe')>Equipe</a><a href="${r}blog/" $(& $a 'blog')>Conteúdo</a><a href="${r}contato/" $(& $a 'contato')>Contato</a>
-<div><button aria-expanded="false">Family Tree Studio $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Family Tree Studio</h3><ul><li><a href="${r}family-tree-studio/">Conhecer a Studio</a></li>$(& $li @('studio/clinica-geral','studio/prevencao-e-limpeza'))</ul></div>
-<div><h3>Especialidades</h3><ul>$(& $li @('studio/odontologia-estetica','studio/cirurgias-odontologicas','studio/reabilitacao-oral','invisalign'))</ul></div></div></div></div></nav>
+<a href="${r}family-tree-studio/" $(& $a 'family-tree-studio')>Family Tree Studio</a></nav>
 "@
 }
 function Rodape($r) {
