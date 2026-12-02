@@ -91,17 +91,6 @@ servicos: invisalign, ortodontia-infantil, ortopedia-funcional-dos-maxilares
 - Bolsa mérito acadêmico USP/Universidade do Porto
 - Ortodontia e Ortopedia Facial pela USP Bauru
 
-=== equipe/paola-gobbi
-tipo: prof
-nome: Dra. Paola Gobbi
-crosp:
-foto: equipe-paola-gobbi.webp
-area: Acompanhamento infantil e aparelhos
-cat: odontopediatria orto
-resumo: Acompanhamento odontológico infantil e manutenção de aparelhos.
-servicos: prevencao-e-limpeza-infantil, ortodontia-infantil
----
-
 === equipe/mariana
 tipo: prof
 nome: Dra. Mariana
@@ -128,7 +117,7 @@ servicos: canal-em-dente-de-leite
 tipo: prof
 nome: Dr. Vinicius Braz
 crosp:
-foto:
+foto: equipe-vinicius-braz.webp
 area: Clínica geral, adultos
 cat: adultos
 resumo: Clínica geral e atendimento de adultos na Family Tree Studio.

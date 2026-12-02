@@ -50,7 +50,7 @@ h1: Prevenção e limpeza infantil
 lead: O acompanhamento regular encontra pequenos problemas cedo e transforma a visita ao dentista em rotina.
 img: consulta-04.webp|Criança de óculos de proteção segura a própria escova no consultório
 wa: Olá! Gostaria de agendar uma consulta de prevenção e limpeza infantil.
-equipe: adriana-esteves, amanda-coelho, paola-gobbi, fernanda-abreu
+equipe: adriana-esteves, amanda-coelho, fernanda-abreu
 rel: primeira-consulta-infantil, tratamento-de-caries-infantil, ortodontia-infantil
 ---
 > A consulta preventiva infantil avalia dentes, gengiva e mordida, remove a placa bacteriana e atualiza as orientações de casa. O retorno costuma ser a cada seis meses, mas o intervalo é definido pelo risco de cárie de cada criança.
