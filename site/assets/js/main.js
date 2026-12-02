@@ -56,22 +56,33 @@
       gest: [['Pré-natal odontológico', 'pre-natal-odontologico', 'Consulta no segundo ou terceiro trimestre: saúde bucal da gestante e preparo para o bebê.'], ['Preparo para amamentar', 'amamentacao', 'Orientação antes e depois do nascimento, com abordagem individual.']],
       adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
     };
-    const c2 = $('[data-nec]', B), out = $('.achado', B);
+    const c2 = $('[data-nec]', B), out = $('.achado', B), ic = $('.ach-ic', out);
+    const seta = '<i><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i>';
+    const reanima = el => { el.classList.remove('troca'); void el.offsetWidth; el.classList.add('troca'); };
     let quem = 'crianca';
     const mostra = i => {
       const [t, s, d] = N[quem][i];
-      $$('.chip', c2).forEach((c, k) => c.setAttribute('aria-pressed', k === i));
+      $$('.nec', c2).forEach((c, k) => c.setAttribute('aria-pressed', k === i));
       $('h3', out).textContent = t; $('p', out).textContent = d;
+      reanima(out);
       $('.liga', out).href = ir(root + s + '/');
       $('.btn', out).href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
     };
     const lista = () => {
       c2.innerHTML = '';
-      N[quem].forEach(([t], i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = t; b.onclick = () => mostra(i); c2.append(b); });
+      N[quem].forEach(([t], i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'nec'; b.style.setProperty('--i', i); b.innerHTML = `<span></span>${seta}`; b.firstChild.textContent = t; b.onclick = () => mostra(i); c2.append(b); });
+      reanima(c2);
       mostra(0);
     };
-    $$('[data-quem]', B).forEach(b => b.onclick = () => { quem = b.dataset.quem; $$('[data-quem]', B).forEach(x => x.setAttribute('aria-pressed', x === b)); lista(); });
-    lista();
+    const escolhe = b => {
+      quem = b.dataset.quem;
+      $$('[data-quem]', B).forEach(x => x.setAttribute('aria-pressed', x === b));
+      B.style.setProperty('--c', b.dataset.cor); B.style.setProperty('--c2', b.dataset.cor2);
+      ic.innerHTML = $('svg', b).outerHTML;
+      lista();
+    };
+    $$('[data-quem]', B).forEach(b => { b.style.setProperty('--pc', b.dataset.cor); b.style.setProperty('--pc2', b.dataset.cor2); b.onclick = () => escolhe(b); });
+    escolhe($('[data-quem][aria-pressed=true]', B));
   }
 
   // Abas (fases do crescimento)
@@ -117,4 +128,87 @@
     window.dataLayer.push({ event: 'formulario_whatsapp', unidade: d.get('unidade'), assunto: d.get('assunto'), ...origem });
     window.open(wa(m.join('\n')), '_blank', 'noopener');
   });
+
+  // Movimento (inspirado em React Bits). Só com movimento permitido; o conteúdo nunca depende disso.
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const ve = (els, fn, opt = { threshold: .18, rootMargin: '0px 0px -8% 0px' }) => {
+    if (!('IntersectionObserver' in window)) return els.forEach(fn);
+    const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(e.target); o.unobserve(e.target); } }), opt);
+    els.forEach(el => o.observe(el));
+  };
+
+  // CountUp
+  const conta = n => {
+    const b = $$('[data-conta]', n);
+    if (calmo) return;
+    b.forEach(el => {
+      const fim = +el.dataset.conta, t0 = performance.now(), dur = 2200, f = new Intl.NumberFormat('pt-BR');
+      const passo = t => { const p = Math.min((t - t0) / dur, 1), e = p === 1 ? 1 : 1 - Math.pow(2, -10 * p); el.textContent = f.format(Math.round(fim * e)); if (p < 1) requestAnimationFrame(passo); };
+      el.textContent = '0'; requestAnimationFrame(passo);
+    });
+  };
+  const nums = $$('.nums');
+  if (calmo) nums.forEach(n => n.classList.add('vis'));
+  else ve(nums, n => setTimeout(() => { n.classList.add('vis'); conta(n); }, n.closest('.heroi') ? 700 : 0));
+
+  if (!calmo) {
+    // SplitText: título do herói e títulos das seções
+    const parte = el => {
+      let i = 0;
+      el.setAttribute('aria-label', el.textContent.trim());
+      const anda = no => [...no.childNodes].forEach(c => {
+        if (c.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(p => {
+            if (!p) return;
+            if (/^\s+$/.test(p)) return frag.append(' ');
+            const w = document.createElement('span'), s = document.createElement('span');
+            w.className = 'w'; w.setAttribute('aria-hidden', 'true'); s.textContent = p; s.style.setProperty('--i', i++);
+            if (c.parentElement.classList.contains('brilho')) { s.className = 'brilho'; c.parentElement.classList.remove('brilho'); }
+            w.append(s); frag.append(w);
+          });
+          c.replaceWith(frag);
+        } else if (c.nodeType === 1) anda(c);
+      });
+      anda(el);
+    };
+    const h1 = $('.heroi h1');
+    if (h1) { parte(h1); requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add('vis'))); }
+    const tits = $$('main .sec .cab h2, main .sec .duo h2');
+    tits.forEach(parte);
+    ve(tits, t => t.classList.add('vis'));
+
+    // Revelar ao rolar, em cascata dentro do mesmo grupo
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.serv', '.prof', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', 'main .sec .wrap>p'];
+    const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
+    alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
+    ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+
+    if (fino) {
+      // Parallax da colagem
+      const col = $('.colagem');
+      if (col) {
+        const fs = $$('img', col), prof = [18, -26, 14];
+        $('.heroi').addEventListener('pointermove', e => {
+          const r = col.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          fs.forEach((f, k) => { f.style.setProperty('--px', (x * prof[k]).toFixed(1) + 'px'); f.style.setProperty('--py', (y * prof[k]).toFixed(1) + 'px'); });
+        });
+        $('.heroi').addEventListener('pointerleave', () => fs.forEach(f => { f.style.setProperty('--px', '0px'); f.style.setProperty('--py', '0px'); }));
+      }
+      // Spotlight
+      $$('.serv').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
+      // Magnet
+      $$('.btn, .fixo').forEach(b => {
+        b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.setProperty('--bx', ((e.clientX - r.left - r.width / 2) * .12).toFixed(1) + 'px'); b.style.setProperty('--by', ((e.clientY - r.top - r.height / 2) * .25).toFixed(1) + 'px'); });
+        b.addEventListener('pointerleave', () => { b.style.setProperty('--bx', '0px'); b.style.setProperty('--by', '0px'); });
+      });
+      // Tilt nas fotos da equipe
+      $$('.prof').forEach(p => {
+        const ft = $('.ft', p); if (!ft) return;
+        p.addEventListener('pointermove', e => { const r = ft.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; ft.style.transform = `perspective(700px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg) scale(1.03)`; });
+        p.addEventListener('pointerleave', () => { ft.style.transform = ''; });
+      });
+    }
+  }
 })();
