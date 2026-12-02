@@ -9,7 +9,7 @@ h1: Clínica geral para adultos
 lead: Um diagnóstico cuidadoso e um plano que você entende antes de decidir.
 img: studio-adulto.webp|Paciente adulta em avaliação odontológica
 wa: Olá! Gostaria de agendar uma avaliação na Family Tree Studio.
-equipe: vinicius-braz
+equipe: vinicius-braz, cybele-goncalves
 rel: studio/prevencao-e-limpeza, studio/reabilitacao-oral, studio/odontologia-estetica
 ---
 > A avaliação da Family Tree Studio examina dentes, gengiva, mordida, restaurações e mucosas, e termina com um plano de tratamento por prioridades. O atendimento é particular e individual.
@@ -70,7 +70,7 @@ h1: Odontologia estética
 lead: Proporção, função e naturalidade, com o mínimo de desgaste possível.
 img: studio-clareamento-foto.webp|Paciente com óculos de proteção durante procedimento com luz
 wa: Olá! Gostaria de agendar uma avaliação de odontologia estética.
-equipe: cybele-goncalves, vinicius-braz
+equipe: vinicius-braz
 rel: invisalign, studio/reabilitacao-oral, studio/clinica-geral
 ---
 > A odontologia estética planeja cor, forma e proporção do sorriso considerando saúde gengival e mordida. O plano pode incluir clareamento, resinas, cerâmicas, gengivoplastia ou alinhamento. O resultado varia de pessoa para pessoa.

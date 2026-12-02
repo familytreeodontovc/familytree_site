@@ -130,11 +130,12 @@ servicos: studio/clinica-geral, studio/prevencao-e-limpeza, studio/reabilitacao-
 tipo: prof
 marca: studio
 nome: Dra. Cybele Gonçalves
-crosp:
-foto:
-area: Cirurgia e odontologia estética
+crosp: 146949
+foto: equipe-cybele-goncalves.webp
+area: Clínica geral e implantodontia
 cat: adultos
-resumo: Cirurgia e odontologia estética na Family Tree Studio.
-servicos: studio/odontologia-estetica, studio/cirurgias-odontologicas
+resumo: Clínica geral e implantodontia na Family Tree Studio.
+servicos: studio/clinica-geral, studio/cirurgias-odontologicas, studio/reabilitacao-oral
 ---
-- Formação pela USP
+- Clínica geral
+- Especialização em Implantodontia pelo IOA
