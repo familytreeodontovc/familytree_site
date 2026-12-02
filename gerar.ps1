@@ -105,17 +105,17 @@ function Menu($r, $x) {
   @"
 <nav class="nav" id="menu" aria-label="Principal">
 <div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Começar e prevenir</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('primeira-consulta-infantil','prevencao-e-limpeza-infantil','odontologia-para-bebes','pre-natal-odontologico'))</ul></div>
-<div><h3>Freio lingual e amamentação</h3><ul>$(& $li @('avaliacao-freio-lingual','frenectomia-a-laser','amamentacao'))</ul></div>
+<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('primeira-consulta-infantil','prevencao-e-limpeza-infantil','odontologia-para-bebes','pre-natal-odontologico'))</ul></div>
 <div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
-<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','extracao-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil'))</ul></div></div></div></div>
-<div><button aria-expanded="false">Studio adultos $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Family Tree Studio</h3><ul><li><a href="${r}family-tree-studio/">Conhecer a Studio</a></li>$(& $li @('studio/clinica-geral','studio/prevencao-e-limpeza'))</ul></div>
-<div><h3>Especialidades</h3><ul>$(& $li @('studio/odontologia-estetica','studio/cirurgias-odontologicas','studio/reabilitacao-oral','invisalign'))</ul></div></div></div></div>
+<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','extracao-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil'))</ul></div>
+<div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('amamentacao','avaliacao-freio-lingual','frenectomia-a-laser'))</ul></div></div></div></div>
 <div><button aria-expanded="false">A clínica $ICHEV</button><div class="drop"><div class="wrap">
 <div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
 <div><h3>Unidades</h3><ul>$(& $li @('odontopediatra-faria-lima','odontopediatra-vila-clementino'))</ul></div></div></div></div>
-<a href="${r}equipe/" $(& $a 'equipe')>Equipe</a><a href="${r}blog/" $(& $a 'blog')>Conteúdo</a><a href="${r}contato/" $(& $a 'contato')>Contato</a></nav>
+<a href="${r}equipe/" $(& $a 'equipe')>Equipe</a><a href="${r}blog/" $(& $a 'blog')>Conteúdo</a><a href="${r}contato/" $(& $a 'contato')>Contato</a>
+<div><button aria-expanded="false">Family Tree Studio $ICHEV</button><div class="drop"><div class="wrap">
+<div><h3>Family Tree Studio</h3><ul><li><a href="${r}family-tree-studio/">Conhecer a Studio</a></li>$(& $li @('studio/clinica-geral','studio/prevencao-e-limpeza'))</ul></div>
+<div><h3>Especialidades</h3><ul>$(& $li @('studio/odontologia-estetica','studio/cirurgias-odontologicas','studio/reabilitacao-oral','invisalign'))</ul></div></div></div></div></nav>
 "@
 }
 function Rodape($r) {
