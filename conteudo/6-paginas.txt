@@ -8,7 +8,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 ---
 <section class="heroi"><div class="wrap heroi-in">
 <div class="heroi-tx">
-<span class="tag">A clínica da nossa, para a sua família!</span>
+<p class="kicker"><img src="{{r}}assets/img/icone.webp" width="40" height="40" alt=""><span>A clínica da nossa, para a <span class="risco">sua família</span>!</span></p>
 <h1>Odontopediatria <em class="brilho">especializada</em> em São Paulo</h1>
 <p class="lead">Um atendimento que respeita o tempo, o desenvolvimento e as particularidades de cada criança. Consultas individualizada, profissionais especializados e duas unidades em São Paulo.</p>
 <dl class="nums">

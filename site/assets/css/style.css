@@ -71,6 +71,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* Formas e herói */
 .tag{display:inline-block;border:1.5px solid var(--agua);border-radius:99px;padding:7px 20px;font-size:.86rem;background:#fff;justify-self:start;color:var(--roxo)}
 .heroi{background:var(--neve);position:relative;overflow:clip}
+/* Slogan da página inicial: símbolo da árvore e traço feito à mão em "sua família" */
+.kicker{display:inline-flex;align-items:center;gap:12px;margin:0;justify-self:start;font-weight:600;font-size:clamp(1rem,1.6vw,1.14rem);line-height:1.3;color:var(--teal-txt)}
+.kicker img{width:42px;height:42px;flex:none;padding:7px;border-radius:50%;background:#fff;box-shadow:0 10px 22px -12px #47215488;object-fit:contain}
+.risco{position:relative;white-space:nowrap;color:var(--roxo)}
+.risco::after{content:"";position:absolute;left:-3%;right:-3%;bottom:-.38em;height:.55em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 16' preserveAspectRatio='none'%3E%3Cpath d='M3 11C45 3 105 2 197 8' fill='none' stroke='%23E31832' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%;transform-origin:left;animation:risca .9s .7s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes risca{from{transform:scaleX(0)}}
 .heroi-in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(40px,5vw,72px)}
 .heroi-tx{display:grid;gap:24px}
 .heroi-tx .lead{font-size:1.13rem;max-width:36em}
