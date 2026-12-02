@@ -9,6 +9,9 @@ $FONE = '5511975758205'
 $OUT = "$PSScriptRoot\site"
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $hoje = Get-Date -Format 'yyyy-MM-dd'
+# Versão dos arquivos (muda sempre que o CSS/JS muda, para o celular não usar cópia antiga)
+$VCSS = (Get-FileHash "$OUT\assets\css\style.css" -Algorithm MD5).Hash.Substring(0, 8).ToLower()
+$VJS = (Get-FileHash "$OUT\assets\js\main.js" -Algorithm MD5).Hash.Substring(0, 8).ToLower()
 Add-Type -AssemblyName System.Web
 
 # ---------- leitura dos textos ----------
@@ -232,7 +235,8 @@ $(if($noindex){'<meta name="robots" content="noindex, follow">'}else{"<link rel=
 <meta name="theme-color" content="#5C3D67">
 <link rel="icon" href="${r}assets/img/icone.webp" type="image/webp">
 <link rel="preload" href="${r}assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${r}assets/css/style.css">
+<link rel="stylesheet" href="${r}assets/css/style.css?v=$VCSS">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">$(Schema $x)</script>
 </head>
 <body class="$(if($x.slug -ne 'home'){'int'}) $(if($x.marca -eq 'studio'){'studio'})" data-root="$r" data-slug="$($x.slug)" data-marca="$($x.marca)" data-gtm="$GTM">
@@ -248,7 +252,7 @@ $final
 $(Rodape $r)
 <a class="fixo" href="$(WaUrl $x.wa)" target="_blank" rel="noopener" data-local="fixo" data-unidade="$(if($x.tipo -eq 'unidade'){$x.nome})"><b>$IWA</b>Quero agendar</a>
 $(if($corpo -match 'class=.gal'){'<dialog class="luz" aria-label="Imagem ampliada"><button aria-label="Fechar">&times;</button><img src="data:," alt=""><p></p></dialog>'})
-<script src="${r}assets/js/main.js" defer></script>
+<script src="${r}assets/js/main.js?v=$VJS" defer></script>
 </body>
 </html>
 "@
