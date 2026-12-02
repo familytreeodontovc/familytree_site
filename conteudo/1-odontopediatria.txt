@@ -2,9 +2,9 @@
 tipo: servico
 marca: odonto
 nome: Primeira consulta
-resumo: Até 90 minutos para acolher, examinar, orientar e planejar os próximos cuidados.
+resumo: Até 1 hora e meia para acolher, examinar, orientar e planejar os próximos cuidados.
 title: Primeira consulta odontopediátrica em São Paulo
-desc: Como é a primeira consulta do seu filho na Family Tree: até 90 minutos de acolhimento, adaptação, avaliação completa e orientação.
+desc: Como é a primeira consulta do seu filho na Family Tree: até 1 hora e meia de acolhimento, adaptação, avaliação completa e orientação.
 h1: Primeira consulta odontopediátrica
 lead: Uma consulta sem pressa, para a criança conhecer o dentista e a família entender a saúde bucal dela.
 img: consulta-03.webp|Criança de macacão azul brinca com um modelo de dentes no consultório
@@ -12,7 +12,7 @@ wa: Olá! Gostaria de agendar a primeira consulta odontopediátrica.
 equipe: fernanda-abreu, adriana-esteves, amanda-coelho, iasmim-barros
 rel: dentista-infantil-com-medo, prevencao-e-limpeza-infantil, odontologia-para-bebes
 ---
-> A primeira consulta odontopediátrica da Family Tree é um atendimento particular que pode durar cerca de 90 minutos. Inclui acolhimento da família, adaptação da criança, avaliação completa da saúde bucal e orientação de higiene e alimentação. Limpeza e flúor são feitos quando há indicação e colaboração.
+> A primeira consulta odontopediátrica da Family Tree é um atendimento particular que pode durar cerca de 1 hora e meia. Inclui acolhimento da família, adaptação da criança, avaliação completa da saúde bucal e orientação de higiene e alimentação. Limpeza e flúor são feitos quando há indicação e colaboração.
 
 Para muitas crianças, é a primeira vez naquele ambiente, com aquelas luzes e aqueles sons. Por isso começamos pelo vínculo. Seu filho conhece a sala, toca nos instrumentos, brinca e entende o que vai acontecer. O exame vem depois.
 
