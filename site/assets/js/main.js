@@ -121,7 +121,16 @@
   $$('[data-mapa]').forEach(b => b.onclick = () => { const f = document.createElement('iframe'); f.className = 'mapa'; f.title = 'Mapa: ' + b.dataset.titulo; f.loading = 'lazy'; f.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(b.dataset.mapa) + '&z=16&output=embed'; b.parentElement.replaceWith(f); });
 
   // Filtros (equipe) e pesquisa (artigos, perguntas)
-  $$('[data-filtro]').forEach(b => b.onclick = () => { $$('[data-filtro]').forEach(x => x.setAttribute('aria-pressed', x === b)); $$('[data-cat]').forEach(p => p.hidden = b.dataset.filtro !== '*' && !p.dataset.cat.split(' ').includes(b.dataset.filtro)); });
+  const tem = (p, f) => f === '*' || p.dataset.cat.split(' ').includes(f);
+  $$('[data-filtro]').forEach(b => {
+    const n = $('.f-n', b); if (n) n.textContent = $$('[data-cat]').filter(p => tem(p, b.dataset.filtro)).length;
+    b.onclick = () => {
+      $$('[data-filtro]').forEach(x => x.setAttribute('aria-pressed', x === b));
+      b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+      let k = 0;
+      $$('[data-cat]').forEach(p => { const ok = tem(p, b.dataset.filtro); p.hidden = !ok; p.classList.remove('surge'); if (ok) { void p.offsetWidth; p.style.setProperty('--k', k++); p.classList.add('surge'); } });
+    };
+  });
   const limpa = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   $$('[data-pesq]').forEach(i => i.addEventListener('input', () => {
     const q = limpa(i.value.trim()); let n = 0;

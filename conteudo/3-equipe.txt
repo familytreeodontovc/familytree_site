@@ -4,9 +4,9 @@ nome: Dra. Fernanda Abreu
 crosp: 116020
 foto: equipe-fernanda-abreu.webp
 area: Odontopediatria, bebês e freio lingual
-cat: odontopediatria bebes freio
-resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, aleitamento e avaliação do freio lingual.
-servicos: odontologia-para-bebes, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, primeira-consulta-infantil
+cat: odontopediatria bebes tea freio
+resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, crianças com TEA, aleitamento e avaliação do freio lingual.
+servicos: odontologia-para-bebes, dentista-para-autismo, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, primeira-consulta-infantil
 ---
 - Cirurgiã-dentista pela USP
 - Bolsa Mérito Acadêmico USP/Queen Mary University of London
@@ -23,8 +23,8 @@ crosp: 154241
 foto: equipe-adriana-esteves.webp
 area: Odontopediatria e manejo comportamental
 cat: odontopediatria bebes tea
-resumo: Atende crianças pequenas, com foco em manejo comportamental, crianças com TEA, traumatismos e urgências.
-servicos: dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, primeira-consulta-infantil
+resumo: Atende bebês e crianças, com foco em manejo comportamental, crianças com TEA, traumatismos e urgências.
+servicos: odontologia-para-bebes, dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, primeira-consulta-infantil
 ---
 - Cirurgiã-dentista pela USP
 - Especialista em Odontopediatria pela USP
@@ -36,25 +36,24 @@ tipo: prof
 nome: Dra. Iasmim Barros
 crosp: 148963
 foto: equipe-iasmim-barros.webp
-area: Odontopediatria e ortopedia funcional
-cat: odontopediatria bebes tea orto
-resumo: Atende bebês, crianças e pacientes com necessidades específicas, com atuação em ortopedia funcional dos maxilares.
-servicos: ortopedia-funcional-dos-maxilares, dentista-para-autismo, odontologia-para-bebes, extracao-dente-de-leite
+area: Odontopediatria e tratamento de canal
+cat: odontopediatria endo
+resumo: Atende crianças e realiza tratamentos de canal de maior complexidade.
+servicos: canal-em-dente-de-leite, tratamento-de-caries-infantil, extracao-dente-de-leite
 ---
 - Especialista e Mestre em Odontopediatria pela USP
-- Odontopediatria para bebês
+- Tratamento de canal (endodontia) de maior complexidade
 - Cirurgia oral menor
-- Ortopedia funcional dos maxilares
 
 === equipe/amanda-coelho
 tipo: prof
 nome: Dra. Amanda Coelho
 crosp: 162541
 foto: equipe-amanda-coelho.webp
-area: Odontopediatria e adaptação
-cat: odontopediatria
-resumo: Atende crianças e adolescentes, com atenção especial à adaptação ao ambiente odontológico.
-servicos: primeira-consulta-infantil, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, extracao-dente-de-leite
+area: Odontopediatria, bebês e adaptação
+cat: odontopediatria bebes
+resumo: Atende bebês, crianças e adolescentes, com atenção especial à adaptação ao ambiente odontológico.
+servicos: odontologia-para-bebes, primeira-consulta-infantil, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, extracao-dente-de-leite
 ---
 - Cirurgiã-dentista pela USP
 - Especialização em Odontopediatria pela FUNDECTO USP
@@ -91,25 +90,14 @@ servicos: invisalign, ortodontia-infantil, ortopedia-funcional-dos-maxilares
 - Bolsa mérito acadêmico USP/Universidade do Porto
 - Ortodontia e Ortopedia Facial pela USP Bauru
 
-=== equipe/mariana
-tipo: prof
-nome: Dra. Mariana
-crosp:
-foto:
-area: Endodontia em dentes de leite
-cat: odontopediatria endo
-resumo: Tratamento de canal em dentes de leite.
-servicos: canal-em-dente-de-leite
----
-
 === equipe/gil
 tipo: prof
 nome: Dr. Gil
 crosp:
 foto:
-area: Endodontia em pacientes jovens
+area: Tratamento de canal de maior complexidade
 cat: endo
-resumo: Tratamento de canal em pacientes jovens.
+resumo: Tratamentos de canal de maior complexidade em dentes de leite e em pacientes jovens.
 servicos: canal-em-dente-de-leite
 ---
 

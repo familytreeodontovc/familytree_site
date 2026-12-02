@@ -86,7 +86,7 @@ h1: Odontologia para bebês e recém-nascidos
 lead: Atendemos bebês desde os primeiros dias, inclusive antes do primeiro dente.
 img: sala-amamentacao.webp|Sala de amamentação com poltrona e trocador
 wa: Olá! Gostaria de agendar uma avaliação odontológica para o meu bebê.
-equipe: fernanda-abreu, iasmim-barros, adriana-esteves
+equipe: fernanda-abreu, adriana-esteves, amanda-coelho
 rel: avaliacao-freio-lingual, amamentacao, primeira-consulta-infantil
 ---
 > Bebês podem ser atendidos por odontopediatra desde o nascimento. Antes dos dentes, a consulta avalia boca, língua, freios e função oral. Depois, acompanha a erupção, a higiene, os hábitos e a alimentação. A primeira visita de rotina é recomendada até o primeiro aniversário.
@@ -255,7 +255,7 @@ h1: Dentista infantil para crianças com autismo
 lead: Antes de olhar os dentes, conhecemos a criança: o que ela gosta, o que incomoda e como se comunica.
 img: consulta-05.webp|Criança examina os dentes de um boneco com ajuda da dentista
 wa: Olá! Gostaria de saber como funciona o atendimento de crianças com TEA.
-equipe: adriana-esteves, iasmim-barros
+equipe: adriana-esteves, fernanda-abreu
 rel: dentista-infantil-com-medo, sedacao-infantil, primeira-consulta-infantil
 ---
 > A Family Tree atende crianças com Transtorno do Espectro Autista em São Paulo, com odontopediatras experientes em manejo comportamental e adaptação. O atendimento é gradual e planejado com a família. O valor da consulta de avaliação é o mesmo das demais crianças.
@@ -407,7 +407,7 @@ h1: Tratamento de canal em dente de leite
 lead: Para controlar a infecção e, quando possível, manter o dente até a hora certa da troca.
 img: consulta-06.webp|Odontopediatra acolhe criança durante o atendimento
 wa: Olá! Gostaria de informações sobre tratamento de canal infantil.
-equipe: mariana, gil
+equipe: gil, iasmim-barros
 rel: tratamento-de-caries-infantil, sedacao-infantil, extracao-dente-de-leite
 ---
 > Dente de leite pode precisar de tratamento de canal quando a cárie ou um trauma atinge a polpa, a parte interna do dente. A decisão depende de exame clínico e, em geral, de radiografia, que mostram se ainda vale a pena manter o dente.
@@ -502,7 +502,7 @@ h1: Ortopedia funcional dos maxilares
 lead: Acompanhar o crescimento permite intervir no momento certo, e também reconhecer quando é melhor esperar.
 img: ortodontia-5-anos.webp|Menino de cinco anos acena, com imagem de avaliação ortodôntica ao lado
 wa: Olá! Gostaria de agendar uma avaliação de ortopedia funcional dos maxilares.
-equipe: iasmim-barros, flavia-caires, juliana-camargo
+equipe: flavia-caires, juliana-camargo
 rel: ortodontia-infantil, invisalign, prevencao-e-limpeza-infantil
 ---
 > A ortopedia funcional dos maxilares acompanha e orienta o crescimento dos ossos da face e as funções de mastigar, engolir e respirar. A avaliação costuma ser feita por volta dos cinco anos, ou antes se houver sinais.
