@@ -56,29 +56,45 @@
       gest: [['Pré-natal odontológico', 'pre-natal-odontologico', 'Consulta no segundo ou terceiro trimestre: saúde bucal da gestante e preparo para o bebê.'], ['Preparo para amamentar', 'amamentacao', 'Orientação antes e depois do nascimento, com abordagem individual.']],
       adulto: [['Avaliação ou limpeza', 'studio/clinica-geral', 'Diagnóstico completo e planejamento individual na Family Tree Studio.'], ['Estética do sorriso', 'studio/odontologia-estetica', 'Planejamento estético com foco em saúde, naturalidade e conservação.'], ['Alinhadores Invisalign', 'invisalign', 'Escaneamento intraoral iTero e acompanhamento com ortodontista.'], ['Cirurgia ou reabilitação', 'studio/cirurgias-odontologicas', 'Extrações, cirurgias e reabilitação oral com plano detalhado.']]
     };
-    const c2 = $('[data-nec]', B), out = $('.achado', B), ic = $('.ach-ic', out);
-    const seta = '<i><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i>';
+    // O texto explicativo abre logo abaixo da opção escolhida (sanfona).
+    const c2 = $('[data-nec]', B), out = $('.achado', B), btn0 = $('.btn', out);
+    out.hidden = true;
+    const seta = '<i><svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></svg></i>';
     const reanima = el => { el.classList.remove('troca'); void el.offsetWidth; el.classList.add('troca'); };
-    let quem = 'crianca';
-    const mostra = i => {
-      const [t, s, d] = N[quem][i];
-      $$('.nec', c2).forEach((c, k) => c.setAttribute('aria-pressed', k === i));
-      $('h3', out).textContent = t; $('p', out).textContent = d;
-      reanima(out);
-      $('.liga', out).href = ir(root + s + '/');
-      $('.btn', out).href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
+    const suave = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    let quem = 'crianca', icone = '';
+    const abre = (it, on, ev) => {
+      const b = $('.nec', it);
+      if (on) $$('.nec-it.aberto', c2).forEach(x => { if (x !== it) abre(x, false); });
+      it.classList.toggle('aberto', on); b.setAttribute('aria-expanded', on);
+      if (!on) return;
+      const r = b.getBoundingClientRect();
+      it.style.setProperty('--x', (ev && ev.clientX ? ev.clientX - r.left : 34) + 'px');
+      it.style.setProperty('--y', (ev && ev.clientY ? ev.clientY - r.top : r.height / 2) + 'px');
+      reanima(it);
+      if (ev) setTimeout(() => { const q = it.getBoundingClientRect(); if (q.bottom > innerHeight - 96 || q.top < 70) it.scrollIntoView({ behavior: suave(), block: q.height > innerHeight - 140 ? 'start' : 'nearest' }); }, 430);
     };
     const lista = () => {
       c2.innerHTML = '';
-      N[quem].forEach(([t], i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'nec'; b.style.setProperty('--i', i); b.innerHTML = `<span></span>${seta}`; b.firstChild.textContent = t; b.onclick = () => mostra(i); c2.append(b); });
+      N[quem].forEach(([t, s, d], i) => {
+        const it = document.createElement('div'), id = `nec-${quem}-${i}`;
+        it.className = 'nec-it'; it.style.setProperty('--i', i);
+        it.innerHTML = `<button type="button" class="nec" aria-expanded="false" aria-controls="${id}"><b class="nec-n">${i + 1}</b><span></span>${seta}<em class="nec-onda" aria-hidden="true"></em></button><div class="nec-pn" id="${id}" role="region"><div class="nec-in"><span class="nec-ic" aria-hidden="true">${icone}</span><p></p><div class="acoes"></div></div></div>`;
+        $('.nec span', it).textContent = t; $('p', it).textContent = d; $('.nec-pn', it).setAttribute('aria-label', t);
+        const w = btn0.cloneNode(true); w.href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
+        const l = document.createElement('a'); l.className = 'liga'; l.href = ir(root + s + '/'); l.textContent = 'Entender melhor';
+        $('.acoes', it).append(w, l);
+        $('.nec', it).onclick = e => abre(it, !it.classList.contains('aberto'), e);
+        c2.append(it);
+      });
       reanima(c2);
-      mostra(0);
+      abre($('.nec-it', c2), true);
     };
     const escolhe = b => {
       quem = b.dataset.quem;
       $$('[data-quem]', B).forEach(x => x.setAttribute('aria-pressed', x === b));
       B.style.setProperty('--c', b.dataset.cor); B.style.setProperty('--c2', b.dataset.cor2);
-      ic.innerHTML = $('svg', b).outerHTML;
+      icone = $('svg', b).outerHTML;
       lista();
     };
     $$('[data-quem]', B).forEach(b => { b.style.setProperty('--pc', b.dataset.cor); b.style.setProperty('--pc2', b.dataset.cor2); b.onclick = () => escolhe(b); });
