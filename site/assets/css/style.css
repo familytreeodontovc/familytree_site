@@ -272,14 +272,15 @@ h1 em,em.brilho{font-style:normal}
 .u-end i{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--agua) 30%,#fff);color:var(--teal-txt)}
 .u-end svg{width:19px;height:19px}
 .u-info>p:not(.u-end){margin:0;color:var(--suave)}
-.u-info .acoes{margin-top:6px}
+.u-mais{margin:2px 0 0}
 .mapa{height:230px;border:0;width:100%;background:var(--menta);display:grid;place-items:center;padding:20px;text-align:center}
 iframe.mapa{padding:0;display:block}
 .dados{margin:0;display:grid;gap:12px}.dados dt{font-size:.82rem;color:var(--suave)}.dados dd{margin:0;font-weight:500;color:var(--roxo)}
 
 /* Particular */
-.partic{border:2px dashed var(--agua);border-radius:var(--r);padding:28px 32px;display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:#fff;color:var(--texto)}
-.partic p{flex:1 1 380px}.partic strong{color:var(--roxo)}
+.partic{display:flex;gap:10px;align-items:flex-start;margin:0;max-width:62em;font-size:.88rem;line-height:1.55;color:var(--suave)}
+.partic svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--teal)}
+.partic a{color:var(--teal-txt);font-weight:600;white-space:nowrap}
 
 /* FAQ */
 .faq{display:grid;gap:12px;max-width:860px}
@@ -393,7 +394,6 @@ iframe.mapa{padding:0;display:block}
   body{font-size:16px}
   .grade,.arts{grid-template-columns:minmax(0,1fr)}.equipe{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
   .rod-u{width:100%}
-  .partic{padding:24px}
   .fixo{right:16px;bottom:max(16px,env(safe-area-inset-bottom))}
   .btn>span:first-child{padding-inline:22px}
   .quem{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 4px}.quem::before{display:none}
