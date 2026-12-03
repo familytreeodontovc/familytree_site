@@ -12,7 +12,7 @@ lead: Cuidado especializado com a saúde bucal durante a gestação, unindo prev
 img: gestante.webp|Gestante em consulta de pré-natal odontológico na Family Tree
 wa: Olá! Gostaria de agendar o pré-natal odontológico.
 equipe: fernanda-abreu
-rel: amamentacao, odontopediatria/primeira-consulta-bebe, odontopediatria/avaliacao-lingua-presa
+rel: consultoria-de-amamentacao, odontopediatria/primeira-consulta-bebe, odontopediatria/avaliacao-lingua-presa
 ---
 <!-- Página com layout próprio (topo: proprio). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Topo -->
@@ -126,7 +126,7 @@ rel: amamentacao, odontopediatria/primeira-consulta-bebe, odontopediatria/avalia
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:amamentacao,odontopediatria/primeira-consulta-bebe,odontopediatria/avaliacao-lingua-presa}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:consultoria-de-amamentacao,odontopediatria/primeira-consulta-bebe,odontopediatria/avaliacao-lingua-presa}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Grávida pode ir ao dentista?
 ! Sim. O acompanhamento odontológico é recomendado durante a gestação e faz parte dos cuidados integrais do pré-natal.
@@ -196,7 +196,7 @@ rel: odontopediatria/nascimento-primeiros-dentes, odontopediatria/avaliacao-ling
 <!-- 03 Quando iniciar -->
 <section class="sec"><div class="wrap ret">
 <div><div class="cab"><p class="sobre-k">Quando começar</p><h2>Meu bebê ainda não tem dentes. Preciso levá-lo ao dentista?</h2></div>
-<div class="ret-tx"><p>O acompanhamento odontopediátrico pode começar <strong>antes mesmo dos primeiros dentes</strong>, especialmente quando existem dúvidas relacionadas à <a href="{{r}}amamentacao/">amamentação</a>, ao <a href="{{r}}odontopediatria/avaliacao-lingua-presa/">freio lingual</a> ou ao desenvolvimento oral.</p>
+<div class="ret-tx"><p>O acompanhamento odontopediátrico pode começar <strong>antes mesmo dos primeiros dentes</strong>, especialmente quando existem dúvidas relacionadas à <a href="{{r}}consultoria-de-amamentacao/">amamentação</a>, ao <a href="{{r}}odontopediatria/avaliacao-lingua-presa/">freio lingual</a> ou ao desenvolvimento oral.</p>
 <p>A primeira consulta preventiva é recomendada com o <strong>nascimento do primeiro dente</strong> ou, no máximo, <strong>até o primeiro ano de vida</strong>.</p></div>
 <div class="acoes" style="margin-top:30px">{{btn:Agendar a consulta do bebê}}</div></div>
 <div class="ret-card">
@@ -410,52 +410,112 @@ rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, odont
 ? Quando devo agendar a primeira consulta odontopediátrica?
 ! Recomendamos a primeira consulta preventiva com o nascimento do primeiro dente ou, no máximo, até o primeiro ano de vida.
 
-=== amamentacao
+=== consultoria-de-amamentacao
 tipo: servico
 marca: odonto
-fase: Para gestantes e bebês
-nome: Preparo para a amamentação
-resumo: Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.
-pontos: Antes do nascimento|Entender como o bebê mama ajuda a família a começar com mais segurança.; Olhar para a boca do bebê|Língua, freios, palato e sucção também fazem parte da amamentação.; Apoio depois do parto|Pega, posição, dor e ganho de peso, em parceria com o pediatra.
-title: Preparo para a amamentação e consultoria em São Paulo
-desc: Preparo para a amamentação na Family Tree: desenvolvimento oral do bebê, função da língua, pega, posição e apoio depois do nascimento, com profissional habilitada em aleitamento.
-h1: Preparo para a amamentação
-lead: Amamentar é natural, mas nem sempre é simples. Informação e apoio fazem diferença desde a gestação.
-img: amamentacao.webp|Famílias com seus bebês na Family Tree
-wa: Olá! Gostaria de saber como funciona o preparo para a amamentação.
+fase: Para gestantes, mães e bebês
+topo: proprio
+nome: Consultoria de Amamentação
+resumo: Acompanhamento especializado para mães e bebês, da preparação na gestação aos desafios da amamentação: pega, posicionamento, dores e freio lingual.
+title: Consultoria de Amamentação em São Paulo | Family Tree
+desc: Consultoria de amamentação especializada para mães e bebês. Orientação sobre pega, dores, sucção e freio lingual. Conheça a Family Tree em São Paulo.
+h1: Amamentar com mais segurança, conforto e confiança
+lead: Acompanhamento especializado para mães e bebês, desde a preparação durante a gestação até os desafios da amamentação, respeitando as particularidades de cada família.
+img: amamentacao.webp|Mães com seus bebês na Family Tree
+wa: Olá! Gostaria de agendar uma consultoria de amamentação.
 equipe: fernanda-abreu
 rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/pre-natal-odontologico, odontopediatria/primeira-consulta-bebe
 ---
-> Na Family Tree, o preparo para a amamentação une orientação sobre aleitamento materno e conhecimento sobre a boca do bebê. Explicamos como a língua, os lábios e o palato participam da mamada, quais sinais merecem atenção e como buscar ajuda se surgirem dificuldades. O atendimento é conduzido pela Dra. Fernanda Abreu, odontopediatra habilitada em aleitamento materno.
+<!-- Página com layout próprio (topo: proprio, prefixo ca- no CSS; reaproveita peças lp-, pn- e etapas). Palavra-chave principal: consultoria de amamentação em São Paulo. -->
+<!-- 1. Banner principal -->
+<section class="heroi lp-heroi ca-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:5%;--s:15px;--d:0s;--c:#f39aa6"></span><span style="--x:20%;--s:10px;--d:-6s"></span><span style="--x:38%;--s:12px;--d:-9s;--c:#c7a3d6"></span><span style="--x:57%;--s:9px;--d:-3s;--c:#f39aa6"></span><span style="--x:74%;--s:14px;--d:-11s"></span><span style="--x:90%;--s:11px;--d:-7s;--c:#c7a3d6"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Consultoria de amamentação em São Paulo</span>
+<h1>Amamentar com mais <span class="brilho">segurança, conforto</span> e confiança</h1>
+<p class="lead">Acompanhamento especializado para <strong>mães e bebês</strong>, desde a <strong>preparação durante a gestação</strong> até os <strong>desafios da amamentação</strong>, respeitando as particularidades de cada família.</p>
+<div class="acoes">{{btn:Agende sua consultoria}}<a class="liga" href="#como-ajuda">Como a consultoria pode ajudar</a></div>
+</div>
+<div class="lp-foto">
+<img src="{{r}}assets/img/amamentacao.webp" alt="Mães com seus bebês na Family Tree" width="561" height="416" fetchpriority="high">
+<p class="pn-chip c1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></i><span><b>Desde a gestação</b><small>até as primeiras mamadas</small></span></p>
+<p class="pn-chip c2 lp-chip-gota"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.5-6 10.5a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5z"/></svg></i><span><b>Mãe e bebê</b><svg class="lp-onda" viewBox="0 0 80 20" aria-hidden="true"><path d="M0 10c5-8 10-8 15 0s10 8 15 0 10-8 15 0 10 8 15 0 10-8 15 0 5 4 5 4"/></svg></span></p>
+</div>
+</div></section>
 
-A mamada é um trabalho coordenado entre o bebê e quem amamenta. O bebê precisa abrir bem a boca, posicionar a língua, criar vácuo e coordenar sucção, deglutição e respiração. Quando alguma parte desse conjunto não funciona bem, podem surgir dor, fissuras, mamadas muito longas ou dificuldade no ganho de peso.
+<!-- 2. O que é a consultoria de amamentação -->
+<section class="sec"><div class="wrap ca-oque">
+<div class="ca-oque-tx">
+<div class="cab"><p class="sobre-k">Consultoria de amamentação</p><h2>O que é a consultoria de amamentação?</h2></div>
+<p class="ca-frase">Cuidado com a mãe. Atenção ao bebê.</p>
+<p>A amamentação é um processo natural, mas <strong>nem sempre acontece de forma intuitiva</strong> ou sem dificuldades.</p>
+<p>A consultoria de amamentação oferece <strong>orientação individualizada</strong>, auxiliando na pega, no posicionamento e na identificação de fatores que podem comprometer o conforto da mãe e a eficiência das mamadas.</p>
+<p>Nosso objetivo é tornar essa experiência <strong>mais tranquila</strong>, respeitando as necessidades da mãe e do bebê.</p>
+</div>
+<div class="lp-venn pn-anima" aria-hidden="true">
+<div class="lp-vc lp-vc-b"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg><b>O bebê</b><small>pega, sucção e mamadas eficientes</small></div>
+<div class="lp-vc lp-vc-m"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><b>A mãe</b><small>conforto, segurança e confiança</small></div>
+<div class="lp-v-meio"><span>Consultoria</span></div>
+</div>
+</div></section>
 
-## Na gestação
-- Como o bebê mama e o que é uma boa pega.
-- Posições para amamentar com conforto.
-- O que esperar dos primeiros dias e da descida do leite.
-- Uso de chupeta e mamadeira e seus possíveis impactos.
-- Sinais que merecem avaliação logo nos primeiros dias.
+<!-- 3. Como a consultoria pode ajudar (preparação e aprendizado sempre primeiro) -->
+<section class="sec sec-neve" id="como-ajuda"><div class="wrap">
+<div class="cab"><p class="sobre-k">Para cada momento</p><h2>Como a consultoria de amamentação pode ajudar você?</h2><p>Seja para se preparar para a chegada do bebê, adquirir conhecimento, esclarecer dúvidas ou superar dificuldades, a consultoria oferece <strong>suporte individualizado</strong> em diferentes momentos da amamentação.</p></div>
+<ul class="ca-aj">
+<li class="ca-aj-d"><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><small>Na gestação</small><h3>Preparação para amamentar</h3><p>Orientações durante a gestação para iniciar a amamentação com mais segurança e confiança.</p></li>
+<li class="ca-aj-d"><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5c-3.5-.5-6.5 0-8.5 1.5z"/><path d="M12 6.5v13"/></svg></span><small>Para todas as mães</small><h3>Aprendizado e conhecimento</h3><p>Entenda como funciona a amamentação, a produção de leite e as necessidades do bebê.</p></li>
+<li><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span><small>Nas mamadas</small><h3>Pega e posicionamento</h3><p>Aprenda técnicas que favorecem mamadas mais confortáveis e eficientes.</p></li>
+<li><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><small>No dia a dia</small><h3>Prevenção de dificuldades</h3><p>Orientações para prevenir dores, fissuras e outros desconfortos durante a amamentação.</p></li>
+<li><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 5.5h15A1.5 1.5 0 0 1 21 7v9a1.5 1.5 0 0 1-1.5 1.5H10L5.5 21v-3.5h-1A1.5 1.5 0 0 1 3 16V7a1.5 1.5 0 0 1 1.5-1.5z"/><path d="M10 9.5a2 2 0 1 1 2.6 1.9c-.4.1-.6.5-.6.9v.4M12 14.6v.1"/></svg></span><small>Em todas as fases</small><h3>Esclarecimento de dúvidas</h3><p>Suporte profissional para compreender os desafios e as diferentes fases da amamentação.</p></li>
+<li><span class="ca-aj-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/><path d="M9.5 12.5h5M12 10v5"/></svg></span><small>Quando surgem desafios</small><h3>Manejo de dificuldades</h3><p>Avaliação e orientação diante de dores, dificuldades de sucção, alterações do freio lingual e outros desafios.</p></li>
+</ul>
+<div class="ca-msg"><span class="pn-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><p>A consultoria de amamentação <strong>não é apenas para quem enfrenta dificuldades</strong>, mas para quem deseja viver essa experiência com <strong>mais conhecimento, autonomia e confiança</strong>.</p></div>
+</div></section>
 
-## Depois do nascimento
-- Ajuste de pega e de posicionamento.
-- Avaliação da boca, da língua e dos freios do bebê.
-- Técnicas de ordenha e armazenamento do leite.
-- Orientação sobre translactação, quando indicada.
+<!-- 4. Como funciona -->
+<section class="sec sec-menta"><div class="wrap etapas-in">
+<div class="etapas-foto foto-blob"><img src="{{r}}assets/img/sala-amamentacao.webp" alt="Sala de amamentação da Family Tree, com poltrona e trocador" loading="lazy"><p class="etapas-selo"><b>Acolhimento</b><span>para mães e bebês</span></p></div>
+<div><div class="cab"><p class="sobre-k">Como funciona</p><h2>Como funciona a consultoria?</h2></div>
+<p class="ca-frase ca-frase-p">Um olhar individualizado para cada mãe e bebê.</p>
+<p class="ca-int">Durante a consulta, buscamos compreender a rotina da amamentação, as dificuldades enfrentadas e as particularidades do bebê, oferecendo <strong>orientações direcionadas às necessidades de cada família</strong>.</p>
+<ol class="etapas">
+<li><h3>Escuta e histórico</h3><p>Compreensão das dificuldades, da rotina e do histórico da amamentação.</p></li>
+<li><h3>Avaliação da mamada</h3><p>Observação da pega, do posicionamento e da dinâmica de sucção do bebê.</p></li>
+<li><h3>Avaliação da função oral</h3><p>Análise das estruturas orais e do freio lingual, quando indicada.</p></li>
+<li><h3>Orientações individualizadas</h3><p>Ajustes e estratégias direcionados às necessidades da mãe e do bebê.</p></li>
+</ol>
+<div class="acoes">{{btn:Agende sua consultoria}}</div></div>
+</div></section>
 
-## Sinais que merecem atenção
-- Dor durante toda a mamada ou machucados nas mamas.
-- Pega que escapa, estalos ou mamadas muito longas.
-- Bebê que parece sempre com fome ou ganho de peso abaixo do esperado.
+<!-- 5. Amamentação e língua presa (ligação com a frenectomia; a odontopediatria aparece como diferencial) -->
+<section class="sec" id="lingua-presa"><div class="wrap lp-fren ca-lp">
+<div class="lp-fren-foto foto-blob"><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="Dra. Fernanda Abreu, odontopediatra e consultora em aleitamento materno da Family Tree" loading="lazy"><p class="lp-fren-selo"><b>Dra. Fernanda Abreu</b><span>Odontopediatra e consultora<br>em aleitamento materno</span></p></div>
+<div class="lp-fren-tx">
+<div class="cab"><p class="sobre-k">Amamentação e língua presa</p><h2>Qual é a relação entre a língua presa e a amamentação?</h2></div>
+<p>A <strong>mobilidade da língua</strong> desempenha um papel importante na sucção e na extração do leite materno.</p>
+<p>Em alguns casos, alterações no freio lingual podem estar associadas a:</p>
+<ol class="lp-crit pn-anima">
+<li><b>1</b><span>Dificuldades na pega</span></li>
+<li><b>2</b><span>Dores durante a amamentação</span></li>
+<li><b>3</b><span>Mamadas pouco eficientes</span></li>
+</ol>
+<p>A avaliação especializada permite compreender se existe um <strong>comprometimento funcional</strong> e identificar a conduta mais adequada.</p>
+<p class="ca-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Nem toda alteração do freio lingual necessita de intervenção cirúrgica.</span></p>
+<p class="ca-ligas"><a class="liga" href="{{r}}odontopediatria/frenectomia-a-laser/">Saiba mais sobre frenectomia</a><a class="liga" href="{{r}}odontopediatria/avaliacao-lingua-presa/">Avaliação de língua presa</a></p>
+</div>
+</div></section>
 
-Nesses casos, avaliamos se a dificuldade tem relação com a [língua presa](odontopediatria/avaliacao-lingua-presa) ou se existem outras causas que podem ser ajustadas com orientação. Trabalhamos em conjunto com o pediatra do bebê e, quando necessário, com fonoaudiólogos.
-
-? Quando procurar o preparo para a amamentação?
-! Ainda na gestação, para se preparar, ou a qualquer momento depois do nascimento, sempre que houver dor, insegurança ou dificuldade.
-? A consulta substitui o pediatra?
-! Não. Ela complementa o acompanhamento pediátrico.
-? Toda dificuldade para mamar é por causa do freio da língua?
-! Não. Pega, posição, fluxo de leite e outras condições também influenciam. A avaliação busca a causa real.
+<!-- 6. Chamada final para agendamento -->
+<section class="sec ca-fim-sec">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:8%;--s:14px;--d:0s;--c:#f39aa6"></span><span style="--x:27%;--s:9px;--d:-5s"></span><span style="--x:50%;--s:12px;--d:-9s;--c:#c7a3d6"></span><span style="--x:72%;--s:10px;--d:-3s;--c:#f39aa6"></span><span style="--x:91%;--s:15px;--d:-11s"></span></div>
+<div class="wrap ca-fim">
+<span class="pn-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span>
+<h2>Você não precisa enfrentar os desafios da amamentação sozinha.</h2>
+<p>Conte com acompanhamento especializado em um ambiente acolhedor, preparado para receber mães e bebês.</p>
+<p class="ca-fim-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Unidades <a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a> – São Paulo</span></p>
+<div class="acoes">{{btn:Agende sua consultoria}}</div>
+</div></section>
 
 === odontopediatria/avaliacao-lingua-presa
 tipo: servico
@@ -471,7 +531,7 @@ lead: Avaliação especializada do freio lingual, considerando a mobilidade da l
 img: amamentacao.webp|Mães com seus bebês na Family Tree
 wa: Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.
 equipe: fernanda-abreu
-rel: odontopediatria/frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta-bebe
+rel: odontopediatria/frenectomia-a-laser, consultoria-de-amamentacao, odontopediatria/primeira-consulta-bebe
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo lp- no CSS). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Topo -->
@@ -667,7 +727,7 @@ rel: odontopediatria/frenectomia-a-laser, amamentacao, odontopediatria/primeira-
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/frenectomia-a-laser,amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/frenectomia-a-laser,consultoria-de-amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Como saber se meu bebê tem língua presa?
 ! Dificuldades na pega, dores durante a amamentação e limitação dos movimentos da língua podem motivar uma investigação. O diagnóstico depende de uma avaliação anatômica e funcional.
@@ -702,7 +762,7 @@ lead: Procedimento realizado com laser de alta potência para a liberação do f
 img: laser-alta-potencia.webp|Equipamento de laser de alta potência usado na frenectomia
 wa: Olá! Meu filho recebeu indicação de frenectomia e gostaria de agendar uma avaliação.
 equipe: fernanda-abreu
-rel: odontopediatria/avaliacao-lingua-presa, amamentacao, odontopediatria/primeira-consulta-bebe
+rel: odontopediatria/avaliacao-lingua-presa, consultoria-de-amamentacao, odontopediatria/primeira-consulta-bebe
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo fl- no CSS; reaproveita peças lp- e pn-). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Fotos: quando houver, troque a do topo por uma da Dra. Fernanda ao lado do laser e use uma de avaliação de bebê no colo da mãe. -->
@@ -923,7 +983,7 @@ rel: odontopediatria/avaliacao-lingua-presa, amamentacao, odontopediatria/primei
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/avaliacao-lingua-presa,amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/avaliacao-lingua-presa,consultoria-de-amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? O que é frenectomia lingual a laser?
 ! É um procedimento cirúrgico que utiliza laser de alta potência para liberar o freio lingual quando ele compromete a mobilidade e a função da língua.

@@ -40,7 +40,7 @@ desc: Veja os sinais de língua presa em bebês, por que a aparência do freio n
 img: amamentacao.webp|Famílias com seus bebês
 wa: Olá! Li o artigo sobre língua presa e gostaria de agendar uma avaliação.
 revisor: fernanda-abreu
-rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, amamentacao
+rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, consultoria-de-amamentacao
 ref: O'Shea JE et al. Frenotomy for tongue-tie in newborn infants. Cochrane Database of Systematic Reviews, 2017.
 ---
 > Língua presa é suspeitada quando o freio limita o movimento da língua e isso prejudica uma função, como mamar. Só olhar o freio não basta: o diagnóstico combina anatomia, mobilidade, mamada e história do bebê.
