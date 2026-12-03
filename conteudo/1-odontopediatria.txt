@@ -714,7 +714,6 @@ rel: odontopediatria/avaliacao-lingua-presa, amamentacao, odontopediatria/primei
 <h1>Frenectomia lingual <span class="brilho">a laser</span></h1>
 <p class="lead">Procedimento realizado com <strong>laser de alta potência</strong> para a liberação do freio lingual, com <strong>avaliação funcional</strong>, <strong>planejamento individualizado</strong> e <strong>acompanhamento especializado</strong> de bebês e crianças.</p>
 <div class="acoes">{{btn:Agendar avaliação}}<a class="liga" href="#procedimento">Como funciona o procedimento</a></div>
-<p class="lp-enc fl-enc"><span class="fl-enc-ft" aria-hidden="true"><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="" width="58" height="58" loading="lazy"></span><span>Procedimento realizado pela <strong>Dra. Fernanda Abreu</strong>, odontopediatra habilitada em laser e consultora em aleitamento materno.</span></p>
 </div>
 <div class="lp-foto fl-foto">
 <img src="{{r}}assets/img/laser-alta-potencia.webp" alt="Equipamento de laser de alta potência usado na frenectomia da Family Tree" width="828" height="580" fetchpriority="high">
@@ -735,7 +734,7 @@ rel: odontopediatria/avaliacao-lingua-presa, amamentacao, odontopediatria/primei
 <div class="lp-def-tx fl-def-tx">
 <p class="lp-k">O procedimento</p>
 <p class="fl-frase pn-anima">A frenectomia lingual é um procedimento cirúrgico indicado quando o freio <mark class="fl-marca">restringe os movimentos da língua</mark> e <mark class="fl-marca">compromete sua função</mark>.</p>
-<p>Na Family Tree, o procedimento é realizado pela <strong>Dra. Fernanda Abreu</strong>, odontopediatra, habilitada em laser e consultora em aleitamento materno, unindo <strong>conhecimento técnico</strong>, <strong>tecnologia</strong> e <strong>cuidado individualizado</strong>.</p>
+<p class="fl-quem"><a class="fl-enc-ft" href="#profissional" aria-label="Conheça a Dra. Fernanda Abreu"><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="" width="72" height="72" loading="lazy"></a><span>Na Family Tree, o procedimento é realizado pela <strong>Dra. Fernanda Abreu</strong>, odontopediatra, habilitada em laser e consultora em aleitamento materno, unindo <strong>conhecimento técnico</strong>, <strong>tecnologia</strong> e <strong>cuidado individualizado</strong>.</span></p>
 <p class="fl-busca">Também é procurada como <em>cirurgia de língua presa</em>, <em>cirurgia do freio lingual</em> ou <em>frenotomia a laser</em>. A técnica mais adequada é definida na avaliação.</p>
 </div>
 <figure class="lp-lingua fl-lingua" data-lingua data-m="presa">

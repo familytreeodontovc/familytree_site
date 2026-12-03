@@ -182,10 +182,10 @@ function Menu($r, $x) {
   @"
 <nav class="nav" id="menu" aria-label="Principal">
 <div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil','odontopediatria/primeira-consulta-bebe','odontopediatria/nascimento-primeiros-dentes','odontopediatria/pre-natal-odontologico'))</ul></div>
+<div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('amamentacao'))<li><a href='${r}odontopediatria/avaliacao-lingua-presa/'>Avaliação de Frenectomia Lingual</a></li>$(& $li @('odontopediatria/frenectomia-a-laser'))</ul></div>
+<div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/pre-natal-odontologico','odontopediatria/primeira-consulta-bebe','odontopediatria/nascimento-primeiros-dentes','odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil'))</ul></div>
 <div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
-<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil','estetica-e-saude-bucal-adolescentes'))</ul></div>
-<div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('amamentacao','odontopediatria/avaliacao-lingua-presa','odontopediatria/frenectomia-a-laser'))</ul></div></div></div></div>
+<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','traumatismo-dentario-infantil','ortopedia-funcional-dos-maxilares','ortodontia-infantil','estetica-e-saude-bucal-adolescentes'))</ul></div></div></div></div>
 <div><button aria-expanded="false">A clínica $ICHEV</button><div class="drop"><div class="wrap">
 <div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
 <div><h3>Unidades</h3><ul>$(& $li @('odontopediatra-faria-lima','odontopediatra-vila-clementino'))</ul></div></div></div></div>
@@ -273,7 +273,7 @@ function Html-Livre($x, $r) {
   & {
     & {
       $h = $x.corpo
-      $h = [regex]::Replace($h, '\{\{topo:([^}]+)\}\}', { param($m) $a = $m.Groups[1].Value -split '\|'; Topo $x $r $a[0] $a[1] $a[2] $a[3] })
+      $h = [regex]::Replace($h, '\{\{topo:([^}]+)\}\}', { param($m) $a = $m.Groups[1].Value -split '\|'; Topo $x $r $a[0] $a[1] $a[2] $a[3] ($a[4] -ne 'sem-botao') })
       $h = [regex]::Replace($h, '\{\{btn:([^}]+)\}\}', { param($m) Btn $m.Groups[1].Value $x.wa })
       $h = $h.Replace('{{migas}}', (Migas $x $r))
       $h = [regex]::Replace($h, '\{\{grade:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Card $_ $r }) -join '' })

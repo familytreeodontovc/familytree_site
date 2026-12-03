@@ -385,7 +385,7 @@ title: Central de conhecimento em odontopediatria | Family Tree
 desc: Respostas claras para dúvidas de pais sobre bebês, língua presa, autismo, medo de dentista, cárie, canal e traumas dentários.
 wa: Olá! Estou lendo os artigos do site e gostaria de tirar uma dúvida.
 ---
-{{topo:Central de conhecimento|Respostas para dúvidas reais das famílias, com revisão dos profissionais da clínica.}}
+{{topo:Central de conhecimento|Respostas para dúvidas reais das famílias, com revisão dos profissionais da clínica.|||sem-botao}}
 <section class="sec"><div class="wrap"><p style="margin-bottom:36px"><label for="q" class="reg">Pesquisar artigos</label><input id="q" class="pesq" type="search" placeholder="Ex.: língua presa, medo, canal" data-pesq=".art"></p>
 <div class="arts">{{artigos:99}}</div><p data-vazio hidden>Nenhum artigo com essas palavras. Pergunte para a equipe pelo WhatsApp.</p></div></section>
 
