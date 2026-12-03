@@ -153,7 +153,7 @@
   }
 
   // Abas (fases do crescimento). As da frenectomia têm script próprio, no fim do arquivo.
-  $$('[role=tablist]').filter(l => !l.closest('[data-tec],[data-passos]')).forEach(l => {
+  $$('[role=tablist]').filter(l => !l.closest('[data-tec],[data-passos],[data-apar],[data-perfil],[data-venn]')).forEach(l => {
     const t = $$('[role=tab]', l);
     const sel = k => t.forEach((x, i) => { x.setAttribute('aria-selected', i === k); x.tabIndex = i === k ? 0 : -1; const pn = $('#' + x.getAttribute('aria-controls')); pn.hidden = i !== k; if (i === k) { pn.classList.remove('troca'); void pn.offsetWidth; pn.classList.add('troca'); } });
     t.forEach((x, i) => { x.onclick = () => sel(i); x.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = (i + d + t.length) % t.length; sel(n); t[n].focus(); } }; });
@@ -388,10 +388,12 @@
       const on = bs.filter(b => b.getAttribute('aria-pressed') === 'true'), k = on.length;
       n.textContent = k; S.style.setProperty('--p', k / tot); S.classList.toggle('tem', k > 0);
       const an = n.closest('.lp-anel'); an.classList.remove('pop'); void an.offsetWidth; an.classList.add('pop');
+      // Textos próprios de cada página: data-tx1 (1 ou 2 sinais), data-tx3 (3 ou mais) e data-msg (início da mensagem); {n} vira "2 sinais"
+      const qt = `<strong>${k} ${k === 1 ? 'sinal' : 'sinais'}</strong>`, d = S.dataset;
       tx.innerHTML = !k ? msg0
-        : k < 3 ? `Você marcou <strong>${k} ${k === 1 ? 'sinal' : 'sinais'}</strong>. Eles podem ter diferentes causas, e uma avaliação ajuda a entender a origem da dificuldade.`
-        : `Você marcou <strong>${k} sinais</strong>. Quando vários sinais aparecem juntos, uma avaliação especializada pode trazer clareza e mais conforto para vocês dois.`;
-      const m = ['Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.'];
+        : k < 3 ? (d.tx1 || 'Você marcou {n}. Eles podem ter diferentes causas, e uma avaliação ajuda a entender a origem da dificuldade.').replace('{n}', qt)
+        : (d.tx3 || 'Você marcou {n}. Quando vários sinais aparecem juntos, uma avaliação especializada pode trazer clareza e mais conforto para vocês dois.').replace('{n}', qt);
+      const m = [d.msg || 'Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.'];
       if (k) m.push('', 'Tenho percebido:', ...on.map(b => '• ' + b.textContent.trim()));
       if (btn) btn.href = 'https://wa.me/5511975758205?text=' + encodeURIComponent(m.join('\n'));
     };
@@ -474,5 +476,81 @@
     const tabs = $$('[role=tab]', P), ps = $$('[role=tabpanel]', P);
     const a = abas(P, tabs, i => { ps.forEach((x, j) => x.hidden = j !== i); tabs.forEach((t, j) => t.parentElement.classList.toggle('feito', j < i)); P.style.setProperty('--k', i); }, 5500);
     $$('[data-pas]', P).forEach(b => b.addEventListener('click', () => a.toca(a.atual() + +b.dataset.pas)));
+  }
+
+  // Ortodontia: tipos de aparelho (o sorriso da ilustração muda conforme o aparelho)
+  const A = $('[data-apar]');
+  if (A) {
+    const tabs = $$('[role=tab]', A), txs = $$('[data-ap-tx]', A), p = $('[role=tabpanel]', A);
+    abas(A, tabs, i => { const t = tabs[i].dataset.a; A.dataset.a = t; txs.forEach(x => x.hidden = x.dataset.apTx !== t); p.setAttribute('aria-labelledby', tabs[i].id); }, 6000);
+  }
+
+  // Ortopedia: maxilares de perfil (tipos de mordida e estímulos do aparelho) e diagrama ortodontia x ortopedia
+  $$('[data-perfil],[data-venn]').forEach(B => {
+    const tabs = $$('[role=tab]', B), txs = $$('[data-pf-tx],[data-vn-tx]', B);
+    abas(B, tabs, i => { const v = tabs[i].dataset.v; B.dataset.v = v; txs.forEach(x => x.hidden = (x.dataset.pfTx || x.dataset.vnTx) !== v); }, B.dataset.venn !== undefined ? 5000 : 6500);
+  });
+})();
+
+/* Ortodontia infantil: mito ou verdade, dentes por idade e escaneamento iTero */
+(() => {
+  const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ao = (el, fn, th = .4) => { if (!('IntersectionObserver' in window)) return fn(); const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(); o.disconnect(); } }), { threshold: th }); o.observe(el); };
+
+  // Mito ou verdade: o cartão vira ao toque
+  const M = $('[data-mito] button');
+  if (M) M.addEventListener('click', () => M.setAttribute('aria-pressed', M.getAttribute('aria-pressed') !== 'true'));
+
+  // Dentes por idade: a arcada mostra dentes de leite e permanentes conforme a idade escolhida
+  const I = $('[data-idade]');
+  if (I) {
+    const r = $('input', I), n = $('[data-id-n]', I), fs = $$('[data-fase]', I), ds = $$('.ot', I), cp = $('[data-id-perm]', I), cl = $('[data-id-leite]', I);
+    const poe = () => {
+      const a = +r.value; let per = 0, lei = 0;
+      n.textContent = a; r.setAttribute('aria-valuetext', a + ' anos');
+      I.style.setProperty('--v', (a - r.min) / (r.max - r.min)); I.classList.toggle('sete', a === 7);
+      ds.forEach(d => {
+        const p = +d.dataset.p, l = d.dataset.l === '1', e = a >= p ? 'perm' : l ? 'leite' : 'aus';
+        d.setAttribute('class', 'ot ' + e + (e === 'leite' && a === p - 1 ? ' mole' : ''));
+        per += e === 'perm'; lei += e === 'leite';
+      });
+      cp.textContent = per; cl.textContent = lei;
+      const f = fs.filter(x => +x.dataset.fase <= a).pop();
+      fs.forEach(x => x.hidden = x !== f);
+      n.parentElement.classList.remove('pop'); void n.offsetWidth; n.parentElement.classList.add('pop');
+    };
+    r.addEventListener('input', poe); poe();
+  }
+
+  // Escaneamento: a "varinha" percorre a arcada e os dentes ganham forma; depois, a simulação alinha os dentes
+  const S = $('[data-scan]');
+  if (S) {
+    const rota = $('#orRota', S), va = $('.or-scan-varinha', S), pc = $('[data-scan-n]', S), ds = $$('.it-d', S), bts = $$('[data-modo]', S), tot = rota.getTotalLength();
+    // posição de cada dente ao longo da arcada (0 = um lado, 1 = o outro)
+    const pos = ds.map(d => { const m = d.parentNode.transform.baseVal[0].matrix; return (Math.atan2(m.e - 200, 232 - m.f) / 1.28 + 1) / 2; });
+    const modo = m => { S.dataset.s = m; bts.forEach(b => b.setAttribute('aria-pressed', b.dataset.modo === m)); };
+    let raf = null;
+    const desenha = p => {
+      const q = rota.getPointAtLength(p * tot);
+      va.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`);
+      ds.forEach((d, i) => d.classList.toggle('ok', pos[i] <= p + .02));
+      pc.textContent = Math.round(p * 100);
+    };
+    const escaneia = () => {
+      cancelAnimationFrame(raf); modo('atual'); S.classList.add('rodando'); S.classList.remove('feito');
+      if (calmo) { desenha(1); S.classList.replace('rodando', 'feito'); return; }
+      const t0 = performance.now(), dur = 4200;
+      const passo = t => {
+        const p = Math.min((t - t0) / dur, 1); desenha(p);
+        if (p < 1) raf = requestAnimationFrame(passo);
+        else { S.classList.replace('rodando', 'feito'); setTimeout(() => { if (S.classList.contains('feito') && !S.dataset.tocou) modo('plan'); }, 1300); }
+      };
+      raf = requestAnimationFrame(passo);
+    };
+    desenha(0);
+    bts.forEach(b => b.addEventListener('click', () => { S.dataset.tocou = 1; if (!S.classList.contains('feito')) { cancelAnimationFrame(raf); desenha(1); S.classList.remove('rodando'); S.classList.add('feito'); } modo(b.dataset.modo); }));
+    $('[data-scan-de]', S).addEventListener('click', () => { delete S.dataset.tocou; escaneia(); });
+    ao(S, escaneia, .45);
   }
 })();

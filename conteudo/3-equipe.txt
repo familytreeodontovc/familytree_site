@@ -68,7 +68,7 @@ foto: equipe-juliana-camargo.webp
 area: Ortodontia e ortopedia facial
 cat: orto adultos
 resumo: Atua em ortodontia, ortopedia facial dos maxilares e Invisalign®.
-servicos: ortodontia-infantil, ortopedia-funcional-dos-maxilares, invisalign
+servicos: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, invisalign
 ---
 - Cirurgiã-dentista pela Unicamp
 - Especialização em Ortodontia e Ortopedia Facial dos Maxilares pela SPO
@@ -84,7 +84,7 @@ foto: equipe-flavia-caires.webp
 area: Ortodontia e Invisalign®
 cat: orto adultos
 resumo: Atua em ortodontia, ortopedia facial e tratamentos com Invisalign® para crianças, adolescentes e adultos.
-servicos: invisalign, ortodontia-infantil, ortopedia-funcional-dos-maxilares
+servicos: invisalign, odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares
 ---
 - Cirurgiã-dentista pela USP
 - Bolsa mérito acadêmico USP/Universidade do Porto

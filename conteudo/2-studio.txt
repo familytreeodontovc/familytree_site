@@ -12,7 +12,7 @@ lead: Alinhadores transparentes e removíveis, com planejamento digital e acompa
 img: estrutura-tecnologia.png|Dentista faz escaneamento intraoral iTero em uma menina
 wa: Olá! Gostaria de informações sobre o tratamento com Invisalign®.
 equipe: flavia-caires, juliana-camargo
-rel: ortodontia-infantil, ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
+rel: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
 ---
 > Invisalign® é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
 
@@ -29,7 +29,7 @@ Os alinhadores permitem comer, escovar os dentes e usar fio dental normalmente, 
 - Adultos que buscam um tratamento discreto.
 - Diferentes problemas de alinhamento e de mordida, conforme avaliação.
 
-Alguns casos são mais previsíveis com aparelho fixo, e isso é dito com clareza na avaliação. Saiba mais sobre a [ortodontia](ortodontia-infantil).
+Alguns casos são mais previsíveis com aparelho fixo, e isso é dito com clareza na avaliação. Saiba mais sobre a [ortodontia](odontopediatria/ortodontia-infantil).
 
 ## Cuidados durante o tratamento
 Retire os alinhadores para comer e beber qualquer coisa além de água, escove os dentes antes de recolocá-los e mantenha as consultas de prevenção e limpeza em dia.

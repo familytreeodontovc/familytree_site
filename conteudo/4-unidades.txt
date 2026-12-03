@@ -61,7 +61,7 @@ Recebemos famílias da Vila Clementino, Moema, Vila Mariana, Chácara Klabin, Sa
 - [Avaliação de língua presa](odontopediatria/avaliacao-lingua-presa)
 - [Adaptação para crianças com medo](dentista-infantil-com-medo)
 - [Prevenção e limpeza](prevencao-e-limpeza-infantil)
-- [Ortopedia funcional dos maxilares](ortopedia-funcional-dos-maxilares)
+- [Ortopedia funcional dos maxilares](odontopediatria/ortopedia-funcional-dos-maxilares)
 
 ? Qual é a estação de metrô mais próxima?
 ! Hospital São Paulo.

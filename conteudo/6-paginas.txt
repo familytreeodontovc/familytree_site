@@ -59,7 +59,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 
 <section class="sec sec-neve"><div class="wrap">
 <div class="cab"><h2>Odontopediatria especializada em diferentes necessidades</h2></div>
-<div class="dests">{{destaques:odontopediatria/frenectomia-a-laser,odontopediatria/primeira-consulta-bebe,dentista-para-autismo,prevencao-e-limpeza-infantil,sedacao-infantil,tratamento-de-caries-infantil,traumatismo-dentario-infantil,ortodontia-infantil,invisalign}}</div>
+<div class="dests">{{destaques:odontopediatria/frenectomia-a-laser,odontopediatria/primeira-consulta-bebe,dentista-para-autismo,prevencao-e-limpeza-infantil,sedacao-infantil,tratamento-de-caries-infantil,traumatismo-dentario-infantil,odontopediatria/ortodontia-infantil,invisalign}}</div>
 <p style="margin-top:32px"><a class="liga" href="{{r}}odontopediatria/">Todos os cuidados em odontopediatria</a></p>
 </div></section>
 
@@ -220,9 +220,9 @@ wa: Olá! Gostaria de agendar uma consulta com odontopediatra.
 - Frenectomia a laser | odontopediatria/frenectomia-a-laser | laser
 }}
 {{pilar:04|ortodontia|Ortodontia e desenvolvimento facial|Acompanhamento do crescimento, desenvolvimento dos maxilares e posicionamento dos dentes.|ortodontia-adolescente.webp|Adolescente sorrindo com aparelho ortodôntico|azul
-- Ortodontia infantil | ortodontia-infantil | ortodontia
-- Ortopedia funcional dos maxilares | ortopedia-funcional-dos-maxilares | ortopedia
-- Aparelhos ortodônticos | ortodontia-infantil | aparelho | Aparelhos fixos ou removíveis, indicados conforme a idade, a fase da dentição e o objetivo do tratamento.
+- Ortodontia infantil | odontopediatria/ortodontia-infantil | ortodontia
+- Ortopedia funcional dos maxilares | odontopediatria/ortopedia-funcional-dos-maxilares | ortopedia
+- Aparelhos ortodônticos | odontopediatria/ortodontia-infantil | aparelho | Aparelhos fixos ou removíveis, indicados conforme a idade, a fase da dentição e o objetivo do tratamento.
 - Invisalign® | invisalign | invisalign
 }}
 

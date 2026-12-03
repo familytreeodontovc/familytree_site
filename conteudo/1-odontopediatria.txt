@@ -1471,93 +1471,594 @@ Protetores bucais em esportes de contato, cadeirinha adequada no carro e atenç�
 ? Um trauma no dente de leite pode afetar o permanente?
 ! Pode, porque o permanente está se formando bem perto. Por isso o acompanhamento é importante.
 
-=== ortopedia-funcional-dos-maxilares
+=== odontopediatria/ortopedia-funcional-dos-maxilares
 tipo: servico
 marca: odonto
-fase: Para crianças
-nome: Aparelhos e desenvolvimento da mordida
-resumo: Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.
-pontos: O momento certo|Acompanhar o crescimento permite intervir na hora certa e reconhecer quando é melhor esperar.; Olhar para as funções|Respiração, mastigação, deglutição e hábitos influenciam a mordida.; Especialistas em ortodontia|Avaliação com ortodontistas e planejamento digital quando indicado.
-title: Aparelho infantil e desenvolvimento da mordida em São Paulo
-desc: Ortopedia funcional e ortodontia para crianças em São Paulo: acompanhamento do crescimento, mordida cruzada, mordida aberta, hábitos e o momento certo para usar aparelho.
-h1: Aparelhos e desenvolvimento da mordida
-lead: Nem toda criança precisa de aparelho cedo. Uma boa avaliação mostra quando, como e por quê.
-img: ortodontia-5-anos.webp|Menino de cinco anos acena, com imagem de avaliação ortodôntica ao lado
-wa: Olá! Gostaria de agendar uma avaliação da mordida do meu filho.
+fase: Para crianças em crescimento
+topo: proprio
+nome: Ortopedia funcional dos maxilares
+resumo: Acompanhamento do crescimento dos maxilares e das funções orais, com intervenções que buscam favorecer o equilíbrio da mordida durante a infância.
+title: Ortopedia Funcional dos Maxilares em São Paulo | Family Tree
+desc: Ortopedia Funcional dos Maxilares infantil em São Paulo. Avaliação do crescimento facial, desenvolvimento da mordida e aparelhos funcionais.
+h1: Ortopedia Funcional dos Maxilares
+lead: Acompanhamento do crescimento e desenvolvimento dos maxilares, com intervenções que buscam favorecer o equilíbrio da mordida, da mastigação e das funções orais durante a infância.
+img: ortodontia-5-anos.webp|Menino de cinco anos acena, ao lado de uma avaliação da mordida
+wa: Olá! Gostaria de agendar uma avaliação de ortopedia funcional dos maxilares para o meu filho.
 equipe: flavia-caires, juliana-camargo
-rel: ortodontia-infantil, prevencao-e-limpeza-infantil, invisalign
+rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontopediatria/primeira-consulta
 ---
-> A ortopedia funcional dos maxilares acompanha o crescimento dos ossos da face e as funções de mastigar, engolir e respirar. A ortodontia movimenta os dentes. Na infância, as duas se complementam. A primeira avaliação costuma ser recomendada entre cinco e sete anos, ou antes se houver sinais.
+<!-- Página com layout próprio (topo: proprio, prefixo of- no CSS; reaproveita peças or-, pn-, lp- e fl-). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Fotos: quando houver, troque a do topo por uma foto real de aparelho ortopédico funcional, de avaliação da mordida ou de criança em tratamento na Family Tree. -->
+<!-- 1. Topo -->
+<section class="heroi lp-heroi of-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:6%;--s:13px;--d:0s"></span><span style="--x:22%;--s:9px;--d:-6s;--c:#c7a3d6"></span><span style="--x:41%;--s:12px;--d:-10s"></span><span style="--x:60%;--s:9px;--d:-3s;--c:#81C06B"></span><span style="--x:78%;--s:15px;--d:-12s"></span><span style="--x:93%;--s:10px;--d:-8s;--c:#c7a3d6"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para crianças em crescimento</span>
+<h1>Ortopedia Funcional <span class="brilho">dos Maxilares</span></h1>
+<p class="lead">Acompanhamento do <strong>crescimento e desenvolvimento dos maxilares</strong>, com intervenções que buscam favorecer o equilíbrio da <strong>mordida, da mastigação e das funções orais</strong> durante a infância.</p>
+<div class="acoes">{{btn:Agendar avaliação}}<a class="liga" href="#sinais">Quando procurar?</a></div>
+</div>
+<div class="lp-foto of-foto">
+<img src="{{r}}assets/img/ortodontia-5-anos.webp" alt="Menino de cinco anos acena, ao lado de uma avaliação da mordida na Family Tree" fetchpriority="high">
+<p class="pn-chip c1 of-chip-cr"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4M19 4v3.5M19 4h-3.5"/></svg></i><span><b>Crescimento facial</b><small>Acompanhado desde a infância</small></span></p>
+<p class="pn-chip c2 of-chip-ap"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></i><span><b>Aparelhos funcionais</b><small>Individualizados para cada criança</small></span></p>
+</div>
+</div></section>
 
-Durante a infância, os maxilares crescem e os dentes de leite dão lugar aos permanentes. É uma fase de grandes mudanças, e algumas alterações de mordida podem ser orientadas com mais facilidade enquanto o crescimento acontece. Outras podem esperar. Saber diferenciar é o papel da avaliação.
+<!-- 2. Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls of-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4M19 4v3.5M19 4h-3.5"/></svg></span><div><strong>Crescimento e desenvolvimento</strong><span>Acompanhamento do crescimento dos maxilares e do desenvolvimento facial da criança.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><div><strong>Intervenção precoce</strong><span>Identificação de alterações da mordida e das funções orais ainda durante a fase de crescimento.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><strong>Aparelhos funcionais</strong><span>Dispositivos individualizados que utilizam estímulos funcionais para auxiliar no tratamento das alterações identificadas.</span></div></li>
+</ul></div></section>
 
-## Sinais para avaliar
-- Mordida cruzada, aberta ou muito profunda.
-- Queixo muito à frente ou muito para trás.
-- Respiração predominantemente pela boca ou ronco frequente.
-- Sucção prolongada de dedo ou chupeta.
-- Perda precoce de dentes de leite.
-- Mastigação de um lado só.
+<!-- 3. Quadro verde -->
+<section class="sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span><p class="sobre-k">A especialidade</p><h2>Mais do que dentes: o crescimento da face</h2></div>
+<div class="of-filo-tx"><p class="filo-tx">A Ortopedia Funcional dos Maxilares é uma <strong>especialidade odontológica</strong> que atua na <strong>prevenção e no tratamento</strong> de alterações relacionadas ao crescimento dos maxilares, à mordida e às funções orais. Na Family Tree, <strong>acompanhamos o desenvolvimento infantil</strong> para identificar quando uma intervenção pode ser necessária.</p>
+<p class="or-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span>Essa definição está alinhada ao escopo da especialidade reconhecida pelo <strong>Conselho Federal de Odontologia</strong>.</span></p></div></div>
+</div></section>
 
-## Como trabalhamos
-1. **Avaliação.** Mordida, funções, hábitos e crescimento, com exames quando necessários.
-2. **Planejamento.** Definimos se é o momento de intervir ou de acompanhar.
-3. **Tratamento.** Aparelhos ortopédicos móveis ou fixos, mantenedores de espaço ou outras opções, conforme o caso.
-4. **Acompanhamento.** Revisões periódicas ao longo da troca dos dentes.
+<!-- 4. Quando procurar (sinais marcáveis, com envio pelo WhatsApp) -->
+<section class="sec sec-neve of-si-sec" id="sinais"><div class="wrap">
+<div class="cab"><p class="sobre-k">Fique atento</p><h2>Quando procurar a Ortopedia Funcional dos Maxilares?</h2><p>Mordida cruzada infantil, queixo projetado, respiração pela boca... Toque no que você tem percebido no seu filho e envie a lista para a nossa equipe.</p></div>
+<div class="lp-sinais or-sinais of-sinais" data-sinais data-msg="Olá! Gostaria de agendar uma avaliação de ortopedia funcional dos maxilares para o meu filho." data-tx1="Você marcou {n}. Uma avaliação especializada ajuda a entender a origem e o momento de cuidar." data-tx3="Você marcou {n}. Quando vários sinais aparecem juntos, uma avaliação durante a fase de crescimento é especialmente recomendada.">
+<div class="lp-s-grupos">
+<div class="lp-s-g"><h3><span aria-hidden="true">01</span>Na mordida</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="5" height="8" rx="2"/><rect x="16" y="8" width="5" height="8" rx="2"/><path d="M10 12h4M11.5 10.5 10 12l1.5 1.5M12.5 10.5 14 12l-1.5 1.5"/></svg></i><span>Falta de espaço para os dentes permanentes</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">02</span>No rosto e nos maxilares</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3c-2 3-2 6 0 8-1 2-1 4 1 5 0 2 2 4 6 4"/><path d="M15 17h5M18 15l2 2-2 2"/></svg></i><span>Queixo muito projetado para frente</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-2 3-2 6 0 8-1 2-1 4 1 5-1 2-3 4-5 4"/><path d="M8 17H3M5 15l-2 2 2 2"/></svg></i><span>Mandíbula aparentemente retraída</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4"/></svg></i><span>Alterações no crescimento dos maxilares</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">03</span>Nas funções e nos hábitos</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldades na mastigação</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h7M4 13h9M4 17h6"/><ellipse cx="17" cy="13" rx="3.5" ry="2.5"/></svg></i><span>Respiração predominantemente pela boca</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span>Alterações no posicionamento da língua</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M12 13v3"/><rect x="8" y="16" width="8" height="4" rx="2"/></svg></i><span>Hábitos prolongados de chupeta ou sucção digital</span></button></li>
+</ul></div>
+</div>
+<aside class="lp-res" aria-live="polite">
+<div class="lp-anel" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="lp-anel-p" cx="60" cy="60" r="52"/></svg><span><b data-sinais-n>0</b><small>de 11 sinais</small></span></div>
+<p class="lp-res-tx" data-sinais-tx>Toque nos sinais que você tem observado. Depois, envie a lista para a nossa equipe pelo WhatsApp.</p>
+{{btn:Enviar para a equipe}}
+<p class="lp-res-obs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Essas características podem motivar uma avaliação especializada, mas não determinam, isoladamente, a necessidade de aparelho.</span></p>
+</aside>
+</div>
+</div></section>
 
-## Um cuidado em equipe
-Quando a respiração ou a fala estão envolvidas, o cuidado pode incluir otorrinolaringologista e fonoaudiólogo. Conversamos com esses profissionais para que o tratamento faça sentido no conjunto.
+<!-- 5. A importância de acompanhar o crescimento (perfil dos maxilares, interativo) -->
+<section class="sec of-cr-sec" id="crescimento"><div class="wrap of-cr">
+<div class="of-cr-tx">
+<div class="cab"><p class="sobre-k">O momento certo</p><h2>A importância de acompanhar o crescimento infantil</h2></div>
+<p class="or-qd-dest">O crescimento é uma oportunidade para intervir no momento certo.</p>
+<p>Durante a infância, <strong>os ossos da face e os maxilares ainda estão em desenvolvimento</strong>. O acompanhamento especializado permite identificar alterações precocemente e, quando indicado, utilizar recursos terapêuticos que auxiliem no <strong>desenvolvimento da mordida</strong> e no <strong>equilíbrio das funções orais</strong>.</p>
+<ul class="of-fases" aria-label="Fases acompanhadas">
+<li><b>Dentição de leite</b><span>A avaliação já pode acontecer</span></li>
+<li><b>Troca dos dentes</b><span>Maxilares em pleno crescimento</span></li>
+<li><b>Adolescência</b><span>Continuidade com a ortodontia, quando necessário</span></li>
+</ul>
+</div>
+<figure class="of-perfil of-mord" data-perfil data-v="eq">
+<div class="of-pf-tabs" role="tablist" aria-label="Relação entre os maxilares">
+<button type="button" role="tab" id="pf-eq" aria-controls="pf-mtx" aria-selected="true" data-v="eq">Em equilíbrio</button>
+<button type="button" role="tab" id="pf-ret" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="ret">Mandíbula retraída</button>
+<button type="button" role="tab" id="pf-pro" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="pro">Queixo projetado</button>
+<button type="button" role="tab" id="pf-abe" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="abe">Mordida aberta</button>
+</div>
+<div class="of-pf-cena">
+<svg viewBox="28 10 334 236" role="img" aria-labelledby="ofm-t"><title id="ofm-t">IlustraÃ§Ã£o dos maxilares vistos de perfil</title>
+<defs><linearGradient id="ofm-o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeff2"/><stop offset="1" stop-color="#f2dce3"/></linearGradient></defs>
+<g class="of-baixo">
+<path class="of-mole" d="M308 136C320 148 316 162 304 170C300 180 320 192 318 210C314 230 290 240 262 240"/>
+<path class="of-osso" fill="url(#ofm-o)" d="M50 60C48 46 72 42 76 56L90 150C98 164 116 170 142 172H252C278 170 300 182 302 200C304 216 290 226 266 226H114C80 226 58 206 56 180Z"/>
+<path class="of-lingua" d="M112 164C140 140 206 128 244 142C258 148 258 160 246 164C200 172 150 172 112 168Z"/>
+<g class="of-dentes"><rect x="100" y="144" width="40" height="28" rx="8"/><rect x="148" y="144" width="24" height="26" rx="7"/><rect x="180" y="144" width="22" height="26" rx="7"/><path d="M212 172h18l-2-28c-1-5-13-5-14 0z"/><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
+<path class="of-seta" d="M168 206l36 8M204 214l-9 3M204 214l-6-7"/>
+</g>
+<g class="of-cima">
+<path class="of-mole" d="M296 18C314 38 336 54 334 66C332 78 314 76 308 82C316 94 320 106 312 120"/>
+<path class="of-osso" fill="url(#ofm-o)" d="M94 106C94 84 132 72 192 72C242 72 274 84 286 104L282 118H96Z"/>
+<g class="of-dentes"><rect x="100" y="114" width="40" height="30" rx="8"/><rect x="148" y="114" width="24" height="28" rx="7"/><rect x="180" y="114" width="22" height="28" rx="7"/><path d="M212 114h20l-2 30c-1 6-15 6-16 0z"/><path d="M254 114h20l14 34c2 6-6 9-10 5l-24-34z"/></g>
+<path class="of-seta" d="M180 90l36 8M216 98l-9 3M216 98l-6-7"/>
+</g>
+<g class="of-baixo of-frente"><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
+</svg>
+<span class="of-pf-rot" aria-hidden="true">maxilares em crescimento</span>
+</div>
+<div class="of-pf-tx" id="pf-mtx" aria-live="polite">
+<p data-pf-tx="eq"><b>Maxilares em equilíbrio.</b> Os dentes se encaixam e a mandíbula acompanha o crescimento do maxilar superior.</p>
+<p data-pf-tx="ret" hidden><b>Mandíbula aparentemente retraída.</b> O queixo fica mais para trás em relação ao maxilar superior.</p>
+<p data-pf-tx="pro" hidden><b>Queixo muito projetado.</b> A mandíbula se posiciona à frente, e os dentes de baixo podem ficar na frente dos de cima.</p>
+<p data-pf-tx="abe" hidden><b>Mordida aberta.</b> Os dentes da frente não se tocam ao fechar a boca. Pode estar relacionada a hábitos prolongados e à posição da língua.</p>
+</div>
+<figcaption>Ilustração simplificada. A origem de cada alteração é investigada na avaliação.</figcaption>
+</figure>
+</div></section>
 
-? Qual a diferença entre ortopedia e ortodontia?
-! A ortopedia foca o crescimento dos ossos e as funções. A ortodontia movimenta os dentes. Em muitas crianças, as duas se complementam.
-? Dá para tratar ainda com dentes de leite?
-! Sim, em situações específicas, como algumas mordidas cruzadas. A avaliação define se vale intervir ou acompanhar.
-? Chupeta entorta os dentes?
-! O uso prolongado pode alterar a mordida. Quanto mais cedo o hábito é retirado, maior a chance de melhora espontânea.
+<!-- 6. Como funcionam os aparelhos ortopédicos funcionais (perfil com aparelho, interativo) -->
+<section class="sec sec-neve of-ap-sec" id="aparelhos"><div class="wrap of-cr of-cr-inv">
+<figure class="of-perfil of-func" data-perfil data-v="mus">
+<div class="of-pf-tabs" role="tablist" aria-label="Estímulos utilizados pelo aparelho funcional">
+<button type="button" role="tab" id="pf-mus" aria-controls="pf-atx" aria-selected="true" data-v="mus">Atividade muscular</button>
+<button type="button" role="tab" id="pf-pos" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="pos">Postura mandibular</button>
+<button type="button" role="tab" id="pf-fun" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="fun">Funções orais</button>
+</div>
+<div class="of-pf-cena">
+<svg viewBox="28 10 334 236" role="img" aria-labelledby="ofa-t"><title id="ofa-t">IlustraÃ§Ã£o dos maxilares vistos de perfil</title>
+<defs><linearGradient id="ofa-o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeff2"/><stop offset="1" stop-color="#f2dce3"/></linearGradient></defs>
+<g class="of-baixo">
+<path class="of-mole" d="M308 136C320 148 316 162 304 170C300 180 320 192 318 210C314 230 290 240 262 240"/>
+<path class="of-osso" fill="url(#ofa-o)" d="M50 60C48 46 72 42 76 56L90 150C98 164 116 170 142 172H252C278 170 300 182 302 200C304 216 290 226 266 226H114C80 226 58 206 56 180Z"/>
+<path class="of-lingua" d="M112 164C140 140 206 128 244 142C258 148 258 160 246 164C200 172 150 172 112 168Z"/>
+<g class="of-dentes"><rect x="100" y="144" width="40" height="28" rx="8"/><rect x="148" y="144" width="24" height="26" rx="7"/><rect x="180" y="144" width="22" height="26" rx="7"/><path d="M212 172h18l-2-28c-1-5-13-5-14 0z"/><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
+<path class="of-seta" d="M168 206l36 8M204 214l-9 3M204 214l-6-7"/>
+</g>
+<g class="of-ap"><path class="of-ap-acr" d="M98 118C130 112 200 110 232 118L236 176C200 182 130 182 100 176Z"/><path class="of-ap-fio" d="M226 132C246 126 280 126 296 138C298 148 292 156 284 158"/></g><g class="of-cima">
+<path class="of-mole" d="M296 18C314 38 336 54 334 66C332 78 314 76 308 82C316 94 320 106 312 120"/>
+<path class="of-osso" fill="url(#ofa-o)" d="M94 106C94 84 132 72 192 72C242 72 274 84 286 104L282 118H96Z"/>
+<g class="of-dentes"><rect x="100" y="114" width="40" height="30" rx="8"/><rect x="148" y="114" width="24" height="28" rx="7"/><rect x="180" y="114" width="22" height="28" rx="7"/><path d="M212 114h20l-2 30c-1 6-15 6-16 0z"/><path d="M254 114h20l14 34c2 6-6 9-10 5l-24-34z"/></g>
+<path class="of-seta" d="M180 90l36 8M216 98l-9 3M216 98l-6-7"/>
+</g>
+<g class="of-baixo of-frente"><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
+<g class="of-musc"><path d="M84 62C116 58 140 72 136 96L124 204C110 218 82 216 72 202L74 116C76 92 76 70 84 62Z"/><path class="of-musc-l" d="M92 78L84 196M108 76L98 204M122 84L112 206"/></g>
+<g class="of-ar"><path d="M356 58C346 58 338 60 332 64"/><path d="M356 70C346 70 338 70 332 70"/></g>
+<g class="of-sp"><path d="M318 200h30M340 192l8 8-8 8"/></g></svg>
+</div>
+<div class="of-pf-tx" id="pf-atx" aria-live="polite">
+<p data-pf-tx="mus"><b>Atividade muscular.</b> Os músculos da face e da mastigação participam do desenvolvimento dos maxilares e são considerados no planejamento do aparelho.</p>
+<p data-pf-tx="pos" hidden><b>Postura mandibular.</b> Alguns aparelhos orientam a posição da mandíbula, buscando favorecer a relação entre os maxilares durante o crescimento.</p>
+<p data-pf-tx="fun" hidden><b>Funções orais.</b> Respiração, deglutição, mastigação e postura da língua também fazem parte da avaliação e do tratamento.</p>
+</div>
+<figcaption>Ilustração simplificada de um aparelho funcional. O modelo é definido para cada criança.</figcaption>
+</figure>
+<div class="of-cr-tx">
+<div class="cab"><p class="sobre-k">Aparelho ortopédico infantil</p><h2>Como funcionam os aparelhos ortopédicos funcionais?</h2></div>
+<p>Os aparelhos ortopédicos funcionais são <strong>dispositivos planejados de acordo com as características de cada paciente</strong>. Eles utilizam estímulos relacionados à <strong>atividade muscular</strong>, à <strong>postura mandibular</strong> e às <strong>funções orais</strong>, buscando favorecer o equilíbrio entre dentes, maxilares e musculatura.</p>
+<p class="of-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg><span>O <strong>tipo de aparelho</strong>, o <strong>tempo de utilização</strong> e a <strong>duração do tratamento</strong> são definidos após uma avaliação individualizada.</span></p>
+<div class="acoes">{{btn:Agendar avaliação}}</div>
+</div>
+</div></section>
 
-=== ortodontia-infantil
-tipo: servico
-marca: odonto
-fase: Para adolescentes
-nome: Ortodontia
-resumo: Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.
-pontos: Avaliação completa|Dentes, mordida, crescimento e as expectativas do adolescente.; Opções para cada caso|Aparelhos fixos, móveis e alinhadores, quando indicados.; Planejamento digital|Escaneamento intraoral iTero, na maioria dos casos sem moldagem com massa.
-title: Ortodontia para adolescentes e crianças em São Paulo
-desc: Ortodontia para adolescentes e crianças em São Paulo: avaliação, aparelhos fixos e móveis, Invisalign® e escaneamento iTero. Family Tree, Faria Lima e Vila Clementino.
-h1: Ortodontia
-lead: Um sorriso alinhado e uma mordida equilibrada, com um tratamento que se encaixa na rotina do adolescente.
-img: ortodontia-adolescente.webp|Adolescente sorri com aparelho ortodôntico
-wa: Olá! Gostaria de agendar uma avaliação ortodôntica.
-equipe: flavia-caires, juliana-camargo
-rel: invisalign, ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
----
-> A ortodontia corrige a posição dos dentes e a relação entre as arcadas. Na adolescência, a maior parte dos dentes permanentes já nasceu e o crescimento ainda pode ser aproveitado. A avaliação define se é o momento de tratar, qual aparelho faz mais sentido e quanto tempo o tratamento deve levar.
+<!-- 7. Ortodontia x Ortopedia (diagrama interativo) -->
+<section class="sec of-vn-sec"><div class="wrap">
+<div class="cab"><p class="sobre-k">Entenda a diferença</p><h2>Qual a diferença entre Ortodontia e Ortopedia Funcional dos Maxilares?</h2></div>
+<div class="of-vn" data-venn data-v="orto">
+<article class="of-vn-c of-vn-a"><span class="of-vn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><h3>Ortodontia</h3>
+<ul><li>Atua no alinhamento dos dentes, na correção da mordida e nas alterações dentofaciais.</li><li>Utiliza recursos como aparelhos fixos, removíveis e alinhadores transparentes.</li></ul>
+<p><a class="liga" href="{{r}}odontopediatria/ortodontia-infantil/">Conheça nossa ortodontia</a></p></article>
+<div class="of-vn-m">
+<svg viewBox="0 0 300 200" aria-hidden="true"><circle class="of-vn-o" cx="112" cy="100" r="80"/><circle class="of-vn-f" cx="188" cy="100" r="80"/><path class="of-vn-i" d="M150 29.6A80 80 0 0 1 150 170.4A80 80 0 0 1 150 29.6Z"/><text x="80" y="104" text-anchor="middle">Ortodontia</text><text x="222" y="98" text-anchor="middle">Ortopedia</text><text x="222" y="114" text-anchor="middle">funcional</text><text class="of-vn-t" x="150" y="105" text-anchor="middle">+</text></svg>
+<div class="of-vn-bt" role="tablist" aria-label="Comparar as especialidades">
+<button type="button" role="tab" id="vn-orto" aria-controls="vn-tx" aria-selected="true" data-v="orto">Ortodontia</button>
+<button type="button" role="tab" id="vn-comum" aria-controls="vn-tx" aria-selected="false" tabindex="-1" data-v="comum">Em comum</button>
+<button type="button" role="tab" id="vn-orf" aria-controls="vn-tx" aria-selected="false" tabindex="-1" data-v="orf">Ortopedia</button>
+</div>
+<div class="of-vn-tx" id="vn-tx" aria-live="polite">
+<p data-vn-tx="orto">Foco no <strong>posicionamento dos dentes</strong> e na correção da mordida.</p>
+<p data-vn-tx="comum" hidden>As duas especialidades possuem <strong>áreas de atuação em comum</strong> e podem se complementar durante o desenvolvimento infantil.</p>
+<p data-vn-tx="orf" hidden>Foco no <strong>crescimento dos maxilares</strong>, na musculatura e nas funções orais.</p>
+</div>
+</div>
+<article class="of-vn-c of-vn-b"><span class="of-vn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><h3>Ortopedia Funcional dos Maxilares</h3>
+<ul><li>Enfatiza o crescimento dos maxilares, a atividade muscular e o equilíbrio das funções orais.</li><li>Utiliza recursos terapêuticos funcionais e aparelhos ortopédicos individualizados.</li></ul></article>
+</div>
+</div></section>
 
-O tratamento ortodôntico vai além da estética. Dentes bem posicionados são mais fáceis de limpar, a mordida fica mais equilibrada e a mastigação mais eficiente. E, para muitos adolescentes, sorrir com confiança faz diferença no dia a dia.
+<!-- 8. Como funciona o tratamento (passo a passo interativo, reaproveita fl-pas) -->
+<section class="sec fl-pas-sec or-pas-sec of-pas-sec" id="tratamento"><div class="wrap">
+<div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como funciona o tratamento na Family Tree?</h2><p>Cada etapa é explicada à família e acompanha o ritmo de crescimento da criança.</p></div>
+<div class="fl-pas" data-passos>
+<ol class="fl-pas-l" role="tablist" aria-label="Etapas do tratamento">
+<li role="presentation"><button type="button" role="tab" id="pas1" aria-controls="pasp1" aria-selected="true"><b>1</b><span>Avaliação especializada</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas2" aria-controls="pasp2" aria-selected="false" tabindex="-1"><b>2</b><span>Diagnóstico e planejamento</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas3" aria-controls="pasp3" aria-selected="false" tabindex="-1"><b>3</b><span>Confecção do aparelho</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas4" aria-controls="pasp4" aria-selected="false" tabindex="-1"><b>4</b><span>Adaptação e orientações</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas5" aria-controls="pasp5" aria-selected="false" tabindex="-1"><b>5</b><span>Acompanhamento do desenvolvimento</span></button></li>
+</ol>
+<div class="fl-pas-ps">
+<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação especializada</h3><p>Análise da mordida, do crescimento facial, da dentição e das funções orais.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Diagnóstico e planejamento</h3><p>Identificação das alterações e definição da abordagem terapêutica mais adequada.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Confecção do aparelho</h3><p>Desenvolvimento de um aparelho individualizado, quando houver indicação.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6 10v9.5h12V10"/><path d="M12 17.2s-2.5-1.4-2.5-3.1c0-1.3 1.6-1.7 2.5-.7.9-1 2.5-.6 2.5.7 0 1.7-2.5 3.1-2.5 3.1z"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 5</p><h3>Adaptação e orientações</h3><p>Acompanhamento da adaptação da criança e orientações sobre utilização, higiene e cuidados.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Acompanhamento do desenvolvimento</h3><p>Consultas periódicas para avaliar a evolução do tratamento e realizar os ajustes necessários.</p></div></div>
+</div>
+<div class="fl-pas-nav"><button type="button" data-pas="-1" aria-label="Etapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="fl-pas-bar" aria-hidden="true"><i></i></span><button type="button" data-pas="1" aria-label="Próxima etapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+</div></section>
 
-## Opções de tratamento
-- Aparelhos fixos com bráquetes metálicos ou estéticos.
-- Aparelhos móveis e ortopédicos, quando indicados.
-- Alinhadores transparentes, como o [Invisalign®](invisalign), conforme o caso.
-- Contenções para manter o resultado depois do tratamento.
+<!-- 9. Atendimento multidisciplinar (reaproveita a órbita lp-orb) -->
+<section class="sec lp-rede-sec">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:5%;--y:20%;--d:0s"></span><span style="--x:16%;--y:78%;--d:-1.4s"></span><span style="--x:31%;--y:12%;--d:-2.2s"></span><span style="--x:47%;--y:88%;--d:-.7s"></span><span style="--x:62%;--y:8%;--d:-1.9s"></span><span style="--x:79%;--y:70%;--d:-2.5s"></span><span style="--x:95%;--y:30%;--d:-1s"></span></div>
+<div class="wrap lp-rede">
+<div class="lp-rede-tx">
+<div class="cab"><p class="sobre-k">Atendimento multidisciplinar</p><h2>Um olhar que vai além dos dentes</h2></div>
+<p>O desenvolvimento facial está relacionado a diferentes funções, como <strong>respiração, mastigação, deglutição e postura da língua</strong>. Por isso, valorizamos a atuação integrada entre <strong>odontopediatras, ortodontistas, fonoaudiólogos e otorrinolaringologistas</strong>, quando necessário.</p>
+<p class="lp-rede-obs">Seu filho já é acompanhado por fonoaudiólogo ou otorrinolaringologista? Traga os relatórios para a avaliação.</p>
+</div>
+<div class="lp-orb of-orb" aria-hidden="true">
+<div class="lp-orb-c"><svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><path d="M6.5 21c0-5 2.4-9 5.5-9s5.5 4 5.5 9"/><path d="M9.5 17.5h5"/></svg><b>Seu filho</b></div>
+<div class="lp-orb-anel">
+<span style="--a:0deg"><i><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/></svg>Odontopediatria</i></span>
+<span style="--a:90deg"><i><svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0c0 3-2 4-3 6s-1 4-4 4"/><path d="M9 10a3 3 0 0 1 6 0"/></svg>Fonoaudiologia</i></span>
+<span style="--a:180deg"><i><svg viewBox="0 0 24 24"><path d="M4 9h7M4 13h9M4 17h6"/><ellipse cx="17" cy="13" rx="3.5" ry="2.5"/></svg>Otorrinolaringologia</i></span>
+<span style="--a:270deg"><i><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg>Ortodontia</i></span>
+</div>
+</div>
+</div></section>
 
-## Como funciona
-1. **Avaliação.** Dentes, mordida, crescimento, hábitos e objetivos.
-2. **Escaneamento iTero.** Registro digital da boca em 3D.
-3. **Plano de tratamento.** Apresentamos as opções, os prazos estimados e os cuidados.
-4. **Acompanhamento.** Consultas periódicas até a contenção.
+<!-- 10. Perguntas frequentes e chamada lateral -->
+<section class="sec sec-neve"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div>
+<aside class="pn-cta or-cta of-cta"><span class="pn-cta-ic or-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4M19 4v3.5M19 4h-3.5"/></svg></span><h3>Seu filho está em fase de crescimento?</h3><p>Agende uma avaliação de Ortopedia Funcional dos Maxilares e acompanhe o desenvolvimento da mordida no momento certo.</p>{{btn:Agendar avaliação}}</aside>
+</div></section>
 
-## Cuidados durante o tratamento
-Com aparelho, a higiene precisa de mais atenção. Orientamos escovação, fio dental e alimentação e acompanhamos a saúde da gengiva e o risco de cárie nas consultas de [prevenção](prevencao-e-limpeza-infantil).
+<!-- Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/ortodontia-infantil,prevencao-e-limpeza-infantil,odontopediatria/primeira-consulta}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
-? Quando é o melhor momento para usar aparelho?
-! Depende do problema e do crescimento. Algumas alterações são tratadas ainda na infância, outras na adolescência. A avaliação define.
+? O que é Ortopedia Funcional dos Maxilares?
+! É uma especialidade odontológica que atua na prevenção e no tratamento de alterações da mordida e das funções orais, considerando o crescimento dos maxilares e o equilíbrio muscular.
+? Com que idade meu filho pode iniciar o tratamento?
+! Não existe uma idade única. A avaliação pode acontecer ainda durante a dentição de leite, e o momento da intervenção depende do desenvolvimento e das necessidades da criança.
+? Crianças com dentes de leite podem usar aparelhos ortopédicos?
+! Sim. Em determinadas situações, o tratamento pode ser indicado antes do nascimento dos dentes permanentes.
+? Qual a diferença entre aparelho ortodôntico e ortopédico funcional?
+! Os aparelhos ortodônticos atuam principalmente na movimentação dentária e na correção da mordida. Os ortopédicos funcionais utilizam estímulos relacionados à musculatura, à postura e às funções orais.
+? Meu filho tem o queixo projetado para frente. O tratamento pode ajudar?
+! Dependendo da origem da alteração e da fase de crescimento, existem possibilidades terapêuticas. A avaliação especializada é fundamental para definir a abordagem adequada.
+? Meu filho respira pela boca. Devo procurar uma avaliação?
+! Sim. A respiração bucal persistente merece investigação. Dependendo da causa, pode ser necessário acompanhamento com otorrinolaringologista, fonoaudiólogo e outros profissionais.
 ? Quanto tempo dura o tratamento?
-! Varia com a complexidade de cada caso. A estimativa é apresentada depois do planejamento.
-? Adolescentes podem usar Invisalign®?
-! Muitos podem. A indicação depende do caso e do compromisso com o uso diário dos alinhadores.
-? Preciso usar contenção depois?
-! Sim. A contenção ajuda a manter os dentes na nova posição.
+! A duração varia conforme a alteração identificada, a fase de crescimento, a resposta individual e a colaboração da criança.
+? O aparelho ortopédico evita o uso de aparelho ortodôntico no futuro?
+! Não necessariamente. A intervenção precoce pode contribuir para o tratamento de determinadas alterações, mas a necessidade de ortodontia futura depende da evolução de cada caso.
+? O aparelho precisa ser utilizado durante todo o dia?
+! O período de utilização é definido individualmente pelo profissional, de acordo com o tipo de aparelho e os objetivos do tratamento.
+
+=== odontopediatria/ortodontia-infantil
+tipo: servico
+marca: odonto
+fase: Para crianças e adolescentes
+topo: proprio
+nome: Ortodontia infantil e adolescente
+resumo: Acompanhamento do desenvolvimento da dentição e da mordida, com aparelhos e alinhadores personalizados para cada fase do crescimento.
+title: Ortodontia Infantil em São Paulo – Aparelhos e Invisalign® | Family Tree
+desc: Ortodontia especializada para crianças e adolescentes em São Paulo. Aparelhos ortodônticos, Invisalign e planejamento digital com iTero.
+h1: Ortodontia infantil e adolescente
+lead: Acompanhamento especializado do desenvolvimento da dentição e da mordida, com tratamentos ortodônticos personalizados para cada fase do crescimento.
+img: blog-aparelho.webp|Adolescente sorrindo com aparelho ortodôntico
+wa: Olá! Gostaria de agendar uma avaliação ortodôntica para o meu filho.
+equipe: flavia-caires, juliana-camargo
+rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
+---
+<!-- Página com layout próprio (topo: proprio, prefixo or- no CSS; reaproveita peças pn-, lp- e fl-). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Fotos: quando houver, troque a do topo por um adolescente real da Family Tree com aparelho e coloque fotos do iTero da clínica na seção de tecnologia (veja o comentário lá). -->
+<!-- 1. Topo -->
+<section class="heroi lp-heroi or-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:6%;--s:13px;--d:0s;--c:#c7a3d6"></span><span style="--x:22%;--s:9px;--d:-6s"></span><span style="--x:41%;--s:12px;--d:-10s;--c:#c7a3d6"></span><span style="--x:60%;--s:9px;--d:-3s;--c:#f39aa6"></span><span style="--x:78%;--s:15px;--d:-12s;--c:#c7a3d6"></span><span style="--x:93%;--s:10px;--d:-8s"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para crianças e adolescentes</span>
+<h1>Ortodontia infantil <span class="brilho">e adolescente</span></h1>
+<p class="lead">Acompanhamento especializado do <strong>desenvolvimento da dentição e da mordida</strong>, com tratamentos ortodônticos personalizados para cada fase do crescimento, unindo <strong>saúde, função e estética</strong>.</p>
+<div class="acoes">{{btn:Agendar avaliação ortodôntica}}<a class="liga" href="#quando">Quando levar meu filho?</a></div>
+</div>
+<div class="or-foto">
+<div class="or-foto-in"><img src="{{r}}assets/img/blog-aparelho.webp" alt="Adolescente sorrindo com aparelho ortodôntico" width="938" height="535" fetchpriority="high"></div>
+<svg class="or-fio" viewBox="0 0 300 60" aria-hidden="true"><path class="or-fio-l" d="M6 14C80 52 220 52 294 14"/><g class="or-fio-b"><rect x="38" y="25" width="14" height="12" rx="3"/><rect x="84" y="37" width="14" height="12" rx="3"/><rect x="134" y="41" width="14" height="12" rx="3"/><rect x="184" y="39" width="14" height="12" rx="3"/><rect x="232" y="31" width="14" height="12" rx="3"/></g></svg>
+<p class="pn-chip c1 or-chip-it"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></i><span><b>Planejamento digital</b><small>Scanner intraoral iTero</small></span></p>
+<p class="pn-chip c2 or-chip-ap"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></i><span><b>Aparelhos e alinhadores</b><small>Fixos, removíveis e Invisalign®</small></span></p>
+</div>
+</div></section>
+
+<!-- 2. Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls or-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg></span><div><strong>O momento certo para tratar</strong><span>Acompanhamento do desenvolvimento dentário para identificar o momento adequado de iniciar o tratamento.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><strong>Tecnologia e planejamento digital</strong><span>Escaneamento intraoral e recursos digitais que auxiliam na avaliação e no planejamento ortodôntico.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><strong>Tratamento personalizado</strong><span>Aparelhos ortodônticos e alinhadores transparentes adequados às necessidades de cada paciente.</span></div></li>
+</ul></div></section>
+
+<!-- 3. Quadro verde + linha do cuidado (ortodontia como continuidade da odontopediatria) -->
+<section class="sec or-filo-sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><p class="sobre-k">A especialidade</p><h2>Muito além de dentes alinhados</h2></div>
+<p class="filo-tx">A ortodontia infantil e adolescente atua na <strong>prevenção, identificação e correção</strong> de alterações no posicionamento dos dentes e da mordida. Na Family Tree, <strong>acompanhamos cada fase do desenvolvimento</strong> para definir o momento e o tratamento mais adequados às necessidades de cada paciente.</p></div>
+<div class="or-cont">
+<div class="or-cont-tx"><h3>Uma continuidade natural da odontopediatria</h3><p>Acompanhamos a criança desde os primeiros dentes até a adolescência. A ortodontia faz parte desse caminho, na mesma clínica que já conhece a história do seu filho.</p></div>
+<ol class="or-linha pn-anima">
+<li><span><i aria-hidden="true"></i><b>Gestação</b><small>Pré-natal odontológico</small></span></li>
+<li><span><i aria-hidden="true"></i><b>Primeiros meses</b><small>Consulta do bebê</small></span></li>
+<li><span><i aria-hidden="true"></i><b>Primeiros dentes</b><small>Erupção e higiene</small></span></li>
+<li><span><i aria-hidden="true"></i><b>Infância</b><small>Prevenção e hábitos</small></span></li>
+<li class="or-l-orto"><span><i aria-hidden="true"></i><b>Troca dos dentes</b><small>Crescimento e mordida</small></span></li>
+<li class="or-l-orto or-l-aqui"><span><i aria-hidden="true"></i><b>Adolescência</b><small>Ortodontia</small></span></li>
+</ol>
+</div>
+</div></section>
+
+<!-- 4. Quando levar meu filho ao ortodontista? (mito ou verdade + explorador por idade) -->
+<section class="sec sec-neve or-qd-sec" id="quando"><div class="wrap">
+<div class="or-qd">
+<div class="or-qd-tx">
+<div class="cab"><p class="sobre-k">O momento certo</p><h2>Quando levar meu filho ao ortodontista?</h2></div>
+<p class="or-qd-dest">Não é necessário esperar todos os dentes permanentes nascerem.</p>
+<p>A primeira avaliação ortodôntica é recomendada <strong>por volta dos 7 anos de idade</strong>, podendo acontecer antes quando são identificadas alterações no desenvolvimento da mordida ou no posicionamento dos dentes.</p>
+<p>O <strong>acompanhamento precoce</strong> permite identificar possíveis alterações e determinar o momento mais adequado para iniciar um tratamento, quando necessário.</p>
+<p class="or-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span>Essa orientação está alinhada às recomendações da <strong>Associação Brasileira de Ortodontia</strong>, divulgadas pelo <strong>Conselho Federal de Odontologia</strong>.</span></p>
+</div>
+<div class="or-mito" data-mito>
+<button type="button" class="or-mito-in" aria-pressed="false" aria-describedby="or-mito-v">
+<span class="or-mito-f"><small>Mito ou verdade?</small><q>É preciso esperar todos os dentes de leite caírem para levar a criança ao ortodontista.</q><em>Toque para descobrir</em></span>
+<span class="or-mito-v" id="or-mito-v"><small>Mito</small><b>A primeira avaliação é recomendada por volta dos 7 anos.</b><span>Algumas alterações são mais simples de orientar enquanto a criança cresce.</span></span>
+</button>
+</div>
+</div>
+
+<div class="or-id" data-idade>
+<div class="or-id-cab"><h3>O que acontece em cada idade?</h3><p>Arraste para ver como os dentes mudam e o que costuma ser observado em cada fase.</p></div>
+<div class="or-id-in">
+<figure class="or-id-vis">
+<svg viewBox="40 22 320 186" role="img" aria-label="Ilustração da arcada superior: dentes de leite e permanentes conforme a idade escolhida">
+<path class="or-gengiva" d="M74 182A132 180 0 0 1 326 182"/>
+<g class="or-dentes">
+<g transform='translate(183.5 53.4) rotate(170.2)'><g class='ot' data-p='7' data-l='1'><rect class='dl' x='-11' y='-8.5' width='22' height='17' rx='6'/><rect class='dp' x='-15' y='-11' width='30' height='22' rx='6'/></g></g>
+<g transform='translate(216.5 53.4) rotate(9.8)'><g class='ot' data-p='7' data-l='1'><rect class='dl' x='-11' y='-8.5' width='22' height='17' rx='6'/><rect class='dp' x='-15' y='-11' width='30' height='22' rx='6'/></g></g>
+<g transform='translate(155.5 62.5) rotate(154)'><g class='ot' data-p='8' data-l='1'><rect class='dl' x='-8.5' y='-7.5' width='17' height='15' rx='6'/><rect class='dp' x='-12' y='-9.5' width='24' height='19' rx='6'/></g></g>
+<g transform='translate(244.5 62.5) rotate(26)'><g class='ot' data-p='8' data-l='1'><rect class='dl' x='-8.5' y='-7.5' width='17' height='15' rx='6'/><rect class='dp' x='-12' y='-9.5' width='24' height='19' rx='6'/></g></g>
+<g transform='translate(132.8 77) rotate(141.1)'><g class='ot' data-p='11' data-l='1'><rect class='dl' x='-9.5' y='-9' width='19' height='18' rx='7'/><rect class='dp' x='-12.5' y='-12' width='25' height='24' rx='9'/></g></g>
+<g transform='translate(267.2 77) rotate(38.9)'><g class='ot' data-p='11' data-l='1'><rect class='dl' x='-9.5' y='-9' width='19' height='18' rx='7'/><rect class='dp' x='-12.5' y='-12' width='25' height='24' rx='9'/></g></g>
+<g transform='translate(113.6 95.9) rotate(130.2)'><g class='ot' data-p='10' data-l='1'><rect class='dl' x='-11' y='-11' width='22' height='22' rx='7'/><rect class='dp' x='-12' y='-12.5' width='24' height='25' rx='9'/></g></g>
+<g transform='translate(286.4 95.9) rotate(49.8)'><g class='ot' data-p='10' data-l='1'><rect class='dl' x='-11' y='-11' width='22' height='22' rx='7'/><rect class='dp' x='-12' y='-12.5' width='24' height='25' rx='9'/></g></g>
+<g transform='translate(98.5 117) rotate(121.4)'><g class='ot' data-p='11' data-l='1'><rect class='dl' x='-13' y='-12.5' width='26' height='25' rx='7'/><rect class='dp' x='-11.5' y='-13' width='23' height='26' rx='9'/></g></g>
+<g transform='translate(301.5 117) rotate(58.6)'><g class='ot' data-p='11' data-l='1'><rect class='dl' x='-13' y='-12.5' width='26' height='25' rx='7'/><rect class='dp' x='-11.5' y='-13' width='23' height='26' rx='9'/></g></g>
+<g transform='translate(84.6 144.7) rotate(112.1)'><g class='ot' data-p='6' data-l='0'><rect class='dp' x='-17' y='-16.5' width='34' height='33' rx='9'/></g></g>
+<g transform='translate(315.4 144.7) rotate(67.9)'><g class='ot' data-p='6' data-l='0'><rect class='dp' x='-17' y='-16.5' width='34' height='33' rx='9'/></g></g>
+<g transform='translate(74.1 178) rotate(103)'><g class='ot' data-p='12' data-l='0'><rect class='dp' x='-15.5' y='-15' width='31' height='30' rx='9'/></g></g>
+<g transform='translate(325.9 178) rotate(77)'><g class='ot' data-p='12' data-l='0'><rect class='dp' x='-15.5' y='-15' width='31' height='30' rx='9'/></g></g>
+</g>
+<text class="or-id-arc" x="200" y="196" text-anchor="middle">arcada superior</text>
+</svg>
+<figcaption class="or-id-leg"><span><i class="l" aria-hidden="true"></i>Dente de leite</span><span><i class="p" aria-hidden="true"></i>Dente permanente</span><span class="or-id-cont" aria-hidden="true"><b data-id-perm>0</b> permanentes · <b data-id-leite>0</b> de leite</span></figcaption>
+</figure>
+<div class="or-id-tx">
+<p class="or-id-anos" aria-hidden="true"><b data-id-n>7</b><span>anos</span></p>
+<label class="or-vh" for="or-idade">Idade da criança</label>
+<div class="or-id-reg"><input type="range" id="or-idade" min="3" max="16" step="1" value="7" aria-valuetext="7 anos"><span class="or-id-sete" aria-hidden="true">7 anos</span></div>
+<div class="or-id-esc" aria-hidden="true"><span>3 anos</span><span>16 anos</span></div>
+<div class="or-id-fases" aria-live="polite">
+<div data-fase="3" hidden><p class="or-id-k">Dentição de leite</p><h4>Todos os dentes de leite já nasceram</h4><p>Alterações como mordida cruzada, mordida aberta e hábitos prolongados, como chupeta e sucção de dedo, já podem ser observadas.</p><p class="or-id-al">Se houver sinais, a avaliação pode acontecer antes dos 7 anos.</p></div>
+<div data-fase="6"><p class="or-id-k">Início da troca</p><h4>Chegam os primeiros dentes permanentes</h4><p>Nascem os primeiros molares permanentes e os dentes da frente começam a ser trocados. A mordida começa a ganhar a sua forma definitiva.</p><p class="or-id-al or-id-sel">Por volta dos 7 anos: momento recomendado para a primeira avaliação ortodôntica.</p></div>
+<div data-fase="8" hidden><p class="or-id-k">Dentição mista</p><h4>Dentes de leite e permanentes juntos</h4><p>Fase importante para acompanhar o espaço disponível e o desenvolvimento da mordida. Algumas alterações podem ser tratadas aproveitando o crescimento.</p><p class="or-id-al">Quando indicado, é a fase da ortodontia interceptativa e da ortopedia funcional.</p></div>
+<div data-fase="11" hidden><p class="or-id-k">Final da troca</p><h4>Caninos e pré-molares completam a troca</h4><p>Os últimos dentes de leite dão lugar aos permanentes e os segundos molares começam a nascer.</p><p class="or-id-al">Período frequente para iniciar aparelhos fixos ou alinhadores, conforme o caso.</p></div>
+<div data-fase="13" hidden><p class="or-id-k">Dentição permanente</p><h4>Os dentes permanentes estão presentes</h4><p>O tratamento corrige o alinhamento e a mordida, com aparelho fixo ou Invisalign®, quando indicados, respeitando a rotina do adolescente.</p><p class="or-id-al">A contenção ajuda a manter o resultado depois do tratamento.</p></div>
+</div>
+<p class="or-id-obs">As idades são aproximadas e variam de criança para criança.</p>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- 5. Sinais (marcáveis, com envio pelo WhatsApp) -->
+<section class="sec or-si-sec" id="sinais"><div class="wrap">
+<div class="cab"><p class="sobre-k">Fique atento</p><h2>Quais sinais indicam a necessidade de uma avaliação ortodôntica?</h2><p>Toque no que você tem percebido no seu filho. Assim, a equipe já recebe as suas observações antes da consulta.</p></div>
+<div class="lp-sinais or-sinais" data-sinais data-msg="Olá! Gostaria de agendar uma avaliação ortodôntica para o meu filho." data-tx1="Você marcou {n}. Uma avaliação ortodôntica ajuda a entender se é o momento de tratar ou de acompanhar." data-tx3="Você marcou {n}. Quando vários sinais aparecem juntos, uma avaliação ortodôntica é especialmente recomendada.">
+<div class="lp-s-grupos">
+<div class="lp-s-g"><h3><span aria-hidden="true">01</span>Nos dentes</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9l3 1.5L10 8l4 2 3-1.5 3 1"/><path d="M5 15h14"/><path d="M7 10.5V15M10 8v7M14 10v5M17 8.5V15"/></svg></i><span>Dentes tortos ou desalinhados</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="5" height="8" rx="2"/><rect x="16" y="8" width="5" height="8" rx="2"/><path d="M10 12h4M11.5 10.5 10 12l1.5 1.5M12.5 10.5 14 12l-1.5 1.5"/></svg></i><span>Falta de espaço para os dentes permanentes</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M7 7c0 4 1 7 3 7M17 7c0 4-1 7-3 7"/><path d="M10 17h4M12 14v6"/></svg></i><span>Dentes superiores muito projetados para frente</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="4" height="10" rx="1.8"/><rect x="10" y="7" width="4" height="10" rx="1.8"/><rect x="17" y="7" width="4" height="10" rx="1.8"/></svg></i><span>Espaços excessivos entre os dentes</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4c-1.8 0-3 1.4-3 3.4 0 2.5 1.1 3.6 1.5 6 .3 2.2.8 4.6 2 4.6 1.4 0 1.2-3.7 3-3.7s1.6 3.7 3 3.7c1.2 0 1.7-2.4 2-4.6.4-2.4 1.5-3.5 1.5-6C18 5.4 16.8 4 15 4c-1.6 0-2.2.8-3 .8S9.6 4 8 4z" stroke-dasharray="3 2.4"/><path d="M12 9v3M12 14v.1"/></svg></i><span>Perda precoce dos dentes de leite</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">02</span>Na mordida</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M12 4v3M12 17v3"/></svg></i><span>Alterações no desenvolvimento da mordida</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">03</span>Na função e no rosto</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldades na mastigação</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial</span></button></li>
+</ul></div>
+</div>
+<aside class="lp-res" aria-live="polite">
+<div class="lp-anel" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="lp-anel-p" cx="60" cy="60" r="52"/></svg><span><b data-sinais-n>0</b><small>de 10 sinais</small></span></div>
+<p class="lp-res-tx" data-sinais-tx>Toque nos sinais que você tem observado. Depois, envie a lista para a nossa equipe pelo WhatsApp.</p>
+{{btn:Enviar para a equipe}}
+<p class="lp-res-obs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Mesmo na ausência de alterações aparentes, a avaliação é importante para acompanhar o desenvolvimento da criança.</span></p>
+</aside>
+</div>
+</div></section>
+
+<!-- 6. Tipos de aparelho (seletor com ilustração do sorriso) -->
+<section class="sec sec-neve or-ap-sec" id="aparelhos"><div class="wrap">
+<div class="cab"><p class="sobre-k">Possibilidades de tratamento</p><h2>Quais tipos de aparelhos utilizamos?</h2><p>Do aparelho dentário infantil aos alinhadores para adolescentes, a escolha é feita na avaliação, conforme a <strong>necessidade clínica</strong> e a <strong>rotina do paciente</strong>.</p></div>
+<div class="or-ap" data-apar data-a="fixo">
+<div class="or-ap-l" role="tablist" aria-label="Tipos de aparelho">
+<button type="button" role="tab" id="ap-fixo" aria-controls="ap-p" aria-selected="true" data-a="fixo"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></i><span><b>Aparelhos fixos</b><small>Alinhamento e mordida</small></span></button>
+<button type="button" role="tab" id="ap-mov" aria-controls="ap-p" aria-selected="false" tabindex="-1" data-a="mov"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></i><span><b>Aparelhos removíveis</b><small>Durante o desenvolvimento</small></span></button>
+<button type="button" role="tab" id="ap-inv" aria-controls="ap-p" aria-selected="false" tabindex="-1" data-a="inv"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></i><span><b>Invisalign®</b><small>Transparente e removível</small></span></button>
+</div>
+<div class="or-ap-p" role="tabpanel" id="ap-p" aria-labelledby="ap-fixo">
+<div class="or-sorriso" aria-hidden="true">
+<svg viewBox="0 0 360 190">
+<defs><clipPath id="orBoca"><path d="M24 66C90 32 270 32 336 66C290 178 70 178 24 66z"/></clipPath>
+<linearGradient id="orDente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efe8f1"/></linearGradient>
+<linearGradient id="orAlin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset=".5" stop-color="#dff4f8" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity=".6"/></linearGradient></defs>
+<path class="or-s-boca" d="M24 66C90 32 270 32 336 66C290 178 70 178 24 66z"/>
+<g clip-path="url(#orBoca)">
+<path class="or-s-gen" d="M20 22H340V50C260 40 100 40 20 50z"/>
+<path class="or-s-gen" d="M20 168H340V150C260 162 100 162 20 150z"/>
+<g class="or-s-acr"><path d="M60 54C120 40 240 40 300 54L300 44C240 32 120 32 60 44z"/></g>
+<g class="or-s-dentes" fill="url(#orDente)">
+<rect x="49" y="30" width="26" height="56" rx="9"/><rect x="77" y="30" width="30" height="66" rx="10"/><rect x="109" y="30" width="30" height="68" rx="10"/><rect x="141" y="30" width="38" height="74" rx="10"/><rect x="181" y="30" width="38" height="74" rx="10"/><rect x="221" y="30" width="30" height="68" rx="10"/><rect x="253" y="30" width="30" height="66" rx="10"/><rect x="285" y="30" width="26" height="56" rx="9"/>
+<rect x="77" y="106" width="24" height="54" rx="8"/><rect x="103" y="104" width="26" height="56" rx="9"/><rect x="131" y="106" width="24" height="54" rx="8"/><rect x="157" y="108" width="22" height="52" rx="8"/><rect x="181" y="108" width="22" height="52" rx="8"/><rect x="205" y="106" width="24" height="54" rx="8"/><rect x="231" y="104" width="26" height="56" rx="9"/><rect x="259" y="106" width="24" height="54" rx="8"/>
+</g>
+<g class="or-s-fixo">
+<path class="or-s-arame" d="M52 72C100 80 140 82 180 82S260 80 308 72"/>
+<path class="or-s-arame" d="M80 122C120 126 150 127 192 127S250 126 280 122"/>
+<g class="or-s-br"><rect x="56" y="66" width="14" height="12" rx="3"/><rect x="85" y="71" width="14" height="12" rx="3"/><rect x="117" y="74" width="14" height="12" rx="3"/><rect x="153" y="76" width="14" height="12" rx="3"/><rect x="193" y="76" width="14" height="12" rx="3"/><rect x="229" y="74" width="14" height="12" rx="3"/><rect x="261" y="71" width="14" height="12" rx="3"/><rect x="291" y="66" width="14" height="12" rx="3"/>
+<rect x="82" y="116" width="14" height="11" rx="3"/><rect x="109" y="118" width="14" height="11" rx="3"/><rect x="136" y="120" width="14" height="11" rx="3"/><rect x="161" y="121" width="14" height="11" rx="3"/><rect x="185" y="121" width="14" height="11" rx="3"/><rect x="210" y="120" width="14" height="11" rx="3"/><rect x="237" y="118" width="14" height="11" rx="3"/><rect x="264" y="116" width="14" height="11" rx="3"/></g>
+<g class="or-s-lig"><circle cx="63" cy="72" r="3.4"/><circle cx="92" cy="77" r="3.4"/><circle cx="124" cy="80" r="3.4"/><circle cx="160" cy="82" r="3.4"/><circle cx="200" cy="82" r="3.4"/><circle cx="236" cy="80" r="3.4"/><circle cx="268" cy="77" r="3.4"/><circle cx="298" cy="72" r="3.4"/></g>
+</g>
+<g class="or-s-mov">
+<path class="or-s-arco" d="M86 62C86 90 100 92 112 88C150 92 210 92 248 88C260 92 274 90 274 62"/>
+<path class="or-s-gancho" d="M60 46C52 60 56 76 64 82M300 46C308 60 304 76 296 82"/>
+</g>
+<g class="or-s-inv">
+<path d="M47 28H313V86C300 90 290 98 282 99C270 104 260 101 252 100C238 104 230 106 220 106C206 108 194 107 180 106C166 107 154 108 140 106C130 106 122 104 108 100C100 101 90 104 78 99C70 98 60 90 47 86z" fill="url(#orAlin)"/>
+<path d="M75 104C100 102 160 105 180 106C200 105 260 102 285 104V164H75z" fill="url(#orAlin)"/>
+<path class="or-s-reflexo" d="M150 44C156 60 158 72 158 88M210 44C216 58 218 70 218 84"/>
+</g>
+</g>
+<path class="or-s-labio" d="M24 66C90 32 270 32 336 66C290 178 70 178 24 66z"/>
+<g class="or-s-brilho"><path d="M318 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M40 136l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z"/></g>
+</svg>
+</div>
+<div class="or-ap-tx">
+<div data-ap-tx="fixo"><h3>Aparelhos fixos</h3><p>Tratamento ortodôntico para correção do alinhamento dos dentes e da mordida.</p><ul class="or-ap-tags"><li>Fixo nos dentes</li><li>Bráquetes metálicos ou estéticos</li><li>Ajustes nas consultas de manutenção</li></ul></div>
+<div data-ap-tx="mov" hidden><h3>Aparelhos removíveis</h3><p>Dispositivos indicados para determinadas alterações dentárias e necessidades durante o desenvolvimento infantil.</p><ul class="or-ap-tags"><li>Colocado e retirado pelo paciente</li><li>Indicado em fases específicas</li><li>Uso orientado pela ortodontista</li></ul></div>
+<div data-ap-tx="inv" hidden><h3>Invisalign®</h3><p>Alinhadores transparentes e removíveis, associados ao planejamento digital e indicados conforme as características de cada caso.</p><ul class="or-ap-tags"><li>Discreto</li><li>Retirado para comer e escovar</li><li>Planejamento com o iTero</li></ul><p><a class="liga" href="{{r}}invisalign/">Saiba mais sobre o Invisalign®</a></p></div>
+</div>
+</div>
+</div>
+<p class="or-ap-obs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Trabalhamos com aparelhos fixos, removíveis e alinhadores transparentes. A alternativa mais adequada é definida pela ortodontista, considerando a idade, a fase de desenvolvimento e a colaboração do paciente.</span></p>
+</div></section>
+
+<!-- 7. Tecnologia e planejamento digital (iTero) -->
+<!-- Fotos do iTero: quando houver, coloque-as em site/assets/img/ e adicione, logo abaixo de <div class="or-it-tx">, por exemplo:
+<figure class="or-it-foto"><img src="{{r}}assets/img/itero-family-tree.webp" alt="Scanner intraoral iTero na Family Tree" loading="lazy"></figure> -->
+<section class="sec or-it-sec" id="itero">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:6%;--y:18%;--d:0s"></span><span style="--x:18%;--y:82%;--d:-1.4s"></span><span style="--x:34%;--y:10%;--d:-2.2s"></span><span style="--x:52%;--y:90%;--d:-.7s"></span><span style="--x:68%;--y:6%;--d:-1.9s"></span><span style="--x:84%;--y:74%;--d:-2.5s"></span><span style="--x:96%;--y:28%;--d:-1s"></span></div>
+<div class="wrap or-it">
+<div class="or-it-tx">
+<div class="cab"><p class="sobre-k">Tecnologia e planejamento digital</p><h2>Tecnologia para um planejamento mais preciso</h2></div>
+<p>Na Family Tree, utilizamos o <strong>scanner intraoral iTero</strong> para obter imagens digitais tridimensionais dos dentes e da mordida, auxiliando na <strong>avaliação</strong>, no <strong>planejamento ortodôntico</strong> e na <strong>apresentação das possibilidades de tratamento</strong>.</p>
+<p class="or-it-frase">Uma experiência que une tecnologia, conforto e personalização.</p>
+<ul class="or-it-l">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></i><span><b>Imagens em 3D</b>Registro digital dos dentes e da mordida</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Mais conforto</b>Na maioria dos casos, sem moldagem com massa</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/><path d="M7 12c2-3 4-3 5-1.5S15 9 17 8"/></svg></i><span><b>Visualização do tratamento</b>A família acompanha as possibilidades na tela</span></li>
+</ul>
+</div>
+<figure class="or-scan" data-scan data-s="atual">
+<div class="or-scan-tela">
+<div class="or-scan-top" aria-hidden="true"><span><i></i>Escaneamento digital 3D</span><b><span data-scan-n>0</span>%</b></div>
+<svg viewBox="40 22 320 186" role="img" aria-label="Ilustração: o scanner percorre a arcada e forma a imagem digital dos dentes; depois, a simulação mostra os dentes alinhados">
+<defs><linearGradient id="orScanD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9b6d6"/></linearGradient>
+<radialGradient id="orScanL"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#8fe3f0"/><stop offset="1" stop-color="#44A394" stop-opacity="0"/></radialGradient></defs>
+<path class="or-scan-grade" d="M40 52H360M40 82H360M40 112H360M40 142H360M40 172H360M80 22V208M120 22V208M160 22V208M200 22V208M240 22V208M280 22V208M320 22V208"/>
+<path class="or-scan-gen" d="M74 182A132 180 0 0 1 326 182"/>
+<path class="or-scan-rota" id="orRota" d="M74 182A132 180 0 0 1 326 182"/>
+<g class="or-scan-d">
+<g transform='translate(183.5 53.4) rotate(170.2)'><g class='it-d' style='--dx:3px;--dy:4px;--r:9deg'><rect x='-15' y='-11' width='30' height='22' rx='6'/><path d='M-10 0h20'/></g></g>
+<g transform='translate(216.5 53.4) rotate(9.8)'><g class='it-d' style='--dx:-3px;--dy:4px;--r:-9deg'><rect x='-15' y='-11' width='30' height='22' rx='6'/><path d='M-10 0h20'/></g></g>
+<g transform='translate(155.5 62.5) rotate(154)'><g class='it-d' style='--dx:-4px;--dy:-5px;--r:-14deg'><rect x='-12' y='-9.5' width='24' height='19' rx='6'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(244.5 62.5) rotate(26)'><g class='it-d' style='--dx:4px;--dy:-5px;--r:14deg'><rect x='-12' y='-9.5' width='24' height='19' rx='6'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(132.8 77) rotate(141.1)'><g class='it-d' style='--dx:2px;--dy:6px;--r:12deg'><rect x='-12.5' y='-12' width='25' height='24' rx='9'/><path d='M-7.5 0h15'/></g></g>
+<g transform='translate(267.2 77) rotate(38.9)'><g class='it-d' style='--dx:-2px;--dy:6px;--r:-12deg'><rect x='-12.5' y='-12' width='25' height='24' rx='9'/><path d='M-7.5 0h15'/></g></g>
+<g transform='translate(113.6 95.9) rotate(130.2)'><g class='it-d' style='--dx:-3px;--dy:2px;--r:-8deg'><rect x='-12' y='-12.5' width='24' height='25' rx='9'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(286.4 95.9) rotate(49.8)'><g class='it-d' style='--dx:3px;--dy:2px;--r:8deg'><rect x='-12' y='-12.5' width='24' height='25' rx='9'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(98.5 117) rotate(121.4)'><g class='it-d' style='--dx:4px;--dy:-3px;--r:6deg'><rect x='-11.5' y='-13' width='23' height='26' rx='9'/><path d='M-6.5 0h13'/></g></g>
+<g transform='translate(301.5 117) rotate(58.6)'><g class='it-d' style='--dx:-4px;--dy:-3px;--r:-6deg'><rect x='-11.5' y='-13' width='23' height='26' rx='9'/><path d='M-6.5 0h13'/></g></g>
+<g transform='translate(84.6 144.7) rotate(112.1)'><g class='it-d' style='--dx:-2px;--dy:3px;--r:-5deg'><rect x='-17' y='-16.5' width='34' height='33' rx='9'/><path d='M-12 0h24'/></g></g>
+<g transform='translate(315.4 144.7) rotate(67.9)'><g class='it-d' style='--dx:2px;--dy:3px;--r:5deg'><rect x='-17' y='-16.5' width='34' height='33' rx='9'/><path d='M-12 0h24'/></g></g>
+<g transform='translate(74.1 178) rotate(103)'><g class='it-d' style='--dx:0px;--dy:2px;--r:-3deg'><rect x='-15.5' y='-15' width='31' height='30' rx='9'/><path d='M-10.5 0h21'/></g></g>
+<g transform='translate(325.9 178) rotate(77)'><g class='it-d' style='--dx:0px;--dy:2px;--r:3deg'><rect x='-15.5' y='-15' width='31' height='30' rx='9'/><path d='M-10.5 0h21'/></g></g>
+</g>
+<g class="or-scan-varinha"><circle r="26" fill="url(#orScanL)"/><circle class="or-scan-anel" r="12"/></g>
+</svg>
+</div>
+<div class="or-scan-bt">
+<div class="or-scan-mod" role="group" aria-label="Comparar posição atual e simulação do planejamento"><button type="button" data-modo="atual" aria-pressed="true">Posição atual</button><button type="button" data-modo="plan" aria-pressed="false">Simulação do planejamento</button></div>
+<button type="button" class="or-scan-de" data-scan-de><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></svg>Escanear de novo</button>
+</div>
+<figcaption>Ilustração simplificada. A simulação auxilia o planejamento e a conversa com a família, sem representar garantia de resultado.</figcaption>
+</figure>
+</div>
+</div></section>
+
+<!-- 8. Como funciona (passo a passo interativo, reaproveita fl-pas) -->
+<section class="sec fl-pas-sec or-pas-sec" id="tratamento"><div class="wrap">
+<div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como funciona o tratamento ortodôntico?</h2><p>Da primeira avaliação à contenção, cada etapa é explicada ao paciente e à família.</p></div>
+<div class="fl-pas" data-passos>
+<ol class="fl-pas-l" role="tablist" aria-label="Etapas do tratamento ortodôntico">
+<li role="presentation"><button type="button" role="tab" id="pas1" aria-controls="pasp1" aria-selected="true"><b>1</b><span>Avaliação ortodôntica</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas2" aria-controls="pasp2" aria-selected="false" tabindex="-1"><b>2</b><span>Planejamento individualizado</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas3" aria-controls="pasp3" aria-selected="false" tabindex="-1"><b>3</b><span>Escolha do aparelho</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas4" aria-controls="pasp4" aria-selected="false" tabindex="-1"><b>4</b><span>Acompanhamento e manutenção</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas5" aria-controls="pasp5" aria-selected="false" tabindex="-1"><b>5</b><span>Contenção ortodôntica</span></button></li>
+</ol>
+<div class="fl-pas-ps">
+<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação ortodôntica</h3><p>Análise do posicionamento dos dentes, da mordida e do estágio de desenvolvimento.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Planejamento individualizado</h3><p>Escaneamento intraoral e exames complementares, quando indicados, para definição da conduta.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Escolha do aparelho</h3><p>Definição da alternativa de tratamento mais adequada às necessidades clínicas e à rotina do paciente.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 5</p><h3>Acompanhamento e manutenção</h3><p>Consultas periódicas para acompanhar a evolução do tratamento e realizar os ajustes necessários.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Contenção ortodôntica</h3><p>Cuidados após o tratamento ativo para favorecer a estabilidade dos resultados alcançados.</p></div></div>
+</div>
+<div class="fl-pas-nav"><button type="button" data-pas="-1" aria-label="Etapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="fl-pas-bar" aria-hidden="true"><i></i></span><button type="button" data-pas="1" aria-label="Próxima etapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+</div></section>
+
+<!-- 9. Ortodontia ou ortopedia funcional dos maxilares? -->
+<section class="sec or-vs-sec"><div class="wrap">
+<div class="cab"><p class="sobre-k">Entenda a diferença</p><h2>Ortodontia ou Ortopedia Funcional dos Maxilares?</h2></div>
+<div class="or-vs">
+<article class="or-vs-c or-vs-a"><span class="or-vs-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path class="or-vs-dente" d="M17 10c-3.6 0-6 2.8-6 6.8 0 5 2.2 7.2 3 12 .6 4.4 1.6 9.2 4 9.2 2.8 0 2.4-7.4 6-7.4s3.2 7.4 6 7.4c2.4 0 3.4-4.8 4-9.2.8-4.8 3-7 3-12 0-4-2.4-6.8-6-6.8-3.2 0-4.4 1.6-7 1.6s-3.8-1.6-7-1.6z"/><path class="or-vs-seta" d="M4 24h6M7 21l-3 3 3 3M44 24h-6M41 21l3 3-3 3"/></svg></span><h3>Ortodontia</h3><p>Atua principalmente no <strong>alinhamento dos dentes</strong> e na <strong>correção da mordida</strong>.</p></article>
+<p class="or-vs-mais" aria-hidden="true"><b>+</b><span>Podem se complementar</span></p>
+<article class="or-vs-c or-vs-b"><span class="or-vs-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path class="or-vs-osso" d="M10 34c0-12 6-20 14-20s14 8 14 20"/><path class="or-vs-osso" d="M16 34c0-8 3.6-13 8-13s8 5 8 13"/><path class="or-vs-seta" d="M7 18l-3-3M4 15v4M4 15h4M41 18l3-3M44 15v4M44 15h-4M24 7V3M21 5l3-3 3 3"/></svg></span><h3>Ortopedia Funcional dos Maxilares</h3><p>Trabalha com o <strong>crescimento</strong>, o <strong>desenvolvimento dos maxilares</strong> e as <strong>funções orais</strong>.</p></article>
+</div>
+<p class="or-vs-tx">São abordagens que podem se complementar durante o desenvolvimento infantil. <a class="liga" href="{{r}}odontopediatria/ortopedia-funcional-dos-maxilares/">Conheça a Ortopedia Funcional dos Maxilares</a></p>
+</div></section>
+
+<!-- 10. Perguntas frequentes e chamada lateral -->
+<section class="sec sec-neve"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div>
+<aside class="pn-cta or-cta"><span class="pn-cta-ic or-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><h3>Procurando um ortodontista infantil em São Paulo?</h3><p>Agende uma avaliação ortodôntica e descubra o momento certo de cuidar do sorriso e da mordida do seu filho.</p>{{btn:Agendar avaliação ortodôntica}}</aside>
+</div></section>
+
+<!-- Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:invisalign,odontopediatria/ortopedia-funcional-dos-maxilares,estetica-e-saude-bucal-adolescentes}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? Com que idade meu filho pode começar a usar aparelho?
+! A idade ideal depende do desenvolvimento dentário e das necessidades de cada criança. A primeira avaliação ortodôntica é recomendada por volta dos 7 anos, mas pode acontecer antes.
+? Crianças com dentes de leite podem usar aparelho?
+! Sim. Em determinadas situações, o tratamento pode ser indicado mesmo antes da troca completa dos dentes de leite.
+? Toda criança precisa usar aparelho?
+! Não. A avaliação ortodôntica permite identificar se existe necessidade de tratamento ou apenas de acompanhamento do desenvolvimento.
+? Crianças e adolescentes podem usar Invisalign®?
+! Sim. Existem soluções com alinhadores transparentes para diferentes fases do desenvolvimento. A indicação depende da avaliação ortodôntica e da colaboração do paciente.
+? Colocar aparelho nos dentes dói?
+! Pode ocorrer sensibilidade ou desconforto nos primeiros dias de adaptação e após alguns ajustes. A equipe orienta sobre os cuidados necessários.
+? Quanto tempo dura o tratamento ortodôntico?
+! A duração depende da complexidade do caso, da técnica utilizada, da resposta individual e da colaboração do paciente.
+? Quem usa aparelho precisa fazer limpeza dentária?
+! Sim. O acompanhamento preventivo é especialmente importante durante o tratamento ortodôntico para preservar a saúde dos dentes e gengivas.
+? É necessário usar contenção após retirar o aparelho?
+! Geralmente, sim. A contenção auxilia na manutenção do posicionamento dos dentes após o tratamento.
+? A Family Tree trabalha com escaneamento digital?
+! Sim. Utilizamos o scanner intraoral iTero como recurso auxiliar na avaliação e no planejamento dos tratamentos ortodônticos.
 
 === estetica-e-saude-bucal-adolescentes
 tipo: servico
@@ -1573,7 +2074,7 @@ lead: Um sorriso bonito começa com um sorriso saudável e com escolhas adequada
 img: odontopediatria.webp|Três crianças sorrindo
 wa: Olá! Gostaria de uma avaliação de estética e saúde bucal para adolescente.
 equipe: adriana-esteves, amanda-coelho
-rel: ortodontia-infantil, prevencao-e-limpeza-infantil, tratamento-de-caries-infantil
+rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, tratamento-de-caries-infantil
 ---
 > Na adolescência, a aparência do sorriso ganha importância. Os cuidados estéticos nessa fase priorizam a saúde da gengiva e dos dentes e utilizam técnicas conservadoras, adequadas à idade e ao desenvolvimento. Algumas opções, como o clareamento, dependem de uma avaliação individual e nem sempre são indicadas.
 
@@ -1596,7 +2097,7 @@ rel: ortodontia-infantil, prevencao-e-limpeza-infantil, tratamento-de-caries-inf
 O clareamento dental pode ser considerado em alguns casos, depois de avaliação, quando a dentição permanente está completa e não há contraindicações. Ele não é indicado para todos os adolescentes, e produtos vendidos sem orientação podem causar sensibilidade e danos. Por isso, a decisão é sempre individual.
 
 ## Quando o alinhamento é a solução
-Muitas queixas estéticas estão ligadas à posição dos dentes. Nesses casos, a [ortodontia](ortodontia-infantil) pode ser o caminho mais conservador para um sorriso harmonioso.
+Muitas queixas estéticas estão ligadas à posição dos dentes. Nesses casos, a [ortodontia](odontopediatria/ortodontia-infantil) pode ser o caminho mais conservador para um sorriso harmonioso.
 
 ? Adolescente pode clarear os dentes?
 ! Em alguns casos, sim, depois de avaliação e com acompanhamento profissional. Nem todos têm indicação.
