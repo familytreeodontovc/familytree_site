@@ -6,7 +6,7 @@ foto: equipe-fernanda-abreu.webp
 area: Odontopediatria, bebês e freio lingual
 cat: odontopediatria bebes tea freio
 resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, crianças com TEA, aleitamento e avaliação do freio lingual.
-servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, avaliacao-freio-lingual, frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta
+servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
 - Bolsa Mérito Acadêmico USP/Queen Mary University of London

@@ -9,7 +9,7 @@ desc: O bebê deve ir ao dentista até o primeiro aniversário ou no nascimento 
 img: blog-exame.webp|Odontopediatra examina a boca de uma criança
 wa: Olá! Li o artigo sobre a primeira visita do bebê e gostaria de agendar.
 revisor: fernanda-abreu
-rel: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, avaliacao-freio-lingual
+rel: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, odontopediatria/avaliacao-lingua-presa
 ref: American Academy of Pediatric Dentistry. Policy on the Dental Home.
 ---
 > Leve o bebê ao dentista quando nascer o primeiro dente ou, no máximo, até o primeiro aniversário. Procure antes se houver dificuldade para mamar, suspeita de língua presa ou qualquer alteração na boca.
@@ -40,7 +40,7 @@ desc: Veja os sinais de língua presa em bebês, por que a aparência do freio n
 img: amamentacao.webp|Famílias com seus bebês
 wa: Olá! Li o artigo sobre língua presa e gostaria de agendar uma avaliação.
 revisor: fernanda-abreu
-rel: avaliacao-freio-lingual, frenectomia-a-laser, amamentacao
+rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, amamentacao
 ref: O'Shea JE et al. Frenotomy for tongue-tie in newborn infants. Cochrane Database of Systematic Reviews, 2017.
 ---
 > Língua presa é suspeitada quando o freio limita o movimento da língua e isso prejudica uma função, como mamar. Só olhar o freio não basta: o diagnóstico combina anatomia, mobilidade, mamada e história do bebê.
@@ -60,7 +60,7 @@ ref: O'Shea JE et al. Frenotomy for tongue-tie in newborn infants. Cochrane Data
 Posição, pega, prematuridade, refluxo e produção de leite também interferem. Por isso, a avaliação da amamentação faz parte da investigação, e nem todo bebê com freio visível precisa de cirurgia.
 
 ## E se houver indicação?
-A [frenectomia a laser](frenectomia-a-laser) é uma das opções. Estudos indicam melhora da dor materna em curto prazo com a liberação do freio, enquanto o efeito na amamentação varia entre os bebês. Acompanhamento depois do procedimento é essencial.
+A [frenectomia a laser](odontopediatria/frenectomia-a-laser) é uma das opções. Estudos indicam melhora da dor materna em curto prazo com a liberação do freio, enquanto o efeito na amamentação varia entre os bebês. Acompanhamento depois do procedimento é essencial.
 
 === blog/como-levar-crianca-autista-ao-dentista
 tipo: artigo

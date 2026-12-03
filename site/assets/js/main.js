@@ -52,12 +52,12 @@
     // [título da opção, página de destino, explicação]
     const N = {
       gest: [
-        ['Pré-natal odontológico', 'pre-natal-odontologico', 'Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.'],
+        ['Pré-natal odontológico', 'odontopediatria/pre-natal-odontologico', 'Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.'],
         ['Orientações sobre a saúde bucal do bebê', 'odontopediatria/primeira-consulta-bebe', 'Saiba como cuidar da saúde bucal do seu bebê desde os primeiros dias de vida e como se preparar para o nascimento dos primeiros dentes.'],
         ['Preparo para a amamentação', 'amamentacao', 'Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.']],
       bebe: [
         ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta-bebe', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
-        ['Avaliação de língua presa', 'avaliacao-freio-lingual', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
+        ['Avaliação de língua presa', 'odontopediatria/avaliacao-lingua-presa', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
         ['Frenectomia a laser', 'frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
         ['Nascimento dos primeiros dentes', 'odontopediatria/nascimento-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
         ['Prevenção e higiene bucal', 'prevencao-e-limpeza-infantil', 'Orientações individualizadas sobre escovação, alimentação e hábitos para construir uma rotina saudável desde os primeiros anos de vida.']],
@@ -152,8 +152,8 @@
     if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { visivel = e.isIntersecting; if (visivel) liga(); else { clearInterval(timer); timer = null; } }), { threshold: .4 }).observe(AV);
   }
 
-  // Abas (fases do crescimento)
-  $$('[role=tablist]').forEach(l => {
+  // Abas (fases do crescimento). As da frenectomia têm script próprio, no fim do arquivo.
+  $$('[role=tablist]').filter(l => !l.closest('[data-tec],[data-passos]')).forEach(l => {
     const t = $$('[role=tab]', l);
     const sel = k => t.forEach((x, i) => { x.setAttribute('aria-selected', i === k); x.tabIndex = i === k ? 0 : -1; const pn = $('#' + x.getAttribute('aria-controls')); pn.hidden = i !== k; if (i === k) { pn.classList.remove('troca'); void pn.offsetWidth; pn.classList.add('troca'); } });
     t.forEach((x, i) => { x.onclick = () => sel(i); x.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = (i + d + t.length) % t.length; sel(n); t[n].focus(); } }; });
@@ -257,7 +257,7 @@
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p', '.nd-tri li', '.nd-verde', '.nd-fatos>div', '.nd-arco', '.nd-sinais li', '.nd-alerta', '.nd-alivio>div', '.nd-passos li', '.nd-conversa', '.nd-aval li', '.nd-prev-foto', '.nd-prev-tx>*'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p', '.nd-tri li', '.nd-verde', '.nd-fatos>div', '.nd-arco', '.nd-sinais li', '.nd-alerta', '.nd-alivio>div', '.nd-passos li', '.nd-conversa', '.nd-aval li', '.nd-prev-foto', '.nd-prev-tx>*', '.pn-hls li', '.pn-bloco', '.pn-itens li', '.pn-porque .ret-tx>p', '.pn-tri', '.pn-ms', '.pn-bebe-tx>p', '.pn-quem-eq', '.pn-cta', '.lp-def-tx>*', '.lp-lingua', '.lp-s-g', '.lp-res', '.lp-fren-foto', '.lp-fren-tx>p', '.lp-rede-tx>p', '.lp-orb', '.lp-dra-foto', '.lp-form li', '.lp-leia', '.fl-ind-l li', '.fl-ind-cab>p', '.fl-tec-l button', '.fl-tec-p', '.fl-tec-obs', '.fl-pas', '.fl-dia-tx>*', '.fl-pos-obs', '.fl-tri li'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
@@ -349,4 +349,130 @@
   };
   r.addEventListener('input', atualiza);
   atualiza();
+})();
+
+/* Pré-natal odontológico: barra dos trimestres, quadro verde e jornada do bebê se completam ao aparecer na tela */
+(() => {
+  const els = document.querySelectorAll('.pn-anima');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) return els.forEach(e => e.classList.add('on'));
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: .35 });
+  els.forEach(e => o.observe(e));
+})();
+
+/* Avaliação de língua presa: ilustração da língua, sinais marcáveis, lista da consulta e vídeo da Dra. */
+(() => {
+  const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Língua: compara mobilidade livre e limitada. Alterna sozinha (enquanto visível) até a pessoa tocar.
+  const L = $('[data-lingua]');
+  if (L) {
+    const bts = $$('[data-lg]', L);
+    const poe = m => { L.dataset.m = m; bts.forEach(x => x.setAttribute('aria-pressed', x.dataset.lg === m)); $$('[data-lg-tx]', L).forEach(t => t.hidden = t.dataset.lgTx !== m); };
+    let auto = null, tocou = false;
+    const para = () => { clearInterval(auto); auto = null; };
+    bts.forEach(b => b.addEventListener('click', () => { tocou = true; para(); poe(b.dataset.lg); }));
+    if (!calmo && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting && !tocou && !auto) auto = setInterval(() => poe(L.dataset.m === 'livre' ? 'presa' : 'livre'), 7200);
+      else if (!e.isIntersecting) para();
+    }), { threshold: .5 }).observe(L);
+  }
+
+  // Sinais: a pessoa marca o que percebe; o botão leva a lista para o WhatsApp
+  const S = $('[data-sinais]');
+  if (S) {
+    const bs = $$('.lp-s', S), n = $('[data-sinais-n]', S), tx = $('[data-sinais-tx]', S), btn = $('.lp-res .btn', S), msg0 = tx.textContent, tot = bs.length;
+    if (btn) btn.dataset.local = 'sinais';
+    const atualiza = () => {
+      const on = bs.filter(b => b.getAttribute('aria-pressed') === 'true'), k = on.length;
+      n.textContent = k; S.style.setProperty('--p', k / tot); S.classList.toggle('tem', k > 0);
+      const an = n.closest('.lp-anel'); an.classList.remove('pop'); void an.offsetWidth; an.classList.add('pop');
+      tx.innerHTML = !k ? msg0
+        : k < 3 ? `Você marcou <strong>${k} ${k === 1 ? 'sinal' : 'sinais'}</strong>. Eles podem ter diferentes causas, e uma avaliação ajuda a entender a origem da dificuldade.`
+        : `Você marcou <strong>${k} sinais</strong>. Quando vários sinais aparecem juntos, uma avaliação especializada pode trazer clareza e mais conforto para vocês dois.`;
+      const m = ['Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.'];
+      if (k) m.push('', 'Tenho percebido:', ...on.map(b => '• ' + b.textContent.trim()));
+      if (btn) btn.href = 'https://wa.me/5511975758205?text=' + encodeURIComponent(m.join('\n'));
+    };
+    bs.forEach(b => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); atualiza(); }));
+  }
+
+  // O que avaliamos: a linha se completa e os itens acendem conforme a rolagem
+  const A = $('[data-av]');
+  if (A) {
+    const its = $$('li', A), cont = $('[data-av-n]');
+    let pend = false;
+    const mede = () => {
+      pend = false;
+      const r = A.getBoundingClientRect(), lim = innerHeight * .62;
+      A.style.setProperty('--p', Math.min(Math.max((lim - r.top) / r.height, 0), 1).toFixed(3));
+      let k = 0;
+      its.forEach(li => { const b = li.getBoundingClientRect(), on = b.top + b.height / 2 < lim; li.classList.toggle('on', on); k += on; });
+      if (cont) cont.textContent = k;
+    };
+    addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(mede); } }, { passive: true });
+    addEventListener('resize', mede);
+    mede();
+  }
+
+  // Vídeo da Dra. (data-video: arquivo em assets/video/ ou código do YouTube). Só carrega com o clique.
+  $$('[data-video]').forEach(f => {
+    const v = f.dataset.video.trim(); if (!v) return;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'lp-play'; b.setAttribute('aria-label', 'Assistir ao vídeo: como funciona a avaliação');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span>Como funciona a avaliação</span>';
+    f.append(b);
+    b.onclick = () => {
+      let m;
+      if (/^[\w-]{11}$/.test(v)) { m = document.createElement('iframe'); m.src = `https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0`; m.allow = 'autoplay; encrypted-media; picture-in-picture'; m.allowFullscreen = true; m.title = 'Vídeo: como funciona a avaliação'; }
+      else { m = document.createElement('video'); m.src = (document.body.dataset.root || '') + 'assets/video/' + v; m.controls = true; m.autoplay = true; m.playsInline = true; }
+      m.className = 'lp-video'; f.replaceChildren(m);
+    };
+  });
+})();
+
+/* Frenectomia a laser: recursos do laser e passo a passo. Trocam sozinhos enquanto visíveis, até a pessoa tocar. */
+(() => {
+  const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Abas acessíveis (setas, Home e End) com troca automática opcional
+  const abas = (box, tabs, mostra, ms) => {
+    let i = 0, auto = null, tocou = false, vis = false;
+    const vai = (k, foco) => {
+      i = (k + tabs.length) % tabs.length;
+      tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
+      mostra(i); if (foco) tabs[i].focus();
+    };
+    const para = () => { clearInterval(auto); auto = null; box.classList.remove('auto'); };
+    const liga = () => { if (calmo || tocou || auto || !vis) return; box.classList.add('auto'); auto = setInterval(() => vai(i + 1), ms); };
+    const toca = (k, foco) => { tocou = true; para(); vai(k, foco); };
+    tabs.forEach((t, j) => {
+      t.addEventListener('click', () => toca(j));
+      t.addEventListener('keydown', e => {
+        const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (d) { e.preventDefault(); toca(i + d, true); }
+        else if (e.key === 'Home' || e.key === 'End') { e.preventDefault(); toca(e.key === 'Home' ? 0 : tabs.length - 1, true); }
+      });
+    });
+    box.style.setProperty('--dur', ms + 'ms');
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { vis = e.isIntersecting; if (vis) liga(); else para(); }), { threshold: .45 }).observe(box);
+    vai(0);
+    return { toca, atual: () => i };
+  };
+
+  // Tecnologia: a cena do laser muda conforme o recurso escolhido
+  const T = $('[data-tec]');
+  if (T) {
+    const tabs = $$('[role=tab]', T), txs = $$('[data-tec-tx]', T), p = $('[role=tabpanel]', T);
+    abas(T, tabs, i => { const t = tabs[i].dataset.t; T.dataset.t = t; txs.forEach(x => x.hidden = x.dataset.tecTx !== t); p.setAttribute('aria-labelledby', tabs[i].id); }, 6500);
+  }
+
+  // Passo a passo: etapas com linha de progresso
+  const P = $('[data-passos]');
+  if (P) {
+    const tabs = $$('[role=tab]', P), ps = $$('[role=tabpanel]', P);
+    const a = abas(P, tabs, i => { ps.forEach((x, j) => x.hidden = j !== i); tabs.forEach((t, j) => t.parentElement.classList.toggle('feito', j < i)); P.style.setProperty('--k', i); }, 5500);
+    $$('[data-pas]', P).forEach(b => b.addEventListener('click', () => a.toca(a.atual() + +b.dataset.pas)));
+  }
 })();

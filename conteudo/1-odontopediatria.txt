@@ -1,52 +1,149 @@
-=== pre-natal-odontologico
+=== odontopediatria/pre-natal-odontologico
 tipo: servico
 marca: odonto
 fase: Para gestantes
+topo: proprio
 nome: Pré-natal odontológico
-resumo: Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.
-pontos: Cuidado com a gestante|Avaliação de dentes e gengiva, com limpeza quando indicada e atendimento planejado para cada fase da gestação.; Preparo para o bebê|Conversa sobre amamentação, chupeta, mamadeira e os primeiros cuidados com a boca do recém-nascido.; Em parceria com o obstetra|Quando necessário, alinhamos condutas com o médico que acompanha a sua gestação.
-title: Pré-natal odontológico em São Paulo
-desc: Pré-natal odontológico na Family Tree: saúde bucal da gestante, limpeza quando indicada e orientações sobre amamentação e os primeiros cuidados com o bebê.
+resumo: Saúde bucal da gestante e orientações para a chegada do bebê, com prevenção e atendimento individualizado.
+title: Pré-natal Odontológico em São Paulo | Family Tree
+desc: Pré-natal odontológico especializado em São Paulo. Cuidados com a saúde bucal da gestante e orientações para a chegada do bebê.
 h1: Pré-natal odontológico
-lead: Cuidar do seu sorriso durante a gestação também é preparar a chegada do bebê.
-img: gestante.webp|Gestante em consulta de pré-natal odontológico
+lead: Cuidado especializado com a saúde bucal durante a gestação, unindo prevenção, atendimento individualizado e orientações para a chegada do bebê.
+img: gestante.webp|Gestante em consulta de pré-natal odontológico na Family Tree
 wa: Olá! Gostaria de agendar o pré-natal odontológico.
 equipe: fernanda-abreu
-rel: odontopediatria/primeira-consulta-bebe, amamentacao, avaliacao-freio-lingual
+rel: amamentacao, odontopediatria/primeira-consulta-bebe, odontopediatria/avaliacao-lingua-presa
 ---
-> O pré-natal odontológico acompanha a saúde bucal da gestante e prepara a família para os primeiros cuidados com o bebê. Costuma ser feito no segundo trimestre, que é o período mais confortável para consultas eletivas, mas dores e urgências podem e devem ser atendidas em qualquer fase da gestação.
+<!-- Página com layout próprio (topo: proprio). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Topo -->
+<section class="heroi pn-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:8%;--s:18px;--d:0s"></span><span style="--x:22%;--s:10px;--d:-4s;--c:#f39aa6"></span><span style="--x:41%;--s:14px;--d:-8s;--c:#c7a3d6"></span><span style="--x:57%;--s:9px;--d:-2s"></span><span style="--x:73%;--s:16px;--d:-10s;--c:#f39aa6"></span><span style="--x:90%;--s:11px;--d:-6s;--c:#c7a3d6"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para gestantes e famílias</span>
+<h1>Pré-natal <span class="brilho">odontológico</span></h1>
+<p class="lead">Cuidado especializado com a saúde bucal durante a gestação, unindo <strong>prevenção</strong>, <strong>atendimento individualizado</strong> e <strong>orientações para a chegada do bebê</strong>.</p>
+<div class="acoes">{{btn:Agendar meu pré-natal}}<a class="liga" href="#bebe">Cuidados com o bebê</a></div>
+</div>
+<div class="pn-foto">
+<img src="{{r}}assets/img/gestante.webp" alt="Gestante em consulta de pré-natal odontológico na Family Tree" width="566" height="400" fetchpriority="high">
+<p class="pn-chip c1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></i><span><b>Desde o 1º trimestre</b><small>em qualquer fase da gestação</small></span></p>
+<p class="pn-chip c2"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Mãe e bebê</b><svg class="pn-ecg" viewBox="0 0 80 20" aria-hidden="true"><path d="M0 11h22l4-7 5 13 4-9 3 3h42"/></svg></span></p>
+</div>
+</div></section>
 
-A gestação traz mudanças hormonais, de alimentação e de rotina que podem afetar a boca. A gengiva fica mais sensível e pode sangrar com facilidade, os enjoos aumentam a acidez na boca e os lanches ficam mais frequentes. Cuidar disso agora é cuidar de você e também do ambiente em que o bebê vai crescer.
+<!-- Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M12 12.4s-2.3-1.3-2.3-2.8c0-1.2 1.5-1.6 2.3-.6.8-1 2.3-.6 2.3.6 0 1.5-2.3 2.8-2.3 2.8z"/></svg></span><div><strong>Saúde bucal da gestante</strong><span>Avaliação, prevenção e cuidados odontológicos adequados a cada fase da gestação.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span><div><strong>Preparação para a chegada do bebê</strong><span>Orientações sobre desenvolvimento oral, amamentação e primeiros cuidados com o recém-nascido.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><strong>Prevenção e segurança</strong><span>Planejamento odontológico que considera as particularidades e condições de saúde da gestante.</span></div></li>
+</ul></div></section>
 
-## O que acontece na consulta
-1. **Conversa.** Ouvimos como está a gestação, os medicamentos em uso, o histórico de saúde bucal e as suas dúvidas.
-2. **Avaliação.** Examinamos dentes, gengiva e mucosas, observando sinais de inflamação e de cárie.
-3. **Limpeza e cuidados.** Quando indicados, são feitos com conforto, respeitando a posição mais adequada para a sua fase.
-4. **Orientações para a família.** Amamentação, bicos artificiais, higiene do bebê e quando agendar a primeira consulta dele.
+<!-- Apresentação (mesmo bloco das outras páginas) -->
+<section class="sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span><p class="sobre-k">Uma etapa da gestação</p><h2>Cuidar da boca também é cuidar da gestação</h2></div>
+<p class="filo-tx">O pré-natal odontológico é uma <strong>etapa importante dos cuidados durante a gestação</strong>. Além de prevenir e tratar alterações na saúde bucal da mãe, a consulta <strong>prepara a família para os primeiros cuidados odontológicos do bebê</strong>, contribuindo para a prevenção desde o nascimento.</p></div>
+</div></section>
 
-## Alterações comuns na gestação
-- **Gengivite gestacional:** gengiva vermelha, inchada e que sangra na escovação.
-- **Sensibilidade e desgaste:** associados à acidez dos enjoos e do refluxo.
-- **Maior risco de cárie:** por mudanças na alimentação e na saliva.
-- **Granuloma gravídico:** um aumento de gengiva benigno, que deve ser avaliado.
+<!-- O que é contemplado -->
+<section class="sec sec-neve"><div class="wrap">
+<div class="cab"><p class="sobre-k">Na consulta</p><h2>O que é contemplado no pré-natal odontológico?</h2><p>Um cuidado completo, que olha para a sua saúde durante a gestação e para os primeiros dias de vida do bebê.</p></div>
+<div class="pn-cont">
+<div class="pn-bloco pn-b-mae"><h3><span class="pn-bl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.6"/><path d="M10 9.5c-1.6 2-2 4.6-1 7M14 9.5c.3 2 .1 3.3.7 4.3 3.3.5 5.3 2.6 5 5.3-.3 2.3-2.6 3.4-5.2 3.4H11M10 16.5c.6 2 1 3.6 1 6.4"/></svg></span>Para a saúde da gestante</h3>
+<ul class="pn-itens">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><span>Avaliação completa da saúde bucal da gestante</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15M8.5 10.5v3M12 10.5v3.5M15.5 10.5v3"/></svg></span><span>Avaliação da saúde gengival e periodontal</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><circle cx="10.5" cy="10.5" r="1.8"/></svg></span><span>Identificação de cáries e possíveis focos de infecção</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><span>Indicação de limpeza profissional, quando necessária</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9.5-9.5"/><rect x="12" y="3" width="9" height="5" rx="1.6" transform="rotate(45 16.5 5.5)"/><path d="M4.5 4.5c1.6 0 2.5 1 2.5 2.5M3.5 9.5c2.8 0 4-1.2 4-4"/></svg></span><span>Orientações de higiene bucal durante a gestação</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.5-6 10.5a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span><span>Cuidados relacionados a enjoos, vômitos e alterações de acidez</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7.5c-1.3-1.6-4.5-2-6 .2-1.6 2.3-.6 6.8 1.6 9.6 1.2 1.6 2.6 2.4 4.4 1.4 1.8 1 3.2.2 4.4-1.4 2.2-2.8 3.2-7.3 1.6-9.6-1.5-2.2-4.7-1.8-6-.2z"/><path d="M12 7.5c0-2 .8-3.5 2.5-4.3"/></svg></span><span>Orientações sobre alimentação e prevenção</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><span>Planejamento do acompanhamento odontológico</span></li>
+</ul></div>
+<div class="pn-bloco pn-b-bebe"><h3><span class="pn-bl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span>Para a chegada do bebê</h3>
+<ul class="pn-itens">
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><span>Orientações relacionadas à amamentação</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></span><span>Informações sobre língua presa e freio lingual</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v3h4v-3"/><rect x="7.5" y="6.5" width="9" height="14" rx="3"/><path d="M7.5 11.5h3M7.5 15.5h3"/></svg></span><span>Orientações sobre chupeta e mamadeira</span></li>
+<li><span class="inc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span><span>Primeiros cuidados com a saúde bucal do bebê</span></li>
+</ul>
+<p class="pn-b-nota">A consulta é individualizada, de acordo com a fase da gestação e as condições de saúde de cada gestante.</p>
+</div>
+</div>
+</div></section>
 
-## Dicas para o dia a dia
-- Depois de vomitar, enxágue a boca com água e espere cerca de 30 minutos para escovar.
-- Mantenha a escovação com creme dental com flúor e use fio dental diariamente.
-- Prefira lanches pouco açucarados e beba água ao longo do dia.
-- Se a escova provocar enjoo, experimente uma cabeça menor e escove com calma.
+<!-- Por que é importante -->
+<section class="sec"><div class="wrap pn-porque">
+<div><div class="cab"><p class="sobre-k">Por que fazer</p><h2>Por que o pré-natal odontológico é importante?</h2></div>
+<div class="ret-tx"><p>Durante a gestação, <strong>alterações hormonais, alimentares e comportamentais</strong> podem favorecer inflamações gengivais e outros problemas bucais.</p>
+<p>O acompanhamento odontológico na gravidez permite <strong>identificar essas alterações precocemente</strong>, preservar a saúde da gestante e preparar a família para estabelecer <strong>hábitos saudáveis desde os primeiros dias de vida do bebê</strong>.</p></div></div>
+<div class="pn-tri pn-anima">
+<p class="pn-tri-k">Quando começar</p>
+<h3>Desde o início da gestação</h3>
+<div class="pn-tri-barra" aria-hidden="true"><i></i><b></b></div>
+<ol class="pn-tri-l">
+<li><b>1º trimestre</b><span>Avaliação, orientações e plano de cuidados</span></li>
+<li><b>2º trimestre</b><span>Acompanhamento e orientações conforme a necessidade</span></li>
+<li><b>3º trimestre</b><span>Preparação para a chegada do bebê</span></li>
+</ol>
+<p class="pn-tri-nota">Os atendimentos necessários podem ser realizados <strong>em qualquer fase da gestação</strong>.</p>
+</div>
+</div></section>
 
-## Pensando no bebê
-Na consulta também conversamos sobre o que esperar nos primeiros dias: como observar a mamada, quando suspeitar de [língua presa](avaliacao-freio-lingual), como limpar a boca do bebê e quando fazer a [primeira consulta dele](odontopediatria/primeira-consulta-bebe). Se quiser se preparar para amamentar, conheça o nosso [preparo para a amamentação](amamentacao).
+<!-- Recomendação do Ministério da Saúde -->
+<section class="pn-ms-sec"><div class="wrap"><div class="pn-ms">
+<div class="pn-ms-n" aria-hidden="true"><span><b>1+</b><small>consulta</small></span></div>
+<p><strong>O Ministério da Saúde recomenda</strong> que todas as gestantes realizem pelo menos uma consulta odontológica durante o pré-natal.</p>
+</div></div></section>
+
+<!-- Seção do bebê -->
+<section class="sec pn-bebe-sec" id="bebe">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:6%;--y:18%;--d:0s"></span><span style="--x:18%;--y:72%;--d:-1.2s"></span><span style="--x:34%;--y:10%;--d:-2.1s"></span><span style="--x:52%;--y:86%;--d:-.6s"></span><span style="--x:68%;--y:14%;--d:-1.7s"></span><span style="--x:82%;--y:62%;--d:-2.6s"></span><span style="--x:94%;--y:26%;--d:-.9s"></span></div>
+<div class="wrap">
+<div class="pn-bebe-top">
+<div class="cab"><p class="sobre-k">Pensando no bebê</p><h2>O cuidado com seu bebê começa antes do nascimento.</h2></div>
+<div class="pn-bebe-tx"><p>A gestação é uma excelente oportunidade para esclarecer dúvidas sobre <strong>amamentação, desenvolvimento oral, língua presa, nascimento dos primeiros dentes e prevenção de cáries</strong>.</p>
+<p>Na Family Tree, orientamos as famílias para que estejam <strong>mais preparadas e seguras</strong> com a chegada do bebê.</p></div>
+</div>
+<ol class="pn-jorn pn-anima">
+<li class="pn-j-aqui"><div class="pn-j"><span class="pn-j-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><small>Durante a gestação</small><strong>Pré-natal odontológico</strong><span>Saúde da mãe e preparo da família.</span><em>Você está aqui</em></div></li>
+<li><a class="pn-j" href="{{r}}odontopediatria/avaliacao-lingua-presa/"><span class="pn-j-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></span><small>Primeiros dias de vida</small><strong>Avaliação de língua presa</strong><span>Língua, sucção e amamentação.</span><i>{{ico-seta}}</i></a></li>
+<li><a class="pn-j" href="{{r}}odontopediatria/nascimento-primeiros-dentes/"><span class="pn-j-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg></span><small>Por volta dos 6 meses</small><strong>Nascimento dos primeiros dentes</strong><span>O que esperar e como cuidar.</span><i>{{ico-seta}}</i></a></li>
+<li><a class="pn-j" href="{{r}}odontopediatria/primeira-consulta-bebe/"><span class="pn-j-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg></span><small>Primeiro dente ou até 1 ano</small><strong>Primeira consulta odontopediátrica</strong><span>Prevenção desde o início.</span><i>{{ico-seta}}</i></a></li>
+</ol>
+<p class="pn-jorn-fim">Cuidamos da mãe durante a gestação e acompanhamos a criança em todo o seu desenvolvimento. <a href="{{r}}odontopediatria/">Conheça a odontopediatria</a></p>
+</div></section>
+
+<!-- Quem cuida -->
+<section class="sec"><div class="wrap pn-quem">
+<div class="cab"><p class="sobre-k">Quem cuida</p><h2>Do pré-natal à infância, com a mesma equipe</h2><p>O pré-natal odontológico é conduzido por odontopediatra com experiência em bebês, amamentação e freio lingual. Assim, a família começa o vínculo com quem vai acompanhar o crescimento do seu filho.</p></div>
+<div class="pn-quem-eq">{{equipe:fernanda-abreu}}</div>
+</div></section>
+
+<!-- Perguntas frequentes e chamada lateral -->
+<section class="sec sec-neve"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div>
+<aside class="pn-cta"><span class="pn-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><h3>Cuide de você e prepare-se para a chegada do seu bebê.</h3><p>Conte com nossa equipe para um acompanhamento odontológico individualizado durante a gestação.</p>{{btn:Agende seu pré-natal odontológico}}</aside>
+</div></section>
+
+<!-- Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:amamentacao,odontopediatria/primeira-consulta-bebe,odontopediatria/avaliacao-lingua-presa}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Grávida pode ir ao dentista?
-! Sim, e é recomendado. O atendimento é planejado conforme a fase da gestação e, se necessário, em contato com o obstetra.
-? Posso fazer limpeza durante a gravidez?
-! Na maioria dos casos, sim. A avaliação confirma o melhor momento e a forma mais confortável de fazer.
-? Anestesia e radiografia são permitidas?
-! Quando há necessidade clínica, podem ser utilizadas com segurança, com indicação criteriosa e os cuidados adequados. Cada caso é avaliado individualmente.
-? Em que fase da gestação devo agendar?
-! O segundo trimestre costuma ser o mais confortável. Dor, inchaço ou sangramento devem ser avaliados em qualquer momento.
+! Sim. O acompanhamento odontológico é recomendado durante a gestação e faz parte dos cuidados integrais do pré-natal.
+? Qual é o melhor período da gravidez para ir ao dentista?
+! O acompanhamento pode começar desde o primeiro trimestre. O segundo trimestre costuma ser mais confortável, mas os atendimentos necessários podem ser realizados em qualquer fase da gestação.
+? Grávida pode fazer limpeza nos dentes?
+! Sim. A limpeza profissional pode ser realizada durante a gestação. Na consulta de pré-natal, avaliamos a saúde bucal e indicamos a limpeza quando ela for necessária.
+? Grávida pode receber anestesia odontológica?
+! Sim. Quando necessária, a anestesia local pode ser utilizada com a escolha adequada do anestésico e avaliação das condições de saúde da gestante.
+? É normal a gengiva sangrar durante a gravidez?
+! As alterações hormonais podem favorecer inflamações gengivais. Entretanto, o sangramento merece avaliação e acompanhamento odontológico.
+? Preciso fazer pré-natal odontológico mesmo sem sentir dor?
+! Sim. O acompanhamento preventivo permite identificar alterações que ainda não apresentam sintomas e orientar os cuidados durante a gestação.
+? O pré-natal odontológico também orienta sobre a saúde bucal do bebê?
+! Sim. A consulta é uma oportunidade para esclarecer dúvidas sobre desenvolvimento oral, amamentação, hábitos de sucção e primeiros cuidados odontológicos.
+? Depois que meu bebê nascer, quando devo levá-lo ao odontopediatra?
+! A avaliação pode acontecer desde os primeiros dias de vida, quando houver necessidade. A primeira consulta preventiva é recomendada com o nascimento do primeiro dente ou até o primeiro ano de vida.
 
 === odontopediatria/primeira-consulta-bebe
 tipo: servico
@@ -62,7 +159,7 @@ lead: Cuidado especializado desde os primeiros dias de vida, acompanhando o dese
 img: sala-amamentacao.webp|Sala de amamentação com poltrona e trocador
 wa: Olá! Gostaria de agendar uma avaliação odontológica para o meu bebê.
 equipe: fernanda-abreu, adriana-esteves, amanda-coelho
-rel: odontopediatria/nascimento-primeiros-dentes, avaliacao-freio-lingual, prevencao-e-limpeza-infantil
+rel: odontopediatria/nascimento-primeiros-dentes, odontopediatria/avaliacao-lingua-presa, prevencao-e-limpeza-infantil
 ---
 <!-- Página com layout próprio (HTML). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Destaques logo abaixo do topo -->
@@ -99,7 +196,7 @@ rel: odontopediatria/nascimento-primeiros-dentes, avaliacao-freio-lingual, preve
 <!-- 03 Quando iniciar -->
 <section class="sec"><div class="wrap ret">
 <div><div class="cab"><p class="sobre-k">Quando começar</p><h2>Meu bebê ainda não tem dentes. Preciso levá-lo ao dentista?</h2></div>
-<div class="ret-tx"><p>O acompanhamento odontopediátrico pode começar <strong>antes mesmo dos primeiros dentes</strong>, especialmente quando existem dúvidas relacionadas à <a href="{{r}}amamentacao/">amamentação</a>, ao <a href="{{r}}avaliacao-freio-lingual/">freio lingual</a> ou ao desenvolvimento oral.</p>
+<div class="ret-tx"><p>O acompanhamento odontopediátrico pode começar <strong>antes mesmo dos primeiros dentes</strong>, especialmente quando existem dúvidas relacionadas à <a href="{{r}}amamentacao/">amamentação</a>, ao <a href="{{r}}odontopediatria/avaliacao-lingua-presa/">freio lingual</a> ou ao desenvolvimento oral.</p>
 <p>A primeira consulta preventiva é recomendada com o <strong>nascimento do primeiro dente</strong> ou, no máximo, <strong>até o primeiro ano de vida</strong>.</p></div>
 <div class="acoes" style="margin-top:30px">{{btn:Agendar a consulta do bebê}}</div></div>
 <div class="ret-card">
@@ -134,7 +231,7 @@ rel: odontopediatria/nascimento-primeiros-dentes, avaliacao-freio-lingual, preve
 <section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
 
 <!-- 07 Cuidados relacionados -->
-<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/nascimento-primeiros-dentes,avaliacao-freio-lingual,prevencao-e-limpeza-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/nascimento-primeiros-dentes,odontopediatria/avaliacao-lingua-presa,prevencao-e-limpeza-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Com que idade levar o bebê ao dentista pela primeira vez?
 ! A primeira consulta de rotina é recomendada quando nasce o primeiro dente ou, no máximo, até o primeiro ano de vida. Antes disso, o bebê pode ser avaliado desde o nascimento se houver dúvidas sobre amamentação, freio lingual ou desenvolvimento oral.
@@ -160,8 +257,8 @@ h1: Nascimento dos primeiros dentes do bebê
 lead: Uma fase importante do desenvolvimento infantil, que merece acompanhamento especializado. Orientamos as famílias sobre o nascimento dos dentes, possíveis desconfortos, higiene bucal e prevenção desde cedo.
 img: consulta-09.webp|Criança pequena abraça a odontopediatra ao lado de um bolo de aniversário
 wa: Olá! Tenho uma dúvida sobre o nascimento dos dentes do meu bebê.
-equipe: fernanda-abreu, adriana-esteves, amanda-coelho
-rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, avaliacao-freio-lingual
+equipe: fernanda-abreu, adriana-esteves, amanda-coelho, iasmim-barros
+rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, odontopediatria/avaliacao-lingua-presa
 ---
 <!-- Página educativa com layout próprio (HTML): guia para os pais, mapa interativo dos dentes, sinais, alívio seguro, escovação e convites leves ao contato. Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Índice do guia, logo abaixo do topo -->
@@ -285,14 +382,14 @@ rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, avali
 <!-- 09 Equipe -->
 <section class="sec sec-menta"><div class="wrap">
 <div class="cab"><h2>Quem acompanha essa fase</h2><p>Odontopediatras com experiência no atendimento de bebês e crianças pequenas.</p></div>
-<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho}}</div>
+<div class="equipe">{{equipe:fernanda-abreu,adriana-esteves,amanda-coelho,iasmim-barros}}</div>
 </div></section>
 
 <!-- 10 Perguntas frequentes -->
 <section class="sec" id="duvidas"><div class="wrap"><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
 
 <!-- 11 Para continuar lendo -->
-<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Para continuar aprendendo</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta-bebe,prevencao-e-limpeza-infantil,avaliacao-freio-lingual}}</div><p style="margin-top:28px"><a class="liga" href="{{r}}blog/quando-levar-o-bebe-ao-dentista/">Leia também: quando levar o bebê ao dentista pela primeira vez</a></p><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Para continuar aprendendo</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta-bebe,prevencao-e-limpeza-infantil,odontopediatria/avaliacao-lingua-presa}}</div><p style="margin-top:28px"><a class="liga" href="{{r}}blog/quando-levar-o-bebe-ao-dentista/">Leia também: quando levar o bebê ao dentista pela primeira vez</a></p><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Com quantos meses nascem os primeiros dentes do bebê?
 ! Geralmente, os primeiros dentes aparecem por volta dos seis meses de idade, mas existe uma variação natural entre os bebês.
@@ -327,7 +424,7 @@ lead: Amamentar é natural, mas nem sempre é simples. Informação e apoio faze
 img: amamentacao.webp|Famílias com seus bebês na Family Tree
 wa: Olá! Gostaria de saber como funciona o preparo para a amamentação.
 equipe: fernanda-abreu
-rel: avaliacao-freio-lingual, pre-natal-odontologico, odontopediatria/primeira-consulta-bebe
+rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/pre-natal-odontologico, odontopediatria/primeira-consulta-bebe
 ---
 > Na Family Tree, o preparo para a amamentação une orientação sobre aleitamento materno e conhecimento sobre a boca do bebê. Explicamos como a língua, os lábios e o palato participam da mamada, quais sinais merecem atenção e como buscar ajuda se surgirem dificuldades. O atendimento é conduzido pela Dra. Fernanda Abreu, odontopediatra habilitada em aleitamento materno.
 
@@ -351,7 +448,7 @@ A mamada é um trabalho coordenado entre o bebê e quem amamenta. O bebê precis
 - Pega que escapa, estalos ou mamadas muito longas.
 - Bebê que parece sempre com fome ou ganho de peso abaixo do esperado.
 
-Nesses casos, avaliamos se a dificuldade tem relação com a [língua presa](avaliacao-freio-lingual) ou se existem outras causas que podem ser ajustadas com orientação. Trabalhamos em conjunto com o pediatra do bebê e, quando necessário, com fonoaudiólogos.
+Nesses casos, avaliamos se a dificuldade tem relação com a [língua presa](odontopediatria/avaliacao-lingua-presa) ou se existem outras causas que podem ser ajustadas com orientação. Trabalhamos em conjunto com o pediatra do bebê e, quando necessário, com fonoaudiólogos.
 
 ? Quando procurar o preparo para a amamentação?
 ! Ainda na gestação, para se preparar, ou a qualquer momento depois do nascimento, sempre que houver dor, insegurança ou dificuldade.
@@ -360,94 +457,495 @@ Nesses casos, avaliamos se a dificuldade tem relação com a [língua presa](ava
 ? Toda dificuldade para mamar é por causa do freio da língua?
 ! Não. Pega, posição, fluxo de leite e outras condições também influenciam. A avaliação busca a causa real.
 
-=== avaliacao-freio-lingual
+=== odontopediatria/avaliacao-lingua-presa
 tipo: servico
 marca: odonto
 fase: Para bebês
+topo: proprio
 nome: Avaliação de língua presa
-resumo: Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.
-pontos: Função antes da aparência|A decisão considera como a língua se movimenta e funciona, não só como o freio parece.; História completa|Gestação, parto, mamadas e ganho de peso fazem parte da avaliação.; Decisão compartilhada|Explicamos se há indicação, quais são as alternativas e o que esperar de cada uma.
-title: Avaliação de língua presa (freio lingual) em São Paulo
-desc: Avaliação de língua presa em bebês e crianças na Family Tree: mobilidade da língua, função, amamentação e história clínica. Cirurgia somente quando indicada.
-h1: Avaliação de língua presa
-lead: Nem todo freio curto precisa de cirurgia. A avaliação existe para descobrir o que o seu filho realmente precisa.
-img: amamentacao.webp|Mães com bebês em consulta na Family Tree
-wa: Olá! Gostaria de agendar uma avaliação do freio lingual.
+resumo: Avaliação especializada do freio lingual, da mobilidade da língua, da eficiência da sucção e dos possíveis impactos na amamentação.
+title: Avaliação de Língua Presa em Bebês em São Paulo | Family Tree
+desc: Avaliação especializada de língua presa, freio lingual e dificuldades na amamentação. Atendimento de bebês na Faria Lima e Vila Clementino.
+h1: Avaliação de língua presa em bebês
+lead: Avaliação especializada do freio lingual, considerando a mobilidade da língua, a eficiência da sucção e os possíveis impactos na amamentação, com uma abordagem individualizada para cada bebê.
+img: amamentacao.webp|Mães com seus bebês na Family Tree
+wa: Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.
 equipe: fernanda-abreu
-rel: frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta-bebe
+rel: odontopediatria/frenectomia-a-laser, amamentacao, odontopediatria/primeira-consulta-bebe
 ---
-> Língua presa, ou anquiloglossia, é a limitação dos movimentos da língua causada pelo freio lingual. Pode afetar a amamentação, a alimentação e, mais tarde, alguns sons da fala. O diagnóstico considera a anatomia e, principalmente, a função da língua.
+<!-- Página com layout próprio (topo: proprio, prefixo lp- no CSS). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Topo -->
+<section class="heroi lp-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:6%;--s:16px;--d:0s;--c:#f39aa6"></span><span style="--x:19%;--s:10px;--d:-5s"></span><span style="--x:37%;--s:13px;--d:-9s;--c:#c7a3d6"></span><span style="--x:55%;--s:9px;--d:-3s;--c:#f39aa6"></span><span style="--x:71%;--s:15px;--d:-11s"></span><span style="--x:88%;--s:11px;--d:-7s;--c:#c7a3d6"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para bebês e recém-nascidos</span>
+<h1>Avaliação de <span class="brilho">língua presa</span> em bebês</h1>
+<p class="lead">Avaliação especializada do freio lingual, considerando a <strong>mobilidade da língua</strong>, a <strong>eficiência da sucção</strong> e os <strong>possíveis impactos na amamentação</strong>, com uma abordagem individualizada para cada bebê.</p>
+<div class="acoes">{{btn:Agendar avaliação}}<a class="liga" href="#sinais">Sinais que merecem atenção</a></div>
+<p class="lp-enc"><span class="lp-enc-av" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0c0 3-2 4-3 6s-1 4-4 4"/><path d="M9 10a3 3 0 0 1 6 0"/></svg></i><i><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i></span><span>Recebemos bebês encaminhados por <strong>pediatras, fonoaudiólogos e consultoras de amamentação</strong>.</span></p>
+</div>
+<div class="lp-foto">
+<img src="{{r}}assets/img/amamentacao.webp" alt="Mães com seus bebês na Family Tree" width="561" height="416" fetchpriority="high">
+<p class="pn-chip c1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></i><span><b>Desde os primeiros dias</b><small>de vida do bebê</small></span></p>
+<p class="pn-chip c2 lp-chip-gota"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.5-6 10.5a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5z"/></svg></i><span><b>Foco na amamentação</b><svg class="lp-onda" viewBox="0 0 80 20" aria-hidden="true"><path d="M0 10c5-8 10-8 15 0s10 8 15 0 10-8 15 0 10 8 15 0 10-8 15 0 5 4 5 4"/></svg></span></p>
+</div>
+</div></section>
 
-Recebemos muitos bebês encaminhados por pediatras, fonoaudiólogos e consultoras de amamentação. Nosso papel é entender se o freio explica a dificuldade ou se existe outra causa que pode ser manejada sem procedimento. Por isso a avaliação é cuidadosa e sem pressa.
+<!-- Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><strong>Avaliação anatômica e funcional</strong><span>Análise do freio lingual, da mobilidade da língua e de sua função durante a alimentação.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><div><strong>Um olhar para a amamentação</strong><span>Investigação das dificuldades na pega, sucção, esforço durante as mamadas e desconforto materno.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><strong>Conduta individualizada</strong><span>Diagnóstico criterioso e definição da abordagem mais adequada às necessidades de cada bebê.</span></div></li>
+</ul></div></section>
 
-## Sinais que merecem avaliação
-- Dor ou machucados nas mamas durante a amamentação.
-- Pega que escapa, estalos ou mamadas muito longas e cansativas.
-- Ganho de peso abaixo do esperado, acompanhado pelo pediatra.
-- Dificuldade de elevar a língua ou de colocá-la para fora.
-- Em crianças maiores, dificuldade com alguns sons ou alimentos.
+<!-- O que é: texto natural + ilustração interativa da língua -->
+<section class="sec lp-def-sec"><div class="wrap lp-def">
+<div class="lp-def-tx">
+<p class="sobre-k lp-k">O que é língua presa</p>
+<p class="lp-verbete" aria-hidden="true"><b>an·qui·lo·glos·si·a</b><small>substantivo feminino · popularmente, <em>língua presa</em></small></p>
+<p class="lp-def-p">A língua presa, também conhecida como <strong>anquiloglossia</strong>, é uma alteração do freio lingual que <strong>limita os movimentos da língua</strong> e pode interferir na amamentação.</p>
+<p>Na Family Tree, avaliamos não apenas a <strong>anatomia do freio</strong>, mas também <strong>sua função</strong>, o <strong>histórico do bebê</strong> e as <strong>dificuldades relatadas pela mãe</strong>.</p>
+</div>
+<figure class="lp-lingua" data-lingua data-m="livre">
+<div class="lp-lg-bt" role="group" aria-label="Comparar a mobilidade da língua">
+<button type="button" data-lg="livre" aria-pressed="true">Mobilidade livre</button>
+<button type="button" data-lg="presa" aria-pressed="false">Movimento limitado</button>
+</div>
+<div class="lp-lg-cena">
+<svg viewBox="0 0 320 250" role="img" aria-label="Ilustração da boca de um bebê: a língua se eleva com liberdade ou fica limitada pelo freio lingual">
+<defs><radialGradient id="lgBoca" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#8e3352"/><stop offset="1" stop-color="#5a1d36"/></radialGradient>
+<linearGradient id="lgLing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6a2b2"/><stop offset="1" stop-color="#e57a92"/></linearGradient>
+<clipPath id="lgClip"><ellipse cx="160" cy="128" rx="112" ry="80"/></clipPath></defs>
+<ellipse class="lg-labio" cx="160" cy="128" rx="134" ry="102"/>
+<ellipse cx="160" cy="128" rx="112" ry="80" fill="url(#lgBoca)"/>
+<g clip-path="url(#lgClip)">
+<path class="lg-palato" d="M48 92C80 52 240 52 272 92" />
+<path class="lg-alvo" d="M92 84C130 62 190 62 228 84"/>
+<path class="lg-chao" d="M40 210C90 176 230 176 280 210V230H40z"/>
+<rect class="lg-freio lg-f1" x="157" y="128" width="6" height="74" rx="3"/>
+<rect class="lg-freio lg-f2" x="154" y="128" width="12" height="74" rx="6"/>
+<g class="lg-ling">
+<path class="lg-l1" d="M72 196C72 150 112 128 160 128S248 150 248 196C248 214 210 222 160 222S72 214 72 196z" fill="url(#lgLing)"/>
+<path class="lg-l2" d="M72 196C72 152 108 130 140 130C150 130 156 136 160 144C164 136 170 130 180 130C212 130 248 152 248 196C248 214 210 222 160 222S72 214 72 196z" fill="url(#lgLing)"/>
+<path class="lg-sulco" d="M160 150V196"/>
+</g>
+</g>
+<path class="lg-brilho" d="M150 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+</svg>
+<p class="lp-lg-leg"><span data-lg-tx="livre">A língua se eleva e se projeta com liberdade, favorecendo a pega e a sucção.</span><span data-lg-tx="presa" hidden>O freio restringe a elevação da língua, e a ponta pode ficar em formato de coração.</span></p>
+</div>
+<figcaption>Ilustração simplificada. A avaliação considera a anatomia e, principalmente, a função da língua.</figcaption>
+</figure>
+</div></section>
 
-## Como é a avaliação
-1. **História completa.** Da gestação ao parto e aos primeiros dias ou meses de vida.
-2. **Exame da língua e do freio.** Observamos forma, inserção e mobilidade.
-3. **Observação da função.** Quando possível, acompanhamos a mamada.
-4. **Decisão compartilhada.** Explicamos se há indicação de [frenectomia](frenectomia-a-laser), quais são as alternativas e o que esperar de cada uma.
+<!-- Sinais (seção principal: interativa) -->
+<section class="sec sec-neve lp-sinais-sec" id="sinais"><div class="wrap">
+<div class="cab"><p class="sobre-k">Sinais de atenção</p><h2>Quais sinais podem indicar língua presa no bebê?</h2><p>Toque nos sinais que você tem percebido. Ao final, você pode enviar a lista para a nossa equipe.</p></div>
+<div class="lp-sinais" data-sinais>
+<div class="lp-s-grupos">
+<div class="lp-s-g"><h3><span aria-hidden="true">01</span>Para quem amamenta</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path d="M13 9.5l-2 3h3l-2 3"/></svg></i><span>Dor ou desconforto durante a amamentação</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9.5 8.5l2 3-2 2 3 2.5"/></svg></i><span>Fissuras e machucados nos mamilos</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">02</span>Durante as mamadas</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldade para manter a pega</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg></i><span>Estalos durante a sucção</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg></i><span>Mamadas prolongadas ou pouco eficientes</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/></svg></i><span>Cansaço excessivo durante as mamadas</span></button></li>
+</ul></div>
+<div class="lp-s-g"><h3><span aria-hidden="true">03</span>No bebê</h3><ul>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M6 19l2-9h8l2 9"/><path d="M12 10V6M9.5 6h5"/></svg></i><span>Dificuldade no ganho de peso</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span>Limitação dos movimentos da língua</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19V5M7 10l5-5 5 5"/><path d="M8 19h8"/></svg></i><span>Dificuldade para elevar ou projetar a língua</span></button></li>
+</ul></div>
+</div>
+<aside class="lp-res" aria-live="polite">
+<div class="lp-anel" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="lp-anel-p" cx="60" cy="60" r="52"/></svg><span><b data-sinais-n>0</b><small>de 9 sinais</small></span></div>
+<p class="lp-res-tx" data-sinais-tx>Toque nos sinais que você tem observado. Depois, envie a lista para a nossa equipe pelo WhatsApp.</p>
+{{btn:Enviar para a equipe}}
+<p class="lp-res-obs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>Esses sinais também podem ter outras causas e, isoladamente, não confirmam o diagnóstico de língua presa.</span></p>
+</aside>
+</div>
+</div></section>
 
-## Um cuidado em rede
-A amamentação e a fala envolvem diferentes profissionais. Sempre que necessário, conversamos com o pediatra e o fonoaudiólogo da família, para que todos sigam o mesmo plano.
+<!-- O que avaliamos -->
+<section class="sec lp-av-sec"><div class="wrap lp-av">
+<div class="lp-av-cab">
+<div class="cab"><p class="sobre-k">Na consulta</p><h2>O que avaliamos durante a consulta?</h2><p>Uma avaliação completa e sem pressa, que olha para o bebê, para a mamada e para a mãe.</p></div>
+<div class="lp-av-n" aria-hidden="true"><b data-av-n>0</b><span>de 10 pontos<br>avaliados</span></div>
+<div class="acoes">{{btn:Agendar avaliação}}</div>
+</div>
+<ol class="lp-av-l" data-av>
+<li data-g="A história"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><span>Histórico gestacional e nascimento do bebê</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><span>Histórico da amamentação</span></li>
+<li data-g="A boca do bebê"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></span><span>Anatomia e inserção do freio lingual</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M4 17c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/><path d="M4 7c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/></svg></span><span>Mobilidade e função da língua</span></li>
+<li data-g="A mamada"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></span><span>Pega e eficiência da sucção</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg></span><span>Duração e frequência das mamadas</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M6 19l2-9h8l2 9"/><path d="M12 10V6M9.5 6h5"/></svg></span><span>Ganho de peso do bebê</span></li>
+<li data-g="A mãe"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.6"/><path d="M6.5 21c0-5 2.4-8.5 5.5-8.5s5.5 3.5 5.5 8.5"/><path d="M12 16.8s-1.8-1-1.8-2.2c0-.9 1.2-1.2 1.8-.5.6-.7 1.8-.4 1.8.5 0 1.2-1.8 2.2-1.8 2.2z"/></svg></span><span>Dor, fissuras e desconforto materno</span></li>
+<li data-g="Em rede"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2l2.6 7.5M15.7 8.2l-2.6 7.5M8.5 7h7"/></svg></span><span>Exames e avaliações realizadas por outros profissionais</span></li>
+<li data-g="A conduta"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span>Necessidade de acompanhamento ou intervenção cirúrgica</span></li>
+</ol>
+</div></section>
 
-? Todo bebê com freio curto precisa operar?
-! Não. A indicação depende do impacto na função. Muitos casos melhoram com ajuste de pega, orientação ou acompanhamento fonoaudiológico.
-? Com que idade posso avaliar?
-! Desde os primeiros dias de vida. Crianças maiores também podem ser avaliadas, em geral junto com fonoaudiólogo.
-? O teste da linguinha da maternidade não basta?
-! Ele é uma triagem importante. Quando há dúvida ou dificuldade na amamentação, uma avaliação mais detalhada ajuda a decidir com segurança.
-? O procedimento pode ser feito no mesmo dia?
-! Pode, quando há indicação, a família está segura e as condições clínicas permitem. Isso é conversado na avaliação.
+<!-- Amamentação -->
+<section class="sec lp-mama-sec" id="amamentacao"><div class="wrap lp-mama">
+<div class="lp-mama-tx">
+<p class="sobre-k lp-k">Amamentação</p>
+<div class="lp-chat pn-anima">
+<h2 class="lp-msg lp-msg-mae"><span class="lp-msg-quem">O que muitas mães nos contam</span>“Meu bebê está ganhando peso, mas sinto dor ao amamentar.”</h2>
+<p class="lp-digita" aria-hidden="true"><i></i><i></i><i></i></p>
+<p class="lp-msg lp-msg-ft"><span class="lp-msg-quem">Equipe Family Tree</span>O ganho de peso adequado <strong>não exclui a possibilidade de dificuldades</strong> durante a amamentação. Dores persistentes, fissuras nos mamilos e esforço excessivo durante a sucção <strong>merecem investigação</strong>.</p>
+<p class="lp-msg lp-msg-ft">Nossa avaliação considera tanto o <strong>desenvolvimento do bebê</strong> quanto o <strong>conforto e a saúde da mãe</strong> durante a amamentação.</p>
+</div>
+</div>
+<div class="lp-venn pn-anima" aria-hidden="true">
+<div class="lp-vc lp-vc-b"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg><b>O bebê</b><small>desenvolvimento, sucção e ganho de peso</small></div>
+<div class="lp-vc lp-vc-m"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><b>A mãe</b><small>conforto, dor e saúde das mamas</small></div>
+<div class="lp-v-meio"><span>Nossa<br>avaliação</span></div>
+</div>
+</div></section>
 
-=== frenectomia-a-laser
+<!-- Quando a frenectomia é indicada -->
+<section class="sec lp-fren-sec"><div class="wrap lp-fren">
+<div class="lp-fren-foto"><img src="{{r}}assets/img/laser-alta-potencia.webp" alt="Equipamento de laser de alta potência usado na frenectomia" loading="lazy"><p class="lp-fren-selo"><b>Laser</b><span>de alta potência</span></p></div>
+<div class="lp-fren-tx">
+<div class="cab"><p class="sobre-k">Quando indicada</p><h2>Quando a frenectomia é indicada?</h2></div>
+<p>Nem toda alteração do freio lingual necessita de intervenção cirúrgica. A indicação da frenectomia considera:</p>
+<ol class="lp-crit pn-anima">
+<li><b>1</b><span>A limitação funcional da língua</span></li>
+<li><b>2</b><span>Os impactos na amamentação</span></li>
+<li><b>3</b><span>A resposta às medidas de suporte</span></li>
+</ol>
+<p>Quando indicada, a Family Tree realiza o procedimento com <strong>tecnologia a laser de alta potência</strong>, mediante planejamento individualizado.</p>
+<p><a class="liga" href="{{r}}odontopediatria/frenectomia-a-laser/">Conheça a frenectomia a laser</a></p>
+</div>
+</div></section>
+
+<!-- Atendimento multidisciplinar -->
+<section class="sec lp-rede-sec">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:5%;--y:20%;--d:0s"></span><span style="--x:16%;--y:78%;--d:-1.4s"></span><span style="--x:31%;--y:12%;--d:-2.2s"></span><span style="--x:47%;--y:88%;--d:-.7s"></span><span style="--x:62%;--y:8%;--d:-1.9s"></span><span style="--x:79%;--y:70%;--d:-2.5s"></span><span style="--x:95%;--y:30%;--d:-1s"></span></div>
+<div class="wrap lp-rede">
+<div class="lp-rede-tx">
+<div class="cab"><p class="sobre-k">Atendimento multidisciplinar</p><h2>Um cuidado que integra diferentes especialidades</h2></div>
+<p>Valorizamos o acompanhamento multidisciplinar e a troca de informações com <strong>pediatras, fonoaudiólogos e consultoras de amamentação</strong>, buscando compreender as necessidades do bebê e definir a conduta mais adequada.</p>
+<p class="lp-rede-obs">Recebeu um encaminhamento ou tem relatórios de outros profissionais? Traga para a avaliação.</p>
+</div>
+<div class="lp-orb" aria-hidden="true">
+<div class="lp-orb-c"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path d="M9.7 11.6v.2M14.3 11.6v.2"/></svg><b>Bebê e família</b></div>
+<div class="lp-orb-anel">
+<span style="--a:0deg"><i><svg viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/></svg>Pediatra</i></span>
+<span style="--a:90deg"><i><svg viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0c0 3-2 4-3 6s-1 4-4 4"/><path d="M9 10a3 3 0 0 1 6 0"/></svg>Fonoaudiologia</i></span>
+<span style="--a:180deg"><i><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg>Consultoria em amamentação</i></span>
+<span style="--a:270deg"><i><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/></svg>Odontopediatria</i></span>
+</div>
+</div>
+</div></section>
+
+<!-- Dra. Fernanda -->
+<section class="sec lp-dra-sec"><div class="wrap lp-dra">
+<!-- Vídeo da Dra. Fernanda: coloque o arquivo em site/assets/video/ e preencha data-video="avaliacao.mp4" (ou o código de um vídeo do YouTube). Vazio = só a foto. -->
+<figure class="lp-dra-foto" data-video=""><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="Dra. Fernanda Abreu, odontopediatra da Family Tree" loading="lazy"><figcaption class="lp-dra-selo"><b>CROSP 116020</b><span>Responsável técnica</span></figcaption></figure>
+<div class="lp-dra-tx">
+<div class="cab"><p class="sobre-k">Quem avalia</p><h2>Dra. Fernanda Abreu</h2><p>Odontopediatra e consultora em aleitamento materno, atende <strong>recém-nascidos e bebês</strong> com dificuldades na amamentação e suspeita de língua presa, em parceria com os profissionais que acompanham a família.</p></div>
+<ul class="lp-form">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></i><span><b>Cirurgiã-dentista e especialista em Odontopediatria</b>pela USP</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/></svg></i><span><b>Atualização em atendimento a bebês</b>pela USP</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Consultora em aleitamento materno e Neonatologia</b>pela NEOM</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></i><span><b>Habilitação em Laser</b>pela Faculdade Innovare</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span><b>Atualização em Cirurgia em Odontopediatria</b>pela USP</span></li>
+</ul>
+<p><a class="liga" href="{{r}}equipe/fernanda-abreu/">Conheça a trajetória da Dra. Fernanda</a></p>
+</div>
+</div></section>
+
+<!-- Perguntas frequentes e chamada lateral -->
+<section class="sec sec-neve"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}<p class="lp-leia"><a class="liga" href="{{r}}blog/como-saber-se-o-bebe-tem-lingua-presa/">Leia também: como saber se o bebê tem língua presa</a></p></div>
+<aside class="pn-cta lp-cta"><span class="pn-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><h3>Está enfrentando dificuldades na amamentação?</h3><p>Conte com nossa equipe especializada para avaliar o freio lingual do seu bebê e compreender a origem dessas dificuldades.</p>{{btn:Agende uma avaliação}}</aside>
+</div></section>
+
+<!-- Cuidados relacionados -->
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/frenectomia-a-laser,amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? Como saber se meu bebê tem língua presa?
+! Dificuldades na pega, dores durante a amamentação e limitação dos movimentos da língua podem motivar uma investigação. O diagnóstico depende de uma avaliação anatômica e funcional.
+? O que é o teste da linguinha?
+! É uma avaliação do freio lingual realizada para identificar possíveis restrições dos movimentos da língua do bebê.
+? Meu bebê passou no teste da linguinha, mas tenho dificuldade para amamentar. Preciso de uma nova avaliação?
+! Dificuldades persistentes na amamentação justificam uma investigação, mesmo quando a avaliação inicial não identificou alterações.
+? Língua presa pode causar dor durante a amamentação?
+! Em alguns casos, a restrição da mobilidade da língua pode interferir na pega e contribuir para dores e lesões nos mamilos. Outras possíveis causas também devem ser investigadas.
+? Meu bebê está ganhando peso normalmente. Ele ainda pode ter língua presa?
+! Sim. O ganho de peso é um dos aspectos avaliados, mas também consideramos a função da língua, a eficiência das mamadas e o conforto materno.
+? Todo bebê com língua presa precisa de cirurgia?
+! Não. A indicação depende da limitação funcional, dos sintomas e da avaliação individualizada, considerando também as alternativas não cirúrgicas.
+? Com quantos dias de vida o bebê pode ser avaliado?
+! A avaliação pode ser realizada desde os primeiros dias de vida, especialmente quando existem dificuldades na amamentação ou suspeita de alteração do freio lingual.
+? A frenectomia pode ser realizada no mesmo dia da avaliação?
+! Dependendo da indicação clínica, das condições de saúde do bebê e da disponibilidade da equipe, existe a possibilidade de realizar o procedimento no mesmo dia.
+? A Family Tree realiza frenectomia a laser?
+! Sim. Trabalhamos com laser de alta potência para a realização do procedimento, quando indicado pelo profissional responsável.
+
+=== odontopediatria/frenectomia-a-laser
 tipo: servico
 marca: odonto
 fase: Para bebês e crianças
+topo: proprio
 nome: Frenectomia a laser
-resumo: Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.
-pontos: Indicação criteriosa|O procedimento só é proposto depois de uma avaliação completa da função da língua.; Laser de alta potência|Corte preciso e controle do sangramento, com protocolo adequado à idade.; Acompanhamento depois|Reavaliamos a cicatrização e a função, em parceria com outros profissionais.
-title: Frenectomia a laser em São Paulo para bebês e crianças
-desc: Frenectomia lingual com laser de alta potência em São Paulo, com avaliação prévia, indicação criteriosa e acompanhamento. Family Tree, Faria Lima e Vila Clementino.
-h1: Frenectomia a laser
-lead: Um procedimento preciso, indicado somente depois de uma avaliação completa da função da língua.
-img: consulta-08.webp|Dentista da Family Tree ao lado do equipamento de laser
-wa: Olá! Gostaria de informações sobre frenectomia a laser.
+resumo: Liberação do freio lingual com laser de alta potência, com avaliação funcional, planejamento individualizado e acompanhamento pós-operatório.
+title: Frenectomia a Laser em São Paulo | Family Tree
+desc: Frenectomia lingual a laser de alta potência em São Paulo. Atendimento especializado de bebês e crianças com a Dra. Fernanda Abreu.
+h1: Frenectomia lingual a laser
+lead: Procedimento realizado com laser de alta potência para a liberação do freio lingual, com avaliação funcional, planejamento individualizado e acompanhamento especializado de bebês e crianças.
+img: laser-alta-potencia.webp|Equipamento de laser de alta potência usado na frenectomia
+wa: Olá! Meu filho recebeu indicação de frenectomia e gostaria de agendar uma avaliação.
 equipe: fernanda-abreu
-rel: avaliacao-freio-lingual, amamentacao, odontopediatria/primeira-consulta-bebe
+rel: odontopediatria/avaliacao-lingua-presa, amamentacao, odontopediatria/primeira-consulta-bebe
 ---
-> Frenectomia lingual é o procedimento que libera o freio da língua quando ele limita a função. Na Family Tree, é realizada com laser de alta potência, após avaliação, pela Dra. Fernanda Abreu (CROSP 116020), habilitada em laser e consultora em aleitamento materno.
+<!-- Página com layout próprio (topo: proprio, prefixo fl- no CSS; reaproveita peças lp- e pn-). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Fotos: quando houver, troque a do topo por uma da Dra. Fernanda ao lado do laser e use uma de avaliação de bebê no colo da mãe. -->
+<!-- Topo -->
+<section class="heroi lp-heroi fl-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:5%;--s:14px;--d:0s;--c:#f39aa6"></span><span style="--x:21%;--s:10px;--d:-6s"></span><span style="--x:40%;--s:12px;--d:-10s;--c:#c7a3d6"></span><span style="--x:58%;--s:9px;--d:-3s;--c:#f39aa6"></span><span style="--x:76%;--s:15px;--d:-12s"></span><span style="--x:92%;--s:10px;--d:-8s;--c:#c7a3d6"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para bebês e crianças</span>
+<h1>Frenectomia lingual <span class="brilho">a laser</span></h1>
+<p class="lead">Procedimento realizado com <strong>laser de alta potência</strong> para a liberação do freio lingual, com <strong>avaliação funcional</strong>, <strong>planejamento individualizado</strong> e <strong>acompanhamento especializado</strong> de bebês e crianças.</p>
+<div class="acoes">{{btn:Agendar avaliação}}<a class="liga" href="#procedimento">Como funciona o procedimento</a></div>
+<p class="lp-enc fl-enc"><span class="fl-enc-ft" aria-hidden="true"><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="" width="58" height="58" loading="lazy"></span><span>Procedimento realizado pela <strong>Dra. Fernanda Abreu</strong>, odontopediatra habilitada em laser e consultora em aleitamento materno.</span></p>
+</div>
+<div class="lp-foto fl-foto">
+<img src="{{r}}assets/img/laser-alta-potencia.webp" alt="Equipamento de laser de alta potência usado na frenectomia da Family Tree" width="828" height="580" fetchpriority="high">
+<p class="pn-chip c1 fl-chip-dia"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></i><span><b>Avaliação e procedimento</b><small>no mesmo dia, quando indicado</small></span></p>
+<p class="pn-chip c2 fl-chip-laser"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></i><span><b>Laser de alta potência</b><svg class="fl-raio" viewBox="0 0 80 20" aria-hidden="true"><path d="M2 10h76"/></svg></span></p>
+</div>
+</div></section>
 
-## Por que laser
-O laser de alta potência permite um corte preciso e ajuda a controlar o sangramento durante o procedimento. O conforto e a recuperação variam de paciente para paciente, e toda cirurgia tem cuidados e riscos, que explicamos com clareza antes da decisão.
+<!-- Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></span><div><strong>Experiência especializada</strong><span>Atendimento conduzido por profissional com experiência em odontologia para bebês, avaliação do freio lingual e amamentação.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></span><div><strong>Laser de alta potência</strong><span>Tecnologia que permite precisão cirúrgica e auxilia no controle do sangramento durante o procedimento.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M12 15.2s-2.6-1.5-2.6-3.2c0-1.3 1.7-1.8 2.6-.7.9-1.1 2.6-.6 2.6.7 0 1.7-2.6 3.2-2.6 3.2z"/></svg></span><div><strong>Acompanhamento pós-operatório</strong><span>Orientações à família, acompanhamento da cicatrização e reavaliação da função da língua.</span></div></li>
+</ul></div></section>
 
-## Como funciona
-1. **Avaliação.** Confirmamos se existe indicação e se é o momento adequado.
-2. **Preparo.** Orientamos a família sobre alimentação, posicionamento e cuidados. Todos usam proteção ocular.
-3. **Procedimento.** O protocolo de anestesia e de contenção é definido conforme a idade e a condição clínica.
-4. **Logo depois.** O bebê pode mamar assim que liberado, com apoio da equipe.
-5. **Acompanhamento.** Reavaliamos a cicatrização e a função, em parceria com pediatra e fonoaudiólogo quando necessário.
+<!-- O que é: texto natural + ilustração da língua (antes e depois da liberação) -->
+<section class="sec fl-def-sec"><div class="wrap lp-def fl-def">
+<div class="lp-def-tx fl-def-tx">
+<p class="lp-k">O procedimento</p>
+<p class="fl-frase pn-anima">A frenectomia lingual é um procedimento cirúrgico indicado quando o freio <mark class="fl-marca">restringe os movimentos da língua</mark> e <mark class="fl-marca">compromete sua função</mark>.</p>
+<p>Na Family Tree, o procedimento é realizado pela <strong>Dra. Fernanda Abreu</strong>, odontopediatra, habilitada em laser e consultora em aleitamento materno, unindo <strong>conhecimento técnico</strong>, <strong>tecnologia</strong> e <strong>cuidado individualizado</strong>.</p>
+<p class="fl-busca">Também é procurada como <em>cirurgia de língua presa</em>, <em>cirurgia do freio lingual</em> ou <em>frenotomia a laser</em>. A técnica mais adequada é definida na avaliação.</p>
+</div>
+<figure class="lp-lingua fl-lingua" data-lingua data-m="presa">
+<div class="lp-lg-bt" role="group" aria-label="Comparar a língua antes e depois da liberação do freio">
+<button type="button" data-lg="presa" aria-pressed="true">Freio restringindo</button>
+<button type="button" data-lg="livre" aria-pressed="false">Após a liberação</button>
+</div>
+<div class="lp-lg-cena">
+<svg viewBox="0 0 320 250" role="img" aria-label="Ilustração da boca de um bebê: com o freio restringindo, a língua sobe pouco; após a liberação, ela ganha possibilidade de movimento">
+<defs><radialGradient id="lgBoca" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#8e3352"/><stop offset="1" stop-color="#5a1d36"/></radialGradient>
+<linearGradient id="lgLing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6a2b2"/><stop offset="1" stop-color="#e57a92"/></linearGradient>
+<clipPath id="lgClip"><ellipse cx="160" cy="128" rx="112" ry="80"/></clipPath></defs>
+<ellipse class="lg-labio" cx="160" cy="128" rx="134" ry="102"/>
+<ellipse cx="160" cy="128" rx="112" ry="80" fill="url(#lgBoca)"/>
+<g clip-path="url(#lgClip)">
+<path class="lg-palato" d="M48 92C80 52 240 52 272 92" />
+<path class="lg-alvo" d="M92 84C130 62 190 62 228 84"/>
+<path class="lg-chao" d="M40 210C90 176 230 176 280 210V230H40z"/>
+<rect class="lg-freio lg-f1" x="157" y="128" width="6" height="74" rx="3"/>
+<rect class="lg-freio lg-f2" x="154" y="128" width="12" height="74" rx="6"/>
+<g class="lg-ling">
+<path class="lg-l1" d="M72 196C72 150 112 128 160 128S248 150 248 196C248 214 210 222 160 222S72 214 72 196z" fill="url(#lgLing)"/>
+<path class="lg-l2" d="M72 196C72 152 108 130 140 130C150 130 156 136 160 144C164 136 170 130 180 130C212 130 248 152 248 196C248 214 210 222 160 222S72 214 72 196z" fill="url(#lgLing)"/>
+<path class="lg-sulco" d="M160 150V196"/>
+</g>
+</g>
+<path class="lg-brilho" d="M150 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+</svg>
+<p class="lp-lg-leg"><span data-lg-tx="presa">O freio restringe a elevação da língua, o que pode comprometer funções como a pega e a sucção.</span><span data-lg-tx="livre" hidden>Após a liberação, a língua ganha possibilidade de movimento. Aprender a usá-lo pode exigir acompanhamento.</span></p>
+</div>
+<figcaption>Ilustração simplificada. Os resultados variam conforme cada caso e são acompanhados nos retornos.</figcaption>
+</figure>
+</div></section>
 
-## O que a cirurgia não faz sozinha
-Liberar o freio aumenta a possibilidade de movimento da língua. Aprender a usar esse movimento pode exigir ajuste de pega, exercícios orientados ou terapia fonoaudiológica. Por isso olhamos para a função antes e depois do procedimento.
+<!-- Quando é indicada -->
+<section class="sec sec-neve fl-ind-sec" id="indicacao"><div class="wrap fl-ind">
+<div class="fl-ind-cab">
+<div class="cab"><p class="sobre-k">Indicação</p><h2>Quando a frenectomia lingual é indicada?</h2><p>A indicação cirúrgica depende de uma <strong>avaliação anatômica e funcional da língua</strong>, considerando situações como as ao lado.</p></div>
+<p class="fl-aviso"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A presença desses sinais, isoladamente, <strong>não determina a necessidade de cirurgia</strong>. Outras causas devem ser investigadas.</span></p>
+<p><a class="liga" href="{{r}}odontopediatria/avaliacao-lingua-presa/">Conheça a avaliação de língua presa</a></p>
+</div>
+<ul class="fl-ind-l">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span>Restrição significativa dos movimentos da língua</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldades persistentes na pega e na sucção</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg></i><span>Esforço excessivo durante a amamentação</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path d="M13 9.5l-2 3h3l-2 3"/></svg></i><span>Dores e fissuras nos mamilos associadas à restrição lingual</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg></i><span>Comprometimento da eficiência das mamadas</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><path d="M6.5 21c0-5 2.4-9 5.5-9s5.5 4 5.5 9"/><path d="M9.5 17.5h5"/></svg></i><span>Alterações funcionais relacionadas à mobilidade da língua em crianças maiores</span></li>
+</ul>
+</div></section>
 
-## Cuidados em casa
-Depois da frenectomia, a família recebe orientações por escrito sobre alimentação, alívio do desconforto, sinais de alerta e exercícios, quando indicados. Ficamos disponíveis para tirar dúvidas durante a recuperação.
+<!-- Tecnologia a laser (interativa) -->
+<section class="sec fl-tec-sec" id="tecnologia">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:6%;--y:18%;--d:0s"></span><span style="--x:18%;--y:82%;--d:-1.4s"></span><span style="--x:34%;--y:10%;--d:-2.2s"></span><span style="--x:52%;--y:90%;--d:-.7s"></span><span style="--x:68%;--y:6%;--d:-1.9s"></span><span style="--x:84%;--y:74%;--d:-2.5s"></span><span style="--x:96%;--y:28%;--d:-1s"></span></div>
+<div class="wrap">
+<div class="cab"><p class="sobre-k">Tecnologia</p><h2>Tecnologia a laser aplicada à frenectomia</h2><p>Na Family Tree, utilizamos <strong>laser cirúrgico de alta potência</strong> para a liberação do freio lingual. Essa tecnologia permite atuar com precisão nos tecidos e auxilia no controle do sangramento, com planejamento adequado à idade e às necessidades de cada paciente.</p></div>
+<div class="fl-tec" data-tec data-t="precisao">
+<div class="fl-tec-l" role="tablist" aria-label="Recursos da tecnologia a laser">
+<button type="button" role="tab" id="tec-precisao" aria-controls="tec-p" aria-selected="true" data-t="precisao"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg></i><span><b>Precisão cirúrgica</b><small>Atuação localizada no freio</small></span></button>
+<button type="button" role="tab" id="tec-sangue" aria-controls="tec-p" aria-selected="false" tabindex="-1" data-t="sangue"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.5-6 10.5a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5z"/><path d="M9.5 14.5l2 2 3.5-4"/></svg></i><span><b>Controle do sangramento</b><small>Auxílio durante o procedimento</small></span></button>
+<button type="button" role="tab" id="tec-param" aria-controls="tec-p" aria-selected="false" tabindex="-1" data-t="param"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></i><span><b>Parâmetros individualizados</b><small>Ajustados a cada paciente</small></span></button>
+<button type="button" role="tab" id="tec-seg" aria-controls="tec-p" aria-selected="false" tabindex="-1" data-t="seg"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></i><span><b>Protocolos de segurança</b><small>Cuidados em cada etapa</small></span></button>
+</div>
+<div class="fl-tec-p" role="tabpanel" id="tec-p" aria-labelledby="tec-precisao">
+<div class="fl-tela" aria-hidden="true">
+<svg viewBox="0 0 360 240">
+<defs><linearGradient id="flCaneta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d1de"/></linearGradient>
+<radialGradient id="flBrilho"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ff8fa3"/><stop offset="1" stop-color="#e31832" stop-opacity="0"/></radialGradient></defs>
+<path class="fl-grade" d="M0 40H360M0 80H360M0 120H360M0 160H360M0 200H360M60 0V240M120 0V240M180 0V240M240 0V240M300 0V240"/>
+<path class="fl-tecido" d="M28 240C70 176 120 160 180 160S290 176 332 240z"/>
+<path class="fl-borda" d="M52 206C96 172 132 164 180 164S264 172 308 206"/>
+<path class="fl-freio" d="M171 160C171 192 166 214 158 240H202C194 214 189 192 189 160z"/>
+<text class="fl-rot" x="214" y="226">freio lingual</text>
+<path class="fl-corte" d="M168 172C176 182 184 182 192 172"/>
+<g class="fl-selos"><circle cx="166" cy="176" r="3"/><circle cx="174" cy="183" r="3"/><circle cx="186" cy="183" r="3"/><circle cx="194" cy="176" r="3"/></g>
+<line class="fl-feixe" x1="180" y1="118" x2="180" y2="172"/>
+<circle class="fl-ponto" cx="180" cy="174" r="15" fill="url(#flBrilho)"/>
+<g class="fl-caneta"><path class="fl-ponta" d="M180 116L203 66"/><path class="fl-corpo" d="M206 60L318 8"/><path class="fl-anel" d="M209 58.6l12-5.6"/><circle cx="262" cy="35" r="4.5" class="fl-led"/></g>
+<g class="fl-mira"><circle cx="180" cy="174" r="26"/><circle cx="180" cy="174" r="40"/><path d="M180 126v16M180 206v16M132 174h16M212 174h16"/></g>
+<g class="fl-hud"><rect x="22" y="22" width="132" height="108" rx="14"/>
+<text x="38" y="46">Potência</text><line class="fl-trilho" x1="38" y1="56" x2="138" y2="56"/><line class="fl-barra b1" x1="38" y1="56" x2="138" y2="56"/>
+<text x="38" y="80">Modo</text><line class="fl-trilho" x1="38" y1="90" x2="138" y2="90"/><line class="fl-barra b2" x1="38" y1="90" x2="138" y2="90"/>
+<text x="38" y="114">Tempo</text><line class="fl-trilho" x1="38" y1="122" x2="138" y2="122"/><line class="fl-barra b3" x1="38" y1="122" x2="138" y2="122"/></g>
+<g class="fl-escudo"><path d="M64 34l34 13v25c0 21-14.5 37-34 43-19.5-6-34-22-34-43V47z"/><path class="fl-ok" d="M50 74l10 10 20-21"/></g>
+</svg>
+</div>
+<div class="fl-tec-tx">
+<div data-tec-tx="precisao"><h3>Precisão cirúrgica</h3><p>O feixe de laser atua de forma localizada sobre o tecido do freio, permitindo uma liberação precisa e controlada.</p></div>
+<div data-tec-tx="sangue"><h3>Controle do sangramento</h3><p>A energia do laser auxilia no controle do sangramento durante o procedimento, o que favorece a visualização da região tratada.</p></div>
+<div data-tec-tx="param"><h3>Parâmetros individualizados</h3><p>Potência, modo de emissão e tempo de aplicação são definidos conforme a idade, o tecido e as necessidades de cada paciente.</p></div>
+<div data-tec-tx="seg"><h3>Protocolos de segurança</h3><p>Proteção ocular para todos na sala, cuidados anestésicos definidos conforme a idade e a condição clínica, e procedimento conduzido por profissional habilitada em laser.</p></div>
+</div>
+</div>
+</div>
+<p class="fl-tec-obs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A escolha entre o laser e a técnica convencional depende da avaliação profissional. O conforto e o tempo de recuperação variam de paciente para paciente.</span></p>
+</div></section>
 
+<!-- Como funciona (passo a passo interativo) -->
+<section class="sec fl-pas-sec" id="procedimento"><div class="wrap">
+<div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como funciona o procedimento na Family Tree?</h2><p>Do primeiro encontro à reavaliação da língua, cada etapa é planejada para o seu filho e explicada à família.</p></div>
+<div class="fl-pas" data-passos>
+<p class="fl-pas-dia" aria-hidden="true"><span>Podem acontecer no mesmo dia, quando indicado</span></p>
+<ol class="fl-pas-l" role="tablist" aria-label="Etapas do procedimento">
+<li role="presentation"><button type="button" role="tab" id="pas1" aria-controls="pasp1" aria-selected="true"><b>1</b><span>Avaliação especializada</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas2" aria-controls="pasp2" aria-selected="false" tabindex="-1"><b>2</b><span>Planejamento cirúrgico</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas3" aria-controls="pasp3" aria-selected="false" tabindex="-1"><b>3</b><span>Frenectomia a laser</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas4" aria-controls="pasp4" aria-selected="false" tabindex="-1"><b>4</b><span>Orientações pós-operatórias</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas5" aria-controls="pasp5" aria-selected="false" tabindex="-1"><b>5</b><span>Acompanhamento da recuperação</span></button></li>
+</ol>
+<div class="fl-pas-ps">
+<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação especializada</h3><p>Análise da anatomia do freio lingual, da mobilidade da língua, do histórico clínico e do comprometimento funcional.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Planejamento cirúrgico</h3><p>Definição da técnica, dos cuidados anestésicos e dos protocolos adequados ao paciente.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Frenectomia a laser</h3><p>Liberação do freio lingual com tecnologia a laser de alta potência.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6 10v9.5h12V10"/><path d="M12 17.2s-2.5-1.4-2.5-3.1c0-1.3 1.6-1.7 2.5-.7.9-1 2.5-.6 2.5.7 0 1.7-2.5 3.1-2.5 3.1z"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 5</p><h3>Orientações pós-operatórias</h3><p>Instruções individualizadas sobre alimentação, higiene, controle do desconforto e cuidados em casa.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Acompanhamento da recuperação</h3><p>Reavaliação da cicatrização e da função da língua, com acompanhamento multidisciplinar quando necessário.</p></div></div>
+</div>
+<div class="fl-pas-nav"><button type="button" data-pas="-1" aria-label="Etapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="fl-pas-bar" aria-hidden="true"><i></i></span><button type="button" data-pas="1" aria-label="Próxima etapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+</div></section>
+
+<!-- No mesmo dia -->
+<section class="sec fl-dia-sec"><div class="wrap fl-dia">
+<div class="fl-dia-tx">
+<p class="lp-k">Conveniência para a família</p>
+<h2>Avaliação e procedimento no mesmo dia, quando indicado</h2>
+<p>Para famílias com <strong>recém-nascidos</strong> e <strong>dificuldades na amamentação</strong>, evitar novos deslocamentos e esperas faz diferença. Quando há indicação clínica, condições de saúde favoráveis e disponibilidade da equipe, a frenectomia pode ser realizada <strong>no mesmo dia da avaliação</strong>.</p>
+<div class="acoes">{{btn:Consultar disponibilidade}}</div>
+</div>
+<div class="fl-cal pn-anima" aria-hidden="true">
+<div class="fl-cal-top"><span>Agenda da família</span><b>Hoje</b></div>
+<div class="fl-cal-ev fl-ev1"><i><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg></i><span><b>Avaliação especializada</b><small>Anatomia e função da língua</small></span></div>
+<div class="fl-cal-liga"><span>Indicação confirmada</span></div>
+<div class="fl-cal-ev fl-ev2"><i><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></i><span><b>Frenectomia a laser</b><small>Com orientações para casa</small></span></div>
+<p class="fl-cal-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Uma ida à clínica</p>
+</div>
+</div></section>
+
+<!-- Pós-operatório -->
+<section class="sec fl-pos-sec" id="pos-operatorio"><div class="wrap lp-av fl-pos">
+<div class="lp-av-cab">
+<div class="cab"><p class="sobre-k">Pós-operatório</p><h2>Um acompanhamento que continua depois do procedimento</h2><p>A recuperação também faz parte do tratamento. A família recebe <strong>orientações individualizadas</strong> e conta com a equipe até a reavaliação da função da língua.</p></div>
+<div class="lp-av-n" aria-hidden="true"><b data-av-n>0</b><span>de 10 cuidados<br>no pós-operatório</span></div>
+<p class="fl-pos-obs"><b>O que a cirurgia não faz sozinha.</b> Liberar o freio aumenta a possibilidade de movimento da língua. Aprender a usar esse movimento pode exigir ajuste de pega, exercícios orientados ou terapia fonoaudiológica. Por isso, olhamos para a função antes e depois do procedimento.</p>
+</div>
+<ol class="lp-av-l" data-av>
+<li data-g="Logo após"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><span>O bebê pode mamar assim que liberado, com apoio da equipe</span></li>
+<li data-g="Orientações para casa"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></span><span>Alimentação e amamentação nos primeiros dias</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5s-6 6.5-6 10.5a6 6 0 0 0 12 0c0-4-6-10.5-6-10.5z"/></svg></span><span>Higiene e cuidados com a região tratada</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path d="M8.8 9.8v.4M15.2 9.8v.4"/></svg></span><span>Controle do desconforto</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 21 19.5H3z"/><path d="M12 10v4.5M12 17v.1"/></svg></span><span>Sinais de alerta e quando nos procurar</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M4 17c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/><path d="M4 7c2.5-4 5.5-4 8 0s5.5 4 8 0" opacity=".5"/></svg></span><span>Exercícios, quando indicados</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5.5h14v10H10l-4 3.5v-3.5H5z"/><path d="M9 10.5h6"/></svg></span><span>Equipe disponível para dúvidas durante a recuperação</span></li>
+<li data-g="Nos retornos"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg></span><span>Reavaliação da cicatrização</span></li>
+<li><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></span><span>Reavaliação da função da língua</span></li>
+<li data-g="Em rede"><span class="lp-av-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 8.2l2.6 7.5M15.7 8.2l-2.6 7.5M8.5 7h7"/></svg></span><span>Acompanhamento com pediatra, fonoaudiólogo e consultora de amamentação, quando necessário</span></li>
+</ol>
+</div></section>
+
+<!-- Dra. Fernanda -->
+<section class="sec sec-neve lp-dra-sec fl-dra-sec" id="profissional"><div class="wrap lp-dra">
+<figure class="lp-dra-foto"><img src="{{r}}assets/img/equipe-fernanda-abreu.webp" alt="Dra. Fernanda Abreu, odontopediatra responsável pela frenectomia a laser na Family Tree" loading="lazy"><figcaption class="lp-dra-selo"><b>CROSP 116020</b><span>Responsável técnica</span></figcaption></figure>
+<div class="lp-dra-tx">
+<div class="cab"><p class="sobre-k">Quem realiza</p><h2>Conheça a profissional responsável pelo procedimento</h2></div>
+<p class="fl-dra-nome"><b>Dra. Fernanda Abreu</b><span>Odontopediatra · CROSP 116020</span></p>
+<ul class="fl-tri" aria-label="Áreas que se somam no atendimento">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/></svg>Odontopediatria</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg>Laser</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg>Aleitamento materno</li>
+</ul>
+<p>Com atuação no atendimento de <strong>bebês e crianças</strong>, habilitação em laser e formação em consultoria de aleitamento materno, a Dra. Fernanda integra a avaliação odontopediátrica ao conhecimento sobre desenvolvimento oral e amamentação, proporcionando uma <strong>abordagem individualizada</strong> em cada caso.</p>
+<ul class="lp-form">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></i><span><b>Cirurgiã-dentista e especialista em Odontopediatria</b>pela USP</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/></svg></i><span><b>Atualização em atendimento a bebês</b>pela USP</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Consultora em aleitamento materno e Neonatologia</b>pela NEOM</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.5"/></svg></i><span><b>Habilitação em Laser</b>pela Faculdade Innovare</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span><b>Atualização em Cirurgia em Odontopediatria</b>pela USP</span></li>
+</ul>
+<p><a class="liga" href="{{r}}equipe/fernanda-abreu/">Conheça a trajetória da Dra. Fernanda</a></p>
+</div>
+</div></section>
+
+<!-- Perguntas frequentes e chamada lateral -->
+<section class="sec"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}<p class="lp-leia"><a class="liga" href="{{r}}blog/como-saber-se-o-bebe-tem-lingua-presa/">Leia também: como saber se o bebê tem língua presa</a></p></div>
+<aside class="pn-cta lp-cta fl-cta"><span class="pn-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><h3>Seu filho recebeu indicação de frenectomia?</h3><p>Conte com nossa experiência em avaliação do freio lingual e procedimentos a laser para definir a conduta mais adequada.</p>{{btn:Agende uma avaliação especializada}}</aside>
+</div></section>
+
+<!-- Cuidados relacionados -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/avaliacao-lingua-presa,amamentacao,odontopediatria/primeira-consulta-bebe}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? O que é frenectomia lingual a laser?
+! É um procedimento cirúrgico que utiliza laser de alta potência para liberar o freio lingual quando ele compromete a mobilidade e a função da língua.
 ? A frenectomia a laser dói?
-! O procedimento é feito com medidas de controle da dor adequadas à idade. É comum algum incômodo nos primeiros dias, com orientação individual para alívio.
-? Quanto tempo leva a recuperação?
-! Os primeiros dias costumam concentrar o desconforto, e a cicatrização segue nas semanas seguintes. O tempo varia e é acompanhado nos retornos.
-? Meu filho precisa de encaminhamento do pediatra?
-! Não é obrigatório. Se houver encaminhamento ou relatório de fonoaudiólogo, traga para a avaliação.
-? O plano de saúde reembolsa?
-! Depende do contrato. Somos uma clínica particular e emitimos nota fiscal e documentação para você solicitar reembolso.
-
+! O procedimento envolve medidas de controle da dor adequadas à idade e às condições do paciente. Pode haver desconforto durante a recuperação, que deve ser acompanhado pela profissional.
+? Qual a diferença entre frenectomia a laser e convencional?
+! A principal diferença está no instrumento utilizado para a liberação do freio. O laser permite precisão cirúrgica e auxilia no controle do sangramento. A escolha da técnica depende da avaliação profissional.
+? Recém-nascidos podem fazer frenectomia?
+! Sim, quando existe indicação clínica após avaliação especializada e investigação das dificuldades funcionais.
+? A frenectomia pode melhorar a amamentação?
+! Em casos selecionados, o procedimento pode contribuir para reduzir dificuldades relacionadas à restrição lingual. Os resultados variam e outras causas de dificuldade na amamentação também devem ser consideradas.
+? A frenectomia pode ser realizada no mesmo dia da avaliação?
+! Sim, existe essa possibilidade, dependendo da indicação clínica, das condições de saúde do paciente e da disponibilidade da equipe.
+? Quanto tempo demora a recuperação?
+! O período de recuperação varia conforme a idade, a extensão do procedimento e as características individuais do paciente.
+? A frenectomia apresenta riscos?
+! Como qualquer procedimento cirúrgico, existem riscos, incluindo sangramento, infecção, dor e cicatrização inadequada. Esses aspectos são esclarecidos durante a avaliação.
+? É necessário retornar após a cirurgia?
+! O acompanhamento pós-operatório é importante para avaliar a cicatrização, a recuperação funcional e a necessidade de cuidados complementares.
+? Onde fazer frenectomia a laser em São Paulo?
+! A Family Tree oferece avaliação especializada e frenectomia a laser. Entre em contato para confirmar a disponibilidade do procedimento nas unidades Faria Lima e Vila Clementino.
 === odontopediatria/primeira-consulta
 tipo: servico
 marca: odonto
