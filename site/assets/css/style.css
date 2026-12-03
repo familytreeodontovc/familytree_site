@@ -1711,3 +1711,4 @@ h2.lp-msg-mae .lp-msg-quem{color:#f7c9d3;letter-spacing:.12em;font-weight:700}
   .ca-msg{flex-direction:column;align-items:flex-start;gap:16px}
 }
 @media(prefers-reduced-motion:reduce){.ca-msg::after,.ca-aj li{animation:none;transition:none}}
+.ca-fim>p.ca-fim-obs{font-size:.86rem;color:var(--suave);opacity:.9}

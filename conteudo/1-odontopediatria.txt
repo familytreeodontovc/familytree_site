@@ -415,6 +415,7 @@ tipo: servico
 marca: odonto
 fase: Para gestantes, mães e bebês
 topo: proprio
+final: nao
 nome: Consultoria de Amamentação
 resumo: Acompanhamento especializado para mães e bebês, da preparação na gestação aos desafios da amamentação: pega, posicionamento, dores e freio lingual.
 title: Consultoria de Amamentação em São Paulo | Family Tree
@@ -515,6 +516,7 @@ rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/pre-natal-odontolog
 <p>Conte com acompanhamento especializado em um ambiente acolhedor, preparado para receber mães e bebês.</p>
 <p class="ca-fim-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Unidades <a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a> – São Paulo</span></p>
 <div class="acoes">{{btn:Agende sua consultoria}}</div>
+<p class="ca-fim-obs">Atendimento particular · Nota fiscal para reembolso</p>
 </div></section>
 
 === odontopediatria/avaliacao-lingua-presa
