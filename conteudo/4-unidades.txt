@@ -25,7 +25,7 @@ Recebemos famílias do Jardim Paulistano, Jardins, Itaim Bibi, Pinheiros, Jardim
 - [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
 - [Odontologia para bebês](odontopediatria/primeira-consulta-bebe)
 - [Frenectomia a laser](odontopediatria/frenectomia-a-laser)
-- [Atendimento de crianças com TEA](dentista-para-autismo)
+- [Atendimento de crianças com TEA](odontopediatria/atendimento-autismo-tea)
 - [Invisalign®](invisalign)
 
 ? A unidade atende adultos?
@@ -59,7 +59,7 @@ Recebemos famílias da Vila Clementino, Moema, Vila Mariana, Chácara Klabin, Sa
 ## Cuidados que as famílias mais procuram
 - [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
 - [Avaliação de língua presa](odontopediatria/avaliacao-lingua-presa)
-- [Adaptação para crianças com medo](dentista-infantil-com-medo)
+- [Adaptação para crianças com medo](odontopediatria/adaptacao-e-medo-de-dentista)
 - [Prevenção e limpeza](prevencao-e-limpeza-infantil)
 - [Ortopedia funcional dos maxilares](odontopediatria/ortopedia-funcional-dos-maxilares)
 

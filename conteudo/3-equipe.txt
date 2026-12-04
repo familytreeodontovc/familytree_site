@@ -6,7 +6,7 @@ foto: equipe-fernanda-abreu.webp
 area: Odontopediatria, bebês e freio lingual
 cat: odontopediatria bebes tea freio
 resumo: Responsável técnica da Family Tree. Atua com bebês, crianças pequenas, crianças com TEA, aleitamento e avaliação do freio lingual.
-servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, consultoria-de-amamentacao, odontopediatria/primeira-consulta
+servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/atendimento-autismo-tea, odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, consultoria-de-amamentacao, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
 - Bolsa Mérito Acadêmico USP/Queen Mary University of London
@@ -24,7 +24,7 @@ foto: equipe-adriana-esteves.webp
 area: Odontopediatria e manejo comportamental
 cat: odontopediatria bebes tea
 resumo: Atende bebês e crianças, com foco em manejo comportamental, crianças com TEA, traumatismos e urgências.
-servicos: odontopediatria/primeira-consulta-bebe, dentista-para-autismo, dentista-infantil-com-medo, traumatismo-dentario-infantil, odontopediatria/primeira-consulta
+servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/traumatismo-dentario, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
 - Especialista em Odontopediatria pela USP
@@ -39,7 +39,7 @@ foto: equipe-iasmim-barros.webp
 area: Odontopediatria e tratamento de canal
 cat: odontopediatria endo
 resumo: Atende crianças e realiza tratamentos de canal de maior complexidade.
-servicos: canal-em-dente-de-leite, tratamento-de-caries-infantil
+servicos: odontopediatria/atendimento-autismo-tea, odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries
 ---
 - Especialista e Mestre em Odontopediatria pela USP
 - Tratamento de canal (endodontia) de maior complexidade
@@ -53,7 +53,7 @@ foto: equipe-amanda-coelho.webp
 area: Odontopediatria, bebês e adaptação
 cat: odontopediatria bebes
 resumo: Atende bebês, crianças e adolescentes, com atenção especial à adaptação ao ambiente odontológico.
-servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, dentista-infantil-com-medo, prevencao-e-limpeza-infantil, odontopediatria/nascimento-primeiros-dentes, estetica-e-saude-bucal-adolescentes
+servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/primeira-consulta, odontopediatria/adaptacao-e-medo-de-dentista, prevencao-e-limpeza-infantil, odontopediatria/nascimento-primeiros-dentes, odontopediatria/estetica-dentaria-infantil
 ---
 - Cirurgiã-dentista pela USP
 - Especialização em Odontopediatria pela FUNDECTO USP
@@ -98,7 +98,7 @@ foto:
 area: Tratamento de canal de maior complexidade
 cat: endo
 resumo: Tratamentos de canal de maior complexidade em dentes de leite e em pacientes jovens.
-servicos: canal-em-dente-de-leite
+servicos: odontopediatria/tratamento-de-canal-infantil
 ---
 
 === equipe/vinicius-braz

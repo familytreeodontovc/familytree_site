@@ -54,29 +54,30 @@
       gest: [
         ['Pré-natal odontológico', 'odontopediatria/pre-natal-odontologico', 'Acompanhamento da saúde bucal durante a gestação, com orientações e cuidados individualizados para a mãe e o bebê.'],
         ['Orientações sobre a saúde bucal do bebê', 'odontopediatria/primeira-consulta-bebe', 'Saiba como cuidar da saúde bucal do seu bebê desde os primeiros dias de vida e como se preparar para o nascimento dos primeiros dentes.'],
-        ['Preparo para a amamentação', 'amamentacao', 'Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.']],
+        ['Preparo para a amamentação', 'consultoria-de-amamentacao', 'Orientações sobre o desenvolvimento oral do bebê, a função da língua e aspectos que podem influenciar a amamentação.']],
       bebe: [
         ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta-bebe', 'Avaliação do desenvolvimento oral do bebê, com orientações sobre higiene, alimentação, hábitos e prevenção desde os primeiros meses de vida.'],
         ['Avaliação de língua presa', 'odontopediatria/avaliacao-lingua-presa', 'Avaliação especializada do freio lingual, considerando a mobilidade da língua, sua função e possíveis impactos na amamentação.'],
-        ['Frenectomia a laser', 'frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
+        ['Frenectomia a laser', 'odontopediatria/frenectomia-a-laser', 'Procedimento de liberação do freio lingual realizado com tecnologia a laser de alta potência, quando houver indicação clínica.'],
         ['Nascimento dos primeiros dentes', 'odontopediatria/nascimento-primeiros-dentes', 'Acompanhamento da erupção dentária, com orientações sobre os primeiros dentes, possíveis desconfortos e cuidados nessa fase do desenvolvimento.'],
         ['Prevenção e higiene bucal', 'prevencao-e-limpeza-infantil', 'Orientações individualizadas sobre escovação, alimentação e hábitos para construir uma rotina saudável desde os primeiros anos de vida.']],
       crianca: [
         ['Primeira consulta odontopediátrica', 'odontopediatria/primeira-consulta', 'Uma consulta completa que une adaptação, construção de vínculo, avaliação da saúde bucal, prevenção e orientações à família, respeitando o tempo e as particularidades de cada criança.'],
         ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Acompanhamento periódico da saúde bucal, com limpeza profissional, orientações de higiene e cuidados para prevenir cáries e outras alterações.'],
-        ['Tratamento de cáries', 'tratamento-de-caries-infantil', 'Avaliação e tratamento de lesões de cárie em dentes de leite e permanentes, com planejamento individualizado e estratégias de manejo infantil.'],
-        ['Adaptação e medo de dentista', 'dentista-infantil-com-medo', 'Uma abordagem que respeita o ritmo da criança, utilizando técnicas de manejo comportamental para construir confiança e desenvolver uma relação positiva com o dentista.'],
-        ['Atendimento de crianças com autismo (TEA)', 'dentista-para-autismo', 'Atendimento especializado que considera as particularidades sensoriais, comportamentais e individuais de cada criança, com estratégias personalizadas de adaptação.'],
-        ['Tratamento de canal infantil', 'canal-em-dente-de-leite', 'Tratamento endodôntico em dentes de leite, quando indicado, buscando preservar o dente e restabelecer a saúde bucal da criança.'],
+        ['Tratamento de cáries', 'odontopediatria/tratamento-de-caries', 'Avaliação e tratamento de lesões de cárie em dentes de leite e permanentes, com planejamento individualizado e estratégias de manejo infantil.'],
+        ['Adaptação e medo de dentista', 'odontopediatria/adaptacao-e-medo-de-dentista', 'Uma abordagem que respeita o ritmo da criança, utilizando técnicas de manejo comportamental para construir confiança e desenvolver uma relação positiva com o dentista.'],
+        ['Atendimento de crianças com autismo (TEA)', 'odontopediatria/atendimento-autismo-tea', 'Odontopediatria com abordagem individualizada, que respeita as particularidades sensoriais, comportamentais e de comunicação de cada criança com TEA.'],
+        ['Tratamento de canal infantil', 'odontopediatria/tratamento-de-canal-infantil', 'Tratamento endodôntico em dentes de leite, quando indicado, buscando preservar o dente e restabelecer a saúde bucal da criança.'],
         ['Sedação odontológica', 'sedacao-infantil', 'Recursos de sedação que podem auxiliar no controle da ansiedade e na realização de tratamentos odontológicos, mediante avaliação individualizada.'],
-        ['Traumatismo dentário', 'traumatismo-dentario-infantil', 'Avaliação de crianças que sofreram quedas, pancadas ou outros acidentes envolvendo os dentes e estruturas da boca.'],
-        ['Aparelhos e desenvolvimento da mordida', 'ortopedia-funcional-dos-maxilares', 'Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.']],
+        ['Traumatismo dentário infantil', 'odontopediatria/traumatismo-dentario', 'Atendimento para quedas, pancadas e acidentes envolvendo os dentes e a boca, com prioridade conforme a gravidade e acompanhamento após o trauma.'],
+        ['Estética dentária', 'odontopediatria/estetica-dentaria-infantil', 'Cuidados para manchas, alterações do esmalte e dentes quebrados, sempre priorizando a preservação dos dentes.'],
+        ['Ortopedia funcional dos maxilares', 'odontopediatria/ortopedia-funcional-dos-maxilares', 'Acompanhamento do crescimento dos maxilares, posicionamento dos dentes e desenvolvimento da mordida, identificando o momento adequado para uma possível intervenção ortodôntica ou ortopédica.']],
       adol: [
         ['Prevenção e limpeza', 'prevencao-e-limpeza-infantil', 'Cuidados preventivos e acompanhamento da saúde bucal durante a adolescência, com orientações adequadas aos hábitos e necessidades dessa fase.'],
-        ['Ortodontia', 'ortodontia-infantil', 'Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.'],
+        ['Ortodontia', 'odontopediatria/ortodontia-infantil', 'Avaliação e tratamento do posicionamento dos dentes e da mordida, considerando o desenvolvimento, a saúde e a estética do sorriso.'],
         ['Invisalign®', 'invisalign', 'Tratamento ortodôntico com alinhadores transparentes e removíveis, associado ao planejamento digital e às necessidades individuais de cada paciente.'],
-        ['Tratamento de cáries', 'tratamento-de-caries-infantil', 'Avaliação e tratamento de lesões de cárie, com foco na preservação dos dentes e no restabelecimento da saúde bucal.'],
-        ['Estética e saúde bucal', 'estetica-e-saude-bucal-adolescentes', 'Cuidados individualizados que valorizam a saúde, a harmonia e a aparência do sorriso, respeitando a idade e o desenvolvimento do adolescente.']],
+        ['Tratamento de cáries', 'odontopediatria/tratamento-de-caries', 'Avaliação e tratamento de lesões de cárie, com foco na preservação dos dentes e no restabelecimento da saúde bucal.'],
+        ['Estética dentária', 'odontopediatria/estetica-dentaria-infantil', 'Tratamento de manchas, alterações do esmalte e dentes fraturados, valorizando a naturalidade do sorriso e respeitando cada fase do desenvolvimento.']],
       adulto: [
         ['Avaliação odontológica', 'family-tree-studio', 'Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.'],
         ['Prevenção e limpeza', 'family-tree-studio', 'Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.'],
@@ -257,7 +258,7 @@
     ve(tits, t => t.classList.add('vis'));
 
     // Revelar ao rolar, em cascata dentro do mesmo grupo
-    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p', '.nd-tri li', '.nd-verde', '.nd-fatos>div', '.nd-arco', '.nd-sinais li', '.nd-alerta', '.nd-alivio>div', '.nd-passos li', '.nd-conversa', '.nd-aval li', '.nd-prev-foto', '.nd-prev-tx>*', '.pn-hls li', '.pn-bloco', '.pn-itens li', '.pn-porque .ret-tx>p', '.pn-tri', '.pn-ms', '.pn-bebe-tx>p', '.pn-quem-eq', '.pn-cta', '.lp-def-tx>*', '.lp-lingua', '.lp-s-g', '.lp-res', '.lp-fren-foto', '.lp-fren-tx>p', '.lp-rede-tx>p', '.lp-orb', '.lp-dra-foto', '.lp-form li', '.lp-leia', '.fl-ind-l li', '.fl-ind-cab>p', '.fl-tec-l button', '.fl-tec-p', '.fl-tec-obs', '.fl-pas', '.fl-dia-tx>*', '.fl-pos-obs', '.fl-tri li'];
+    const grupos = ['.cab p', '.busca', '.fases', '.fase-p:not([hidden])', '.passos', '.duo>.foto', '.pilares li', '.esp', '.pontos li', '.stv', '.prosa ol li', '.prosa h2', '.serv', '.dest', '.prof', '.indic>div', '.area', '.pilar-n', '.pilar-fr', '.pilar-foto', '.pilar-lista li', '.difs>li', '.etapas li', '.etapas-foto', '.filo-tx', '.av', '.avs-cab', '.gal', '.unid', '.partic', '.art', '.faq details', '.sec-lilas .heroi-tx>p', '.st-tx>p', '.st-foto', 'main .sec .wrap>p', '.nd-tri li', '.nd-verde', '.nd-fatos>div', '.nd-arco', '.nd-sinais li', '.nd-alerta', '.nd-alivio>div', '.nd-passos li', '.nd-conversa', '.nd-aval li', '.nd-prev-foto', '.nd-prev-tx>*', '.pn-hls li', '.pn-bloco', '.pn-itens li', '.pn-porque .ret-tx>p', '.pn-tri', '.pn-ms', '.pn-bebe-tx>p', '.pn-quem-eq', '.pn-cta', '.lp-def-tx>*', '.lp-lingua', '.lp-s-g', '.lp-res', '.lp-fren-foto', '.lp-fren-tx>p', '.lp-rede-tx>p', '.lp-orb', '.lp-dra-foto', '.lp-form li', '.lp-leia', '.fl-ind-l li', '.fl-ind-cab>p', '.fl-tec-l button', '.fl-tec-p', '.fl-tec-obs', '.fl-pas', '.sb-difs>li', '.sb-mvv-c', '.sb-marca', '.sb-est li', '.sb-hist-tx>p', '.sb-hist-q', '.sb-sig-tx>p', '.sb-eq-tx>p', '.sb-eq-areas', '.sb-ficha', '.sb-ass', '.sb-est-intro', '.fl-dia-tx>*', '.fl-pos-obs', '.fl-tri li'];
     const alvo = $$(grupos.join(',')).filter(el => !el.closest('.heroi'));
     alvo.forEach(el => { el.dataset.rv = ''; const irm = [...el.parentElement.children].filter(x => x.hasAttribute('data-rv')); el.style.setProperty('--i', Math.min(irm.indexOf(el), 8)); });
     ve(alvo, el => { el.classList.add('vis'); setTimeout(() => { el.removeAttribute('data-rv'); el.classList.remove('vis'); }, 1900); }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
@@ -356,7 +357,8 @@
   const els = document.querySelectorAll('.pn-anima');
   if (!els.length) return;
   if (!('IntersectionObserver' in window)) return els.forEach(e => e.classList.add('on'));
-  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: .35 });
+  // Blocos mais altos que a tela (listas empilhadas no celular) também acendem quando ocupam boa parte dela
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && (e.intersectionRatio >= .35 || e.intersectionRect.height > innerHeight * .4)) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: [0, .1, .2, .35] });
   els.forEach(e => o.observe(e));
 })();
 
@@ -389,12 +391,12 @@
       n.textContent = k; S.style.setProperty('--p', k / tot); S.classList.toggle('tem', k > 0);
       const an = n.closest('.lp-anel'); an.classList.remove('pop'); void an.offsetWidth; an.classList.add('pop');
       // Textos próprios de cada página: data-tx1 (1 ou 2 sinais), data-tx3 (3 ou mais) e data-msg (início da mensagem); {n} vira "2 sinais"
-      const qt = `<strong>${k} ${k === 1 ? 'sinal' : 'sinais'}</strong>`, d = S.dataset;
+      const d = S.dataset, un = (d.un || 'sinal|sinais').split('|'), qt = `<strong>${k} ${k === 1 ? un[0] : un[1]}</strong>`;
       tx.innerHTML = !k ? msg0
         : k < 3 ? (d.tx1 || 'Você marcou {n}. Eles podem ter diferentes causas, e uma avaliação ajuda a entender a origem da dificuldade.').replace('{n}', qt)
         : (d.tx3 || 'Você marcou {n}. Quando vários sinais aparecem juntos, uma avaliação especializada pode trazer clareza e mais conforto para vocês dois.').replace('{n}', qt);
       const m = [d.msg || 'Olá! Gostaria de agendar uma avaliação de língua presa para o meu bebê.'];
-      if (k) m.push('', 'Tenho percebido:', ...on.map(b => '• ' + b.textContent.trim()));
+      if (k) m.push('', d.intro || 'Tenho percebido:', ...on.map(b => '• ' + (b.querySelector('b') || b).textContent.trim()));
       if (btn) btn.href = 'https://wa.me/5511975758205?text=' + encodeURIComponent(m.join('\n'));
     };
     bs.forEach(b => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); atualiza(); }));
@@ -422,12 +424,13 @@
   $$('[data-video]').forEach(f => {
     const v = f.dataset.video.trim(); if (!v) return;
     const b = document.createElement('button');
-    b.type = 'button'; b.className = 'lp-play'; b.setAttribute('aria-label', 'Assistir ao vídeo: como funciona a avaliação');
-    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span>Como funciona a avaliação</span>';
+    const lb = f.dataset.videoTx || 'Como funciona a avaliação';
+    b.type = 'button'; b.className = 'lp-play'; b.setAttribute('aria-label', 'Assistir ao vídeo: ' + lb.toLowerCase());
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><span>' + lb + '</span>';
     f.append(b);
     b.onclick = () => {
       let m;
-      if (/^[\w-]{11}$/.test(v)) { m = document.createElement('iframe'); m.src = `https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0`; m.allow = 'autoplay; encrypted-media; picture-in-picture'; m.allowFullscreen = true; m.title = 'Vídeo: como funciona a avaliação'; }
+      if (/^[\w-]{11}$/.test(v)) { m = document.createElement('iframe'); m.src = `https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0`; m.allow = 'autoplay; encrypted-media; picture-in-picture'; m.allowFullscreen = true; m.title = 'Vídeo: ' + lb.toLowerCase(); }
       else { m = document.createElement('video'); m.src = (document.body.dataset.root || '') + 'assets/video/' + v; m.controls = true; m.autoplay = true; m.playsInline = true; }
       m.className = 'lp-video'; f.replaceChildren(m);
     };
@@ -553,4 +556,54 @@
     $('[data-scan-de]', S).addEventListener('click', () => { delete S.dataset.tocou; escaneia(); });
     ao(S, escaneia, .45);
   }
+})();
+
+/* Tratamento de canal infantil: dente de leite com infecção, tratado com canal ou perdido antes da hora */
+(() => {
+  const E = document.querySelector('[data-espaco]');
+  if (!E) return;
+  const bts = [...E.querySelectorAll('[data-es]')], txs = [...E.querySelectorAll('[data-es-tx]')], ord = bts.map(b => b.dataset.es);
+  const poe = m => { E.dataset.m = m; bts.forEach(b => b.setAttribute('aria-pressed', b.dataset.es === m)); txs.forEach(t => t.hidden = t.dataset.esTx !== m); };
+  let auto = null, tocou = false;
+  const para = () => { clearInterval(auto); auto = null; E.classList.remove('auto'); };
+  bts.forEach(b => b.addEventListener('click', () => { tocou = true; para(); poe(b.dataset.es); }));
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && !tocou && !auto) { E.classList.add('auto'); auto = setInterval(() => poe(ord[(ord.indexOf(E.dataset.m) + 1) % ord.length]), 6000); }
+    else if (!e.isIntersecting) para();
+  }), { threshold: .5 }).observe(E);
+})();
+
+/* Tratamento de cáries: estágios da cárie (a lesão avança conforme o estágio escolhido) */
+(() => {
+  const E = document.querySelector('[data-estagios]');
+  if (!E) return;
+  const bts = [...E.querySelectorAll('[data-est]')];
+  const poe = n => { E.dataset.e = n; bts.forEach(b => b.setAttribute('aria-pressed', b.dataset.est === String(n))); };
+  let auto = null, tocou = false;
+  const para = () => { clearInterval(auto); auto = null; E.classList.remove('auto'); };
+  bts.forEach(b => b.addEventListener('click', () => { tocou = true; para(); poe(b.dataset.est); }));
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && !tocou && !auto) { E.classList.add('auto'); auto = setInterval(() => poe(+E.dataset.e % bts.length + 1), 3800); }
+    else if (!e.isIntersecting) para();
+  }), { threshold: .5 }).observe(E);
+})();
+
+/* Sobre a Family Tree: o tronco da linha do tempo cresce com a rolagem e cada marco acende ao ser alcançado */
+(() => {
+  const L = document.querySelector('[data-linha]');
+  if (!L) return;
+  const its = [...L.children];
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { L.style.setProperty('--p', 1); its.forEach(li => li.classList.add('on')); return; }
+  let pend = false;
+  const mede = () => {
+    pend = false;
+    const r = L.getBoundingClientRect(), alvo = innerHeight * .6;
+    const p = Math.min(1, Math.max(0, (alvo - r.top) / r.height));
+    L.style.setProperty('--p', p.toFixed(4));
+    its.forEach(li => { const m = li.getBoundingClientRect(); li.classList.toggle('on', m.top + m.height / 2 < alvo + 1); });
+  };
+  const pede = () => { if (!pend) { pend = true; requestAnimationFrame(mede); } };
+  addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); mede();
 })();

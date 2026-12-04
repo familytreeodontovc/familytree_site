@@ -73,7 +73,7 @@ desc: Guia para famílias: o que contar à clínica, como preparar a criança co
 img: consulta-05.webp|Criança brinca de dentista com um boneco
 wa: Olá! Li o artigo sobre TEA e gostaria de conversar sobre o atendimento do meu filho.
 revisor: adriana-esteves
-rel: dentista-para-autismo, dentista-infantil-com-medo, sedacao-infantil
+rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil
 ---
 > Para levar uma criança autista ao dentista, converse antes com a clínica sobre sensibilidades e comunicação, prepare a visita com apoios visuais e aceite um avanço gradual. A primeira consulta pode ser só para conhecer o lugar.
 
@@ -104,7 +104,7 @@ desc: Entenda por que a criança recusa o exame, o que ajuda em casa, o que evit
 img: blog-consulta.webp|Criança em consulta odontológica
 wa: Olá! Li o artigo sobre medo de dentista e gostaria de agendar uma consulta de adaptação.
 revisor: amanda-coelho
-rel: dentista-infantil-com-medo, odontopediatria/primeira-consulta, sedacao-infantil
+rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/primeira-consulta, sedacao-infantil
 ---
 > Se a criança não deixa examinar e não há dor ou urgência, o melhor caminho costuma ser a adaptação: visitas curtas, com vínculo, previsibilidade e pequenas conquistas.
 
@@ -136,7 +136,7 @@ desc: Passo a passo para quando a criança bate o dente: sangramento, dente queb
 img: consulta-01.webp|Odontopediatra examina criança
 wa: Olá! Meu filho bateu o dente e preciso de orientação para atendimento.
 revisor: adriana-esteves
-rel: traumatismo-dentario-infantil, canal-em-dente-de-leite, dentista-infantil-com-medo
+rel: odontopediatria/traumatismo-dentario, odontopediatria/tratamento-de-canal-infantil, odontopediatria/adaptacao-e-medo-de-dentista
 ref: International Association of Dental Traumatology. Guidelines for the management of traumatic dental injuries, 2020.
 ---
 > Verifique primeiro se há sinais de trauma na cabeça. Depois limpe, pressione o local que sangra e fale com um odontopediatra. Dente permanente que saiu deve ser recolocado o quanto antes. Dente de leite nunca deve ser recolocado.
@@ -158,7 +158,7 @@ ref: International Association of Dental Traumatology. Guidelines for the manage
 Guarde o pedaço em água ou soro. Ofereça alimentos macios e evite extremos de temperatura até a avaliação.
 
 ## O dente amoleceu, entrou ou escureceu
-Não force a posição. Marque avaliação mesmo se a criança parar de reclamar, porque algumas alterações aparecem semanas depois. Veja como funciona o [atendimento de trauma](traumatismo-dentario-infantil).
+Não force a posição. Marque avaliação mesmo se a criança parar de reclamar, porque algumas alterações aparecem semanas depois. Veja como funciona o [atendimento de trauma](odontopediatria/traumatismo-dentario).
 
 === blog/dente-de-leite-precisa-de-canal
 tipo: artigo
@@ -170,7 +170,7 @@ desc: Entenda quando o dente de leite precisa de canal, a diferença entre pulpo
 img: consulta-06.webp|Criança em atendimento odontológico
 wa: Olá! Li o artigo sobre canal em dente de leite e gostaria de agendar uma avaliação.
 revisor: fernanda-abreu
-rel: canal-em-dente-de-leite, tratamento-de-caries-infantil, sedacao-infantil
+rel: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries, sedacao-infantil
 ---
 > Sim, um dente de leite pode precisar de tratamento de canal quando a polpa está inflamada de forma irreversível ou infeccionada. Se não for possível mantê-lo com segurança, a extração é indicada.
 
@@ -184,4 +184,4 @@ Um molar de leite pode ficar na boca até os 10 ou 12 anos. Até lá, ajuda a ma
 - **Extração:** quando não há condição de manter o dente.
 
 ## Como se decide
-O exame clínico e a radiografia mostram a profundidade da lesão, o estado da raiz e a proximidade da troca. A idade e a colaboração da criança também pesam. Saiba mais sobre [canal em dente de leite](canal-em-dente-de-leite).
+O exame clínico e a radiografia mostram a profundidade da lesão, o estado da raiz e a proximidade da troca. A idade e a colaboração da criança também pesam. Saiba mais sobre [canal em dente de leite](odontopediatria/tratamento-de-canal-infantil).

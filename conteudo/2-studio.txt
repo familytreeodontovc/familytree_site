@@ -12,7 +12,7 @@ lead: Alinhadores transparentes e removíveis, com planejamento digital e acompa
 img: estrutura-tecnologia.png|Dentista faz escaneamento intraoral iTero em uma menina
 wa: Olá! Gostaria de informações sobre o tratamento com Invisalign®.
 equipe: flavia-caires, juliana-camargo
-rel: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, estetica-e-saude-bucal-adolescentes
+rel: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediatria/estetica-dentaria-infantil
 ---
 > Invisalign® é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
 

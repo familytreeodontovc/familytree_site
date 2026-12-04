@@ -35,7 +35,7 @@ foreach ($arq in Get-ChildItem "$PSScriptRoot\conteudo\*.txt" | Where-Object Nam
 }
 
 # ---------- avaliações do Google (conteudo\depoimentos.txt) ----------
-$AVS = @(); $cores = '#5C3D67', '#44A394', '#E31832', '#81C06B', '#9a7aa6', '#256e62'
+$AVS = @(); $AVN = @{}; $cores = '#5C3D67', '#44A394', '#E31832', '#81C06B', '#9a7aa6', '#256e62'
 $txtAv = [IO.File]::ReadAllText("$PSScriptRoot\conteudo\depoimentos.txt", [Text.Encoding]::UTF8).Replace("`r", '')
 foreach ($b in [regex]::Split($txtAv, '\n\s*\n')) {
   $ls = @($b -split "`n" | Where-Object { $_.Trim() -and -not $_.StartsWith('#') })
@@ -43,6 +43,12 @@ foreach ($b in [regex]::Split($txtAv, '\n\s*\n')) {
   $nome = $ls[0].Trim(); $txAv = ($ls[1..($ls.Count - 1)] | ForEach-Object { [Web.HttpUtility]::HtmlEncode($_.Trim()) }) -join '<br>'
   $cor = $cores[$AVS.Count % $cores.Count]
   $AVS += "<article class='av'><header><span class='av-ini' style='background:$cor' aria-hidden='true'>$($nome.Substring(0,1).ToUpper())</span><div><b>$([Web.HttpUtility]::HtmlEncode($nome))</b><span class='av-est' role='img' aria-label='5 de 5 estrelas'>★★★★★</span></div><span class='av-g'>Google</span></header><p>$txAv</p><button type='button' class='av-mais' hidden>Ler mais</button></article>"
+  $AVN[$nome] = $AVS[-1]
+}
+# {{avaliacoes:Nome|Tema;Nome|Tema}}: avaliações escolhidas pelo primeiro nome, com uma etiqueta do tema que cada uma destaca
+function Avaliacoes($s) {
+  ($s -split ';' | ForEach-Object { $a = $_ -split '\|', 2; $n = $a[0].Trim(); if (-not $AVN.Contains($n)) { throw "Avaliação inexistente em depoimentos.txt: $n" }
+    $AVN[$n].Replace("<p>", "<span class='av-tema'>$([Web.HttpUtility]::HtmlEncode($a[1].Trim()))</span><p>") }) -join ''
 }
 if (-not $AVS.Count) { throw 'Nenhum depoimento em conteudo\depoimentos.txt' }
 
@@ -80,16 +86,18 @@ function Texto-Html($txt, $r) {
   if ($ab) { [void]$h.Append("</$ab>") }
   $h.ToString()
 }
-function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (($f | ForEach-Object { "<details><summary>$(Esc $_[0])</summary><div><p>$(Esc $_[1])</p></div></details>" }) -join "`n") + '</div>' }
+# Resposta do FAQ: [texto](página) vira link na página; no schema fica só o texto
+function FaqTx($s) { [regex]::Replace((Esc $s), '\[([^\]]+)\]\(([^)]+)\)', { param($m) if (-not $P.Contains($m.Groups[2].Value)) { throw "Link inexistente no FAQ: $($m.Value)" }; "<a href='$r$($m.Groups[2].Value)/'>$($m.Groups[1].Value)</a>" }) }
+function FaqHtml($f) { if (-not $f.Count) { return '' }; '<div class="faq">' + (($f | ForEach-Object { "<details><summary>$(Esc $_[0])</summary><div><p>$(FaqTx $_[1])</p></div></details>" }) -join "`n") + '</div>' }
 # Cartões de destaque da página inicial: cor e ícone próprios para cada cuidado
 $DEST = @{
   'odontopediatria/frenectomia-a-laser' = @('#b03a5b', '#f2a7bb', '<path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path class="cor" d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/><path d="M12 2.5v3M10.5 4h3"/>')
   'odontopediatria/primeira-consulta-bebe' = @('#256e62', '#7EC7BE', '<circle cx="12" cy="13" r="7.5"/><path d="M10.5 5.7c-.3-1.8 1.2-3.1 2.8-2.4.8.4.6 1.6-.3 1.6"/><path d="M9.5 15.5c1.4 1.3 3.6 1.3 5 0"/><path class="cor" d="M9.2 11.8v.1M14.8 11.8v.1"/>')
-  'dentista-para-autismo' = @('#2b7bb9', '#9fd3f2', '<path d="M7 8.5a3.5 3.5 0 1 0 0 7c2.3 0 3.4-1.7 5-3.5s2.7-3.5 5-3.5a3.5 3.5 0 1 1 0 7c-2.3 0-3.4-1.7-5-3.5S9.3 8.5 7 8.5z"/>')
+  'odontopediatria/atendimento-autismo-tea' = @('#2b7bb9', '#9fd3f2', '<path d="M7 8.5a3.5 3.5 0 1 0 0 7c2.3 0 3.4-1.7 5-3.5s2.7-3.5 5-3.5a3.5 3.5 0 1 1 0 7c-2.3 0-3.4-1.7-5-3.5S9.3 8.5 7 8.5z"/>')
   'prevencao-e-limpeza-infantil' = @('#3d8230', '#81C06B', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M19.5 1.8l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
   'sedacao-infantil' = @('#5C3D67', '#c7a3d6', '<path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path class="cor" d="M16 3.5v3M14.5 5h3M20 8.5v2M19 9.5h2"/>')
-  'tratamento-de-caries-infantil' = @('#a85a12', '#f3c08a', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><circle class="cor" cx="14.3" cy="8.8" r="1.8"/>')
-  'traumatismo-dentario-infantil' = @('#c8243b', '#f39aa6', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M12.8 5.5l-2.3 4h3l-2.3 4"/>')
+  'odontopediatria/tratamento-de-caries' = @('#a85a12', '#f3c08a', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><circle class="cor" cx="14.3" cy="8.8" r="1.8"/>')
+  'odontopediatria/traumatismo-dentario' = @('#c8243b', '#f39aa6', '<path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path class="cor" d="M12.8 5.5l-2.3 4h3l-2.3 4"/>')
   'odontopediatria/ortodontia-infantil' = @('#7b4f91', '#c7a3d6', '<path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect class="cor" x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect class="cor" x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect class="cor" x="14.6" y="10.5" width="2.4" height="3" rx=".6"/>')
   'invisalign' = @('#1f7a8c', '#8fd3df', '<path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path class="cor" d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/>')
 }
@@ -103,12 +111,12 @@ $ICO = @{
   erupcao    = '<path d="M3.5 20.5h17"/><path d="M6.5 20.5v-4M11 20.5v-7.5M15.5 20.5V10"/><path class="cor" d="M15.5 6.5c0-2 1.5-3.5 4-3.5 0 2.2-1.6 3.5-4 3.5zM15.5 6.5c0-1.6-1.2-2.8-3.2-2.8 0 1.8 1.3 2.8 3.2 2.8zM15.5 6.5V10"/>'
   adaptacao  = '<path d="M2.5 13.5h3.5l3.5 3h4a1.8 1.8 0 0 0 0-3.6H11"/><path d="M6 21H2.5v-7.5"/><path d="M13.5 16.5l4.6-2.6a1.8 1.8 0 0 1 2 3L14.5 21H9l-3-2"/><path class="cor" d="M15 9.6s-3-1.7-3-3.6c0-1.6 2-2.1 3-.9 1-1.2 3-.7 3 .9 0 1.9-3 3.6-3 3.6z"/>'
   medo       = '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.3c1.9 2 5.1 2 7 0"/><path class="cor" d="M8.8 9.8v.4M15.2 9.8v.4"/>'
-  tea        = $DEST['dentista-para-autismo'][2]
+  tea        = $DEST['odontopediatria/atendimento-autismo-tea'][2]
   sedacao    = $DEST['sedacao-infantil'][2]
-  caries     = $DEST['tratamento-de-caries-infantil'][2]
+  caries     = $DEST['odontopediatria/tratamento-de-caries'][2]
   canal      = $DENTE + '<path class="cor" d="M10.2 9v6.5M13.8 9v6.5"/>'
   extracao   = '<path d="M8.5 10c-1.6 0-2.5 1.2-2.5 2.9 0 2 .9 2.9 1.3 4.9.3 1.8.7 3.7 1.8 3.7 1.2 0 1-3.1 2.9-3.1s1.7 3.1 2.9 3.1c1.1 0 1.5-1.9 1.8-3.7.4-2 1.3-2.9 1.3-4.9 0-1.7-.9-2.9-2.5-2.9-1.4 0-1.9.7-3.5.7S9.9 10 8.5 10z"/><path class="cor" d="M12 7.5V2.5M9.8 4.6 12 2.4l2.2 2.2"/>'
-  trauma     = $DEST['traumatismo-dentario-infantil'][2]
+  trauma     = $DEST['odontopediatria/traumatismo-dentario'][2]
   freio      = '<path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path class="cor" d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/><circle cx="18" cy="4.5" r="2.2"/><path d="M19.6 6.1l1.6 1.6"/>'
   laser      = $DEST['odontopediatria/frenectomia-a-laser'][2]
   ortodontia = '<path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M3.5 9h17"/><path class="cor" d="M8 11.2v2.4M12 11.8v2.6M16 11.2v2.4"/>'
@@ -166,7 +174,7 @@ $FASES = @(
   @('Gestação', 'gestante.webp', 'Antes de nascer', 'A saúde bucal da gestante e o preparo para amamentar.', @('Avaliação da saúde bucal da gestante', 'Conversa sobre amamentação e bicos artificiais', 'Primeiros cuidados com o bebê'), 'odontopediatria/pre-natal-odontologico'),
   @('0 a 6 meses', 'amamentacao.webp', 'Primeiros meses', 'Mesmo sem dentes, a boca do bebê já pode ser avaliada.', @('Freio lingual e amamentação', 'Higiene, chupeta e mamadeira', 'Preparo para os primeiros dentes'), 'odontopediatria/primeira-consulta-bebe'),
   @('6 meses a 2 anos', 'sala-amamentacao.webp', 'Primeiros dentes', 'O melhor momento para a primeira consulta de rotina.', @('Escova, pasta e quantidade certa de flúor', 'Introdução alimentar e açúcar', 'Vínculo com o dentista'), 'odontopediatria/primeira-consulta'),
-  @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'dentista-infantil-com-medo'),
+  @('3 a 5 anos', 'consulta-03.webp', 'Descobrir o dentista', 'A criança participa, pergunta e cria confiança.', @('Adaptação para medo e ansiedade', 'Prevenção e tratamento de cáries', 'Retirada de chupeta e outros hábitos'), 'odontopediatria/adaptacao-e-medo-de-dentista'),
   @('6 a 9 anos', 'ortodontia-5-anos.webp', 'A troca dos dentes', 'Dentes permanentes chegando e a mordida se formando.', @('Avaliação de crescimento e mordida', 'Proteção dos molares permanentes', 'Trauma e cuidados no esporte'), 'odontopediatria/ortopedia-funcional-dos-maxilares'),
   @('10 a 17 anos', 'ortodontia-adolescente.webp', 'Adolescência', 'Mais autonomia e novas necessidades.', @('Aparelhos e alinhadores', 'Higiene com ortodontia', 'Prevenção de cárie e gengivite'), 'odontopediatria/ortodontia-infantil'),
   @('Adultos', 'studio-adulto.webp', 'Family Tree Studio', 'Odontologia para os pais e para quem cresceu aqui.', @('Clínica geral e prevenção', 'Estética e Invisalign®', 'Cirurgia e reabilitação'), 'family-tree-studio'))
@@ -184,10 +192,10 @@ function Menu($r, $x) {
 <div><button aria-expanded="false">Odontopediatria $ICHEV</button><div class="drop"><div class="wrap">
 <div><h3>Amamentação e freio lingual</h3><ul>$(& $li @('consultoria-de-amamentacao'))<li><a href='${r}odontopediatria/avaliacao-lingua-presa/'>Avaliação de Frenectomia Lingual</a></li>$(& $li @('odontopediatria/frenectomia-a-laser'))</ul></div>
 <div><h3>Prevenção</h3><ul><li><a href="${r}odontopediatria/">Visão geral</a></li>$(& $li @('odontopediatria/pre-natal-odontologico','odontopediatria/primeira-consulta-bebe','odontopediatria/nascimento-primeiros-dentes','odontopediatria/primeira-consulta','prevencao-e-limpeza-infantil'))</ul></div>
-<div><h3>Adaptação</h3><ul>$(& $li @('dentista-infantil-com-medo','dentista-para-autismo','sedacao-infantil'))</ul></div>
-<div><h3>Tratamentos</h3><ul>$(& $li @('tratamento-de-caries-infantil','canal-em-dente-de-leite','traumatismo-dentario-infantil','odontopediatria/ortopedia-funcional-dos-maxilares','odontopediatria/ortodontia-infantil','estetica-e-saude-bucal-adolescentes'))</ul></div></div></div></div>
+<div><h3>Adaptação</h3><ul>$(& $li @('odontopediatria/adaptacao-e-medo-de-dentista','odontopediatria/atendimento-autismo-tea','sedacao-infantil'))</ul></div>
+<div><h3>Tratamentos</h3><ul>$(& $li @('odontopediatria/tratamento-de-caries','odontopediatria/tratamento-de-canal-infantil','odontopediatria/traumatismo-dentario','odontopediatria/ortopedia-funcional-dos-maxilares','odontopediatria/ortodontia-infantil','odontopediatria/estetica-dentaria-infantil'))</ul></div></div></div></div>
 <div><button aria-expanded="false">A clínica $ICHEV</button><div class="drop"><div class="wrap">
-<div><h3>Conheça</h3><ul>$(& $li @('sobre','estrutura-e-espaco','atendimento-particular'))</ul></div>
+<div><h3>Conheça</h3><ul>$(& $li @('sobre-a-family-tree','estrutura-e-espaco','atendimento-particular'))</ul></div>
 <div><h3>Unidades</h3><ul>$(& $li @('odontopediatra-faria-lima','odontopediatra-vila-clementino'))</ul></div></div></div></div>
 <a href="${r}equipe/" $(& $a 'equipe')>Equipe</a><a href="${r}blog/" $(& $a 'blog')>Conteúdo</a><a href="${r}contato/" $(& $a 'contato')>Contato</a>
 <a href="${r}family-tree-studio/" $(& $a 'family-tree-studio')>Family Tree Studio</a></nav>
@@ -212,10 +220,15 @@ function Schema($x) {
   $url = Url $x.slug
   $g = New-Object System.Collections.ArrayList
   $clinica = { param($u) [ordered]@{ '@type' = 'Dentist'; '@id' = "$BASE$($u.slug)/#clinica"; name = "Family Tree Odontologia - $($u.nome)"; url = (Url $u.slug); telephone = '+55 11 97575-8205'; email = $u.email; image = "${BASE}assets/img/og.jpg"; parentOrganization = @{ '@id' = "${BASE}#org" }; address = [ordered]@{ '@type' = 'PostalAddress'; streetAddress = $u.endereco; addressLocality = 'São Paulo'; addressRegion = 'SP'; addressCountry = 'BR' }; areaServed = 'São Paulo' } }
-  [void]$g.Add([ordered]@{ '@type' = 'Organization'; '@id' = "${BASE}#org"; name = 'Family Tree Odontologia'; alternateName = @('Family Tree Odontopediatria', 'Family Tree Studio'); url = $BASE; logo = "${BASE}assets/img/logo.webp"; telephone = '+55 11 97575-8205'; sameAs = @('https://www.instagram.com/fernandaabreuodontopediatra/', 'https://www.instagram.com/familytreeodontologia/'); department = @($unids | ForEach-Object { @{ '@id' = "$BASE$($_.slug)/#clinica" } }) })
+  [void]$g.Add([ordered]@{ '@type' = 'Organization'; '@id' = "${BASE}#org"; name = 'Family Tree Odontologia'; alternateName = @('Family Tree Odontopediatria', 'Family Tree Studio'); url = $BASE; logo = "${BASE}assets/img/logo.webp"; telephone = '+55 11 97575-8205'; foundingDate = '2021'; founder = @{ '@id' = "${BASE}equipe/fernanda-abreu/#pessoa" }; brand = @(@{ '@type' = 'Brand'; name = 'Family Tree Odontopediatria' }, @{ '@type' = 'Brand'; name = 'Family Tree Studio' }); knowsAbout = @('Odontopediatria', 'Odontologia para adultos', 'Ortodontia', 'Ortopedia funcional dos maxilares', 'Endodontia', 'Frenectomia a laser', 'Atendimento odontológico de crianças com TEA', 'Sedação com óxido nitroso', 'Invisalign'); identifier = [ordered]@{ '@type' = 'PropertyValue'; propertyID = 'CROSP'; value = '024190' }; sameAs = @('https://www.instagram.com/fernandaabreuodontopediatra/', 'https://www.instagram.com/familytreeodontologia/'); department = @($unids | ForEach-Object { @{ '@id' = "$BASE$($_.slug)/#clinica" } }) })
   [void]$g.Add([ordered]@{ '@type' = 'WebSite'; '@id' = "${BASE}#site"; url = $BASE; name = 'Family Tree Odontologia'; inLanguage = 'pt-BR'; publisher = @{ '@id' = "${BASE}#org" } })
-  [void]$g.Add([ordered]@{ '@type' = 'WebPage'; '@id' = "$url#pagina"; url = $url; name = $x.title; description = $x.desc; inLanguage = 'pt-BR'; isPartOf = @{ '@id' = "${BASE}#site" } })
-  if ($x.slug -in 'home', 'unidades', 'contato') { foreach ($u in $unids) { [void]$g.Add((& $clinica $u)) } }
+  [void]$g.Add([ordered]@{ '@type' = $(if ($x.slug -eq 'sobre-a-family-tree') { 'AboutPage' } else { 'WebPage' }); '@id' = "$url#pagina"; url = $url; name = $x.title; description = $x.desc; inLanguage = 'pt-BR'; isPartOf = @{ '@id' = "${BASE}#site" }; about = @{ '@id' = "${BASE}#org" } })
+  if ($x.slug -eq 'sobre-a-family-tree') {
+    # Página institucional: fundadora e responsável técnica com os registros profissionais
+    $f = $P['equipe/fernanda-abreu']
+    [void]$g.Add([ordered]@{ '@type' = 'Person'; '@id' = "${BASE}equipe/fernanda-abreu/#pessoa"; name = 'Fernanda Abreu'; honorificPrefix = 'Dra.'; jobTitle = 'Fundadora e responsável técnica da Family Tree Odontologia; odontopediatra'; url = (Url 'equipe/fernanda-abreu'); image = "${BASE}assets/img/$($f.foto)"; identifier = [ordered]@{ '@type' = 'PropertyValue'; propertyID = 'CROSP'; value = $f.crosp }; alumniOf = @(@{ '@type' = 'CollegeOrUniversity'; name = 'Universidade de São Paulo (USP)' }, @{ '@type' = 'CollegeOrUniversity'; name = 'Queen Mary University of London' }); knowsAbout = @('Odontopediatria', 'Aleitamento materno', 'Laserterapia', 'Frenectomia'); worksFor = @{ '@id' = "${BASE}#org" }; sameAs = @('https://www.instagram.com/fernandaabreuodontopediatra/') })
+  }
+  if ($x.slug -in 'home', 'unidades', 'contato', 'sobre-a-family-tree') { foreach ($u in $unids) { [void]$g.Add((& $clinica $u)) } }
   if ($x.tipo -eq 'unidade') { [void]$g.Add((& $clinica $x)) }
   if ($x.tipo -eq 'servico') { [void]$g.Add([ordered]@{ '@type' = 'Service'; '@id' = "$url#servico"; name = $x.nome; description = $x.desc; serviceType = $x.nome; url = $url; provider = @{ '@id' = "${BASE}#org" }; areaServed = @{ '@type' = 'City'; name = 'São Paulo' } }) }
   if ($x.tipo -eq 'prof') {
@@ -225,7 +238,7 @@ function Schema($x) {
     [void]$g.Add($pe)
   }
   if ($x.tipo -eq 'artigo') { [void]$g.Add([ordered]@{ '@type' = 'Article'; headline = $x.nome; description = $x.desc; image = "${BASE}assets/img/$(($x.img -split '\|')[0])"; dateModified = $hoje; inLanguage = 'pt-BR'; author = @{ '@id' = "${BASE}#org" }; publisher = @{ '@id' = "${BASE}#org" }; mainEntityOfPage = $url }) }
-  if ($x.faq.Count) { [void]$g.Add([ordered]@{ '@type' = 'FAQPage'; mainEntity = @($x.faq | ForEach-Object { [ordered]@{ '@type' = 'Question'; name = $_[0]; acceptedAnswer = [ordered]@{ '@type' = 'Answer'; text = $_[1] } } }) }) }
+  if ($x.faq.Count) { [void]$g.Add([ordered]@{ '@type' = 'FAQPage'; mainEntity = @($x.faq | ForEach-Object { [ordered]@{ '@type' = 'Question'; name = $_[0]; acceptedAnswer = [ordered]@{ '@type' = 'Answer'; text = ([regex]::Replace($_[1], '\[([^\]]+)\]\([^)]+\)', '$1')) } } }) }) }
   if ($x.slug -ne 'home') { $t = Trilha $x; $n = 0; [void]$g.Add([ordered]@{ '@type' = 'BreadcrumbList'; itemListElement = @($t | ForEach-Object { $n++; [ordered]@{ '@type' = 'ListItem'; position = $n; name = $_[0]; item = (Url $_[1]) } }) }) }
   ConvertTo-Json ([ordered]@{ '@context' = 'https://schema.org'; '@graph' = $g }) -Depth 12 -Compress
 }
@@ -280,6 +293,7 @@ function Html-Livre($x, $r) {
       $h = [regex]::Replace($h, '\{\{pilar:([^}]+)\}\}', { param($m) Pilar $m.Groups[1].Value $r })
       $h = [regex]::Replace($h, '\{\{destaques:([^}]+)\}\}', { param($m) (Lista $m.Groups[1].Value | ForEach-Object { Destaque $_ $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{equipe:([^}]+)\}\}', { param($m) $l = if ($m.Groups[1].Value -eq '*') { $profs | ForEach-Object { $_.slug -replace '^equipe/', '' } } else { Lista $m.Groups[1].Value }; ($l | ForEach-Object { ProfCard $_ $r }) -join '' })
+      $h = [regex]::Replace($h, '\{\{avaliacoes:([^}]+)\}\}', { param($m) Avaliacoes $m.Groups[1].Value })
       $h = [regex]::Replace($h, '\{\{artigos:(\d+)\}\}', { param($m) ($arts | Select-Object -First ([int]$m.Groups[1].Value) | ForEach-Object { ArtCard $_.slug $r }) -join '' })
       $h = [regex]::Replace($h, '\{\{figs:([^}]+)\}\}', { param($m) ($m.Groups[1].Value -split ';' | ForEach-Object { $a = $_ -split '\|'; "<figure>$(Img $a[0] $a[1] $r)<figcaption>$(Esc $a[1])</figcaption></figure>" }) -join '' })
       $gal = @('recepcao-balcao.webp|Recepção', 'recepcao-sofa.webp|Sofá e balões da recepção', 'casinha-infantil.webp|Casinha infantil', 'videogame-casinha.webp|Videogame', 'consultorio-arvore.webp|Consultório da árvore', 'consultorio-safari.webp|Consultório safári', 'espaco-ludico-arvore.webp|Espaço lúdico', 'sala-amamentacao.webp|Sala de amamentação', 'brinquedos-dentista.webp|Brincar de dentista') | ForEach-Object { $a = $_ -split '\|'; "<button type='button' data-leg='$($a[1])'>$(Img $a[0] $a[1] $r)<span>$($a[1])</span></button>" }
@@ -360,6 +374,6 @@ $bots = 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot'
 [IO.File]::WriteAllText((Join-Path $OUT 'robots.txt'), (($bots | ForEach-Object { "User-agent: $_`nAllow: /`n" }) -join "`n") + "`nUser-agent: *`nAllow: /`n`nSitemap: ${BASE}sitemap.xml`n", $utf8)
 $ll = "# Family Tree Odontologia`n`n> Clínica odontológica particular em São Paulo, especializada em odontopediatria (Family Tree Odontopediatria) e com atendimento para adultos (Family Tree Studio). Unidades: Av. Brigadeiro Faria Lima, 1572, conj. 1619, e Rua Pedro de Toledo, 980, conj. 124 (Vila Clementino). WhatsApp (11) 97575-8205. Não atende convênios; emite nota fiscal para reembolso.`n`n## Serviços`n" + (($servicos | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)): $($_.resumo)" }) -join "`n") + "`n`n## Equipe`n" + (($profs | Where-Object { $_.crosp } | ForEach-Object { "- [$($_.nome)]($(Url $_.slug)), CROSP $($_.crosp): $($_.area)" }) -join "`n") + "`n"
 [IO.File]::WriteAllText((Join-Path $OUT 'llms.txt'), $ll, $utf8)
-$red = [ordered]@{ 'nascimento-dos-primeiros-dentes' = 'odontopediatria/nascimento-primeiros-dentes'; 'odontologia-para-bebes' = 'odontopediatria/primeira-consulta-bebe'; 'primeira-consulta' = 'odontopediatria/primeira-consulta'; 'primeira-consulta-infantil' = 'odontopediatria/primeira-consulta'; 'frenectomia' = 'odontopediatria/frenectomia-a-laser'; 'frenectomia-lingual' = 'odontopediatria/frenectomia-a-laser'; 'frenectomia-a-laser' = 'odontopediatria/frenectomia-a-laser'; 'ortodontia' = 'odontopediatria/ortodontia-infantil'; 'ortodontia-infantil' = 'odontopediatria/ortodontia-infantil'; 'ortopedia-funcional-dos-maxilares' = 'odontopediatria/ortopedia-funcional-dos-maxilares'; 'pre-natal' = 'odontopediatria/pre-natal-odontologico'; 'pre-natal-odontologico' = 'odontopediatria/pre-natal-odontologico'; 'avaliacao-freio-lingual' = 'odontopediatria/avaliacao-lingua-presa'; 'avaliacao-lingua-presa' = 'odontopediatria/avaliacao-lingua-presa'; 'amamentacao' = 'consultoria-de-amamentacao'; 'adultos' = 'family-tree-studio'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
+$red = [ordered]@{ 'nascimento-dos-primeiros-dentes' = 'odontopediatria/nascimento-primeiros-dentes'; 'odontologia-para-bebes' = 'odontopediatria/primeira-consulta-bebe'; 'primeira-consulta' = 'odontopediatria/primeira-consulta'; 'primeira-consulta-infantil' = 'odontopediatria/primeira-consulta'; 'frenectomia' = 'odontopediatria/frenectomia-a-laser'; 'frenectomia-lingual' = 'odontopediatria/frenectomia-a-laser'; 'frenectomia-a-laser' = 'odontopediatria/frenectomia-a-laser'; 'ortodontia' = 'odontopediatria/ortodontia-infantil'; 'ortodontia-infantil' = 'odontopediatria/ortodontia-infantil'; 'ortopedia-funcional-dos-maxilares' = 'odontopediatria/ortopedia-funcional-dos-maxilares'; 'pre-natal' = 'odontopediatria/pre-natal-odontologico'; 'pre-natal-odontologico' = 'odontopediatria/pre-natal-odontologico'; 'avaliacao-freio-lingual' = 'odontopediatria/avaliacao-lingua-presa'; 'avaliacao-lingua-presa' = 'odontopediatria/avaliacao-lingua-presa'; 'amamentacao' = 'consultoria-de-amamentacao'; 'estetica-e-saude-bucal-adolescentes' = 'odontopediatria/estetica-dentaria-infantil'; 'traumatismo-dentario-infantil' = 'odontopediatria/traumatismo-dentario'; 'traumatismo-dentario' = 'odontopediatria/traumatismo-dentario'; 'canal-em-dente-de-leite' = 'odontopediatria/tratamento-de-canal-infantil'; 'tratamento-de-canal-infantil' = 'odontopediatria/tratamento-de-canal-infantil'; 'canal-infantil' = 'odontopediatria/tratamento-de-canal-infantil'; 'tratamento-de-caries-infantil' = 'odontopediatria/tratamento-de-caries'; 'tratamento-de-caries' = 'odontopediatria/tratamento-de-caries'; 'dentista-infantil-com-medo' = 'odontopediatria/adaptacao-e-medo-de-dentista'; 'adaptacao-e-medo-de-dentista' = 'odontopediatria/adaptacao-e-medo-de-dentista'; 'medo-de-dentista' = 'odontopediatria/adaptacao-e-medo-de-dentista';'dentista-para-autismo' = 'odontopediatria/atendimento-autismo-tea'; 'atendimento-autismo-tea' = 'odontopediatria/atendimento-autismo-tea'; 'autismo' = 'odontopediatria/atendimento-autismo-tea'; 'adultos' = 'family-tree-studio'; 'sobre' = 'sobre-a-family-tree'; 'sobre-nos' = 'sobre-a-family-tree'; 'estrutura' = 'estrutura-e-espaco'; 'importancia-saude-buc' = 'prevencao-e-limpeza-infantil'; 'a-importancia-da-primeira-visita-ao-dentista-para-criancas' = 'blog/quando-levar-o-bebe-ao-dentista' }
 [IO.File]::WriteAllText((Join-Path $OUT '.htaccess'), "# Para hospedagem Apache. Ative somente na publicação.`nRewriteEngine On`nRewriteCond %{HTTPS} off [OR]`nRewriteCond %{HTTP_HOST} !^www\. [NC]`nRewriteRule ^ https://www.familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]`n" + (($red.Keys | ForEach-Object { "RewriteRule ^$_/?$ /$($red[$_])/ [L,R=301]" }) -join "`n") + "`nErrorDocument 404 /404.html`nAddType image/webp .webp`nAddType font/woff2 .woff2`n<IfModule mod_expires.c>`nExpiresActive On`nExpiresByType image/webp 'access plus 1 year'`nExpiresByType font/woff2 'access plus 1 year'`nExpiresByType text/css 'access plus 1 week'`nExpiresByType text/javascript 'access plus 1 week'`n</IfModule>`n<IfModule mod_deflate.c>`nAddOutputFilterByType DEFLATE text/html text/css text/javascript application/xml`n</IfModule>`n", $utf8)
 "OK: $($P.Count) páginas, $($mapa.Count) no sitemap"
