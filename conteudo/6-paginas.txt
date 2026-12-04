@@ -180,7 +180,7 @@ wa: Olá! Gostaria de conhecer a Family Tree e agendar uma consulta.
 </div>
 </section>
 
-<!-- 2. Indicadores de credibilidade. Atualizar o número de pacientes antes da publicação (4.300 é a última referência). -->
+<!-- 2. Indicadores de credibilidade. Número de pacientes (4.300) confirmado pelo usuário em 2026-12-04. -->
 <section class="sb-ind-sec"><div class="wrap">
 <dl class="indic sb-ind">
 <div><dt>pacientes atendidos</dt><dd><span class="indic-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.4 2.8-5.2 5.5-5.2s4.9 1.8 5.5 5.2M14.5 14.3c.6-.4 1.3-.6 2-.6 2.2 0 3.7 1.5 4.1 4.3"/></svg></span><span class="v"><i>+</i><b data-conta="4300">4.300</b></span></dd></div>
