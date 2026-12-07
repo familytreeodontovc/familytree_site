@@ -2262,16 +2262,16 @@ topo: proprio
 nome: Sedação odontológica infantil
 resumo: Sedação conduzida por um profissional dedicado, com avaliação prévia, planejamento individualizado e monitoramento, para mais conforto durante o tratamento.
 title: Sedação Odontológica Infantil em São Paulo | Family Tree
-desc: Sedação odontológica infantil com óxido nitroso em São Paulo. Atendimento individualizado com o Dr. Bruno Klouczek e equipe odontopediátrica.
+desc: Sedação odontológica infantil com óxido nitroso em São Paulo. Atendimento individualizado com o Dr. Bruno Carrocini e equipe odontopediátrica.
 h1: Sedação odontológica infantil
 lead: Mais conforto e tranquilidade durante o tratamento odontológico, com um profissional dedicado à sedação e uma abordagem individualizada.
-img: sedacao-oxido-nitroso.webp|Dr. Bruno Klouczek acompanha uma paciente durante a sedação com óxido nitroso
+img: sedacao-oxido-nitroso.webp|Dr. Bruno Carrocini acompanha uma paciente durante a sedação com óxido nitroso
 wa: Olá! Gostaria de saber como funciona a sedação odontológica infantil na Family Tree.
-equipe: bruno-klouczek, adriana-esteves
+equipe: bruno-carrocini, adriana-esteves
 rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/tratamento-de-canal-infantil
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo sd- no CSS; reaproveita peças pn-, lp-, fl-, td-, cn- e au-). Perguntas frequentes no fim, no formato ? / ! -->
-<!-- Posicionamento: diferencial da Family Tree para crianças com medo intenso, ansiedade, dificuldade de colaboração, TEA ou tratamentos complexos. Quatro pilares: segurança, qualificação profissional, conforto e planejamento individualizado. Argumento de autoridade: formação do Dr. Bruno Klouczek (USP, mestrado, habilitações em sedação, suporte avançado de vida), trabalhando em conjunto com a odontopediatria. -->
+<!-- Posicionamento: diferencial da Family Tree para crianças com medo intenso, ansiedade, dificuldade de colaboração, TEA ou tratamentos complexos. Quatro pilares: segurança, qualificação profissional, conforto e planejamento individualizado. Argumento de autoridade: formação do Dr. Bruno Carrocini (USP, mestrado, habilitações em sedação, suporte avançado de vida), trabalhando em conjunto com a odontopediatria. -->
 <!-- Palavra-chave principal: sedação odontológica infantil. Secundária: dentista infantil com sedação. Outras: sedação com óxido nitroso, sedação consciente infantil, dentista com gás do riso, tratamento de canal infantil com sedação, sedação odontológica para autistas. -->
 <!-- Fontes: American Academy of Pediatric Dentistry (AAPD), Use of Nitrous Oxide for Pediatric Dental Patients; AAP/AAPD, Guideline for Monitoring and Management of Pediatric Patients Before, During, and After Sedation. -->
 <!-- 1. Topo -->
@@ -2285,15 +2285,15 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 <p class="td-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a><span aria-hidden="true">•</span><a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a></p>
 </div>
 <div class="lp-foto sd-foto">
-<div class="sd-foto-m"><img src="{{r}}assets/img/sedacao-oxido-nitroso.webp" alt="Dr. Bruno Klouczek acompanha uma paciente durante a sedação com óxido nitroso, com máscara nasal, no consultório da Family Tree" fetchpriority="high"></div>
+<div class="sd-foto-m"><img src="{{r}}assets/img/sedacao-oxido-nitroso.webp" alt="Dr. Bruno Carrocini acompanha uma paciente durante a sedação com óxido nitroso, com máscara nasal, no consultório da Family Tree" fetchpriority="high"></div>
 <p class="pn-chip c1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação consciente</b><small>Com óxido nitroso</small></span></p>
-<p class="pn-chip c2 sd-chip-dr"><i aria-hidden="true"><img src="{{r}}assets/img/equipe-bruno-klouczek.webp" alt=""></i><span><b>Dr. Bruno Klouczek</b><small>Mestre pela USP</small></span></p>
+<p class="pn-chip c2 sd-chip-dr"><i aria-hidden="true"><img src="{{r}}assets/img/equipe-bruno-carrocini.webp" alt=""></i><span><b>Dr. Bruno Carrocini</b><small>Mestre pela USP</small></span></p>
 </div>
 </div></section>
 
 <!-- 2. Três destaques -->
 <section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls sd-hls">
-<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></span><div><strong>Profissional qualificado</strong><span>Sedação conduzida pelo Dr. Bruno Klouczek, com formação pela USP e treinamento específico em diferentes técnicas de sedação.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></span><div><strong>Profissional qualificado</strong><span>Sedação conduzida pelo Dr. Bruno Carrocini, com formação pela USP e treinamento específico em diferentes técnicas de sedação.</span></div></li>
 <li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M7.5 12.5h2l1.3-2.5 2 4.5 1.3-2h2.4"/></svg></span><div><strong>Segurança e monitoramento</strong><span>Avaliação prévia, planejamento individualizado e monitoramento adequado à técnica de sedação utilizada.</span></div></li>
 <li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><div><strong>Conforto durante o tratamento</strong><span>Controle da ansiedade e redução do desconforto, favorecendo a realização dos procedimentos odontológicos.</span></div></li>
 </ul></div></section>
@@ -2301,7 +2301,7 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 <!-- 3. Quadro verde com os quatro pilares da página -->
 <section class="sec sd-filo-sec"><div class="wrap">
 <div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></span><p class="sobre-k">Um recurso a serviço do cuidado</p><h2>Sedação com indicação individualizada</h2></div>
-<p class="filo-tx">A sedação odontológica é um recurso que auxilia no <strong>controle do medo, da ansiedade e do desconforto</strong> durante os tratamentos. Na Family Tree, sua indicação é individualizada e conduzida pelo <strong>Dr. Bruno Klouczek</strong>, em conjunto com a <strong>equipe odontopediátrica</strong>, considerando sempre as condições de saúde e as necessidades de cada paciente.</p></div>
+<p class="filo-tx">A sedação odontológica é um recurso que auxilia no <strong>controle do medo, da ansiedade e do desconforto</strong> durante os tratamentos. Na Family Tree, sua indicação é individualizada e conduzida pelo <strong>Dr. Bruno Carrocini</strong>, em conjunto com a <strong>equipe odontopediátrica</strong>, considerando sempre as condições de saúde e as necessidades de cada paciente.</p></div>
 <ul class="sd-pil pn-anima" aria-label="Os quatro pilares da nossa sedação">
 <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></i>Segurança</li>
 <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></i>Qualificação profissional</li>
@@ -2398,16 +2398,16 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 <!-- 7. Conheça o profissional responsável pela sedação (uma das principais seções da página) -->
 <section class="sec sec-neve sd-dr-sec" id="dr-bruno"><div class="wrap">
 <div class="sd-dr">
-<figure class="sd-dr-foto"><div class="sd-dr-m"><img src="{{r}}assets/img/equipe-bruno-klouczek.webp" alt="Dr. Bruno Klouczek, cirurgião-dentista responsável pela sedação odontológica na Family Tree" loading="lazy"></div><figcaption class="lp-dra-selo sd-dr-selo"><b>CROSP 115985</b><span>Mestre pela USP</span></figcaption></figure>
+<figure class="sd-dr-foto"><div class="sd-dr-m"><img src="{{r}}assets/img/equipe-bruno-carrocini.webp" alt="Dr. Bruno Carrocini, cirurgião-dentista responsável pela sedação odontológica na Family Tree" loading="lazy"></div><figcaption class="lp-dra-selo sd-dr-selo"><b>CROSP 115985</b><span>Mestre pela USP</span></figcaption></figure>
 <div class="sd-dr-tx">
-<div class="cab"><p class="sobre-k">Conheça nosso profissional</p><h2>Dr. Bruno Klouczek</h2><p class="sd-dr-cargo">Cirurgião-dentista · CROSP 115985 · Mestre pela USP · Atuação em sedação odontológica</p></div>
+<div class="cab"><p class="sobre-k">Conheça nosso profissional</p><h2>Dr. Bruno Carrocini</h2><p class="sd-dr-cargo">Cirurgião-dentista · CROSP 115985 · Mestre pela USP · Atuação em sedação odontológica</p></div>
 <p>Responsável pela sedação odontológica na Family Tree, o Dr. Bruno possui <strong>formação acadêmica pela Universidade de São Paulo</strong>, especializações cirúrgicas e <strong>treinamento em diferentes modalidades de sedação</strong>, além de atualização em <strong>suporte básico e avançado de vida</strong>.</p>
 <ul class="sd-dr-num pn-anima">
 <li><b>USP</b><span>Graduação e mestrado</span></li>
 <li><b>3</b><span>Habilitações em sedação</span></li>
 <li><b>2026</b><span>Suporte avançado de vida atualizado</span></li>
 </ul>
-<p><a class="liga" href="{{r}}equipe/bruno-klouczek/">Conheça a trajetória do Dr. Bruno</a></p>
+<p><a class="liga" href="{{r}}equipe/bruno-carrocini/">Conheça a trajetória do Dr. Bruno</a></p>
 </div>
 </div>
 <div class="sd-cv">
@@ -2444,7 +2444,7 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 <!-- 8. Atuação integrada (diferencial comercial: profissional dedicado à sedação + odontopediatria) -->
 <section class="sec sd-int-sec" id="atuacao-integrada"><div class="wrap sd-int">
 <figure class="sd-venn pn-anima" aria-label="A sedação e a odontopediatria trabalham juntas, com a criança no centro do cuidado">
-<span class="sd-vc v1" aria-hidden="true"><b>Sedação</b><small>Dr. Bruno Klouczek</small></span>
+<span class="sd-vc v1" aria-hidden="true"><b>Sedação</b><small>Dr. Bruno Carrocini</small></span>
 <span class="sd-vc v2" aria-hidden="true"><b>Odontopediatria</b><small>Equipe odontopediátrica</small></span>
 <span class="sd-vc-m" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><b>Seu filho</b></span>
 </figure>
@@ -2550,7 +2550,7 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 ? A sedação odontológica infantil é segura?
 ! A sedação possui riscos, como qualquer intervenção clínica. A avaliação prévia, a qualificação profissional, os equipamentos apropriados e o monitoramento são fundamentais para reduzir esses riscos.
 ? Quem realiza a sedação na Family Tree?
-! O Dr. Bruno Klouczek, cirurgião-dentista com formação pela USP, treinamento em sedação odontológica e suporte básico e avançado de vida.
+! O Dr. Bruno Carrocini, cirurgião-dentista com formação pela USP, treinamento em sedação odontológica e suporte básico e avançado de vida.
 ? Meu filho ficará dormindo durante a sedação?
 ! Na sedação consciente inalatória com óxido nitroso, o paciente geralmente permanece acordado e responsivo, apresentando maior relaxamento.
 ? A sedação é a mesma coisa que anestesia geral?
@@ -2812,7 +2812,7 @@ marca: odonto
 fase: Para crianças em crescimento
 topo: proprio
 nome: Ortopedia funcional dos maxilares
-resumo: Acompanhamento do crescimento dos maxilares e das funções orais, com intervenções que buscam favorecer o equilíbrio da mordida durante a infância.
+resumo: Acompanhamento do crescimento dos maxilares (os ossos da boca) e das funções orais, com intervenções que buscam favorecer o equilíbrio da mordida durante a infância.
 title: Ortopedia Funcional dos Maxilares em São Paulo | Family Tree
 desc: Ortopedia Funcional dos Maxilares infantil em São Paulo. Avaliação do crescimento facial, desenvolvimento da mordida e aparelhos funcionais.
 h1: Ortopedia Funcional dos Maxilares
@@ -2823,6 +2823,7 @@ equipe: flavia-caires, juliana-camargo
 rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontopediatria/primeira-consulta
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo of- no CSS; reaproveita peças or-, pn-, lp- e fl-). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Termos técnicos vêm acompanhados de uma explicação simples entre parênteses, a pedido da clínica. -->
 <!-- Fotos: quando houver, troque a do topo por uma foto real de aparelho ortopédico funcional, de avaliação da mordida ou de criança em tratamento na Family Tree. -->
 <!-- 1. Topo -->
 <section class="heroi lp-heroi of-heroi">
@@ -2830,7 +2831,7 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 <div class="wrap heroi-in">
 <div class="heroi-tx">{{migas}}<span class="tag">Para crianças em crescimento</span>
 <h1>Ortopedia Funcional <span class="brilho">dos Maxilares</span></h1>
-<p class="lead">Acompanhamento do <strong>crescimento e desenvolvimento dos maxilares</strong>, com intervenções que buscam favorecer o equilíbrio da <strong>mordida, da mastigação e das funções orais</strong> durante a infância.</p>
+<p class="lead">Acompanhamento do <strong>crescimento e desenvolvimento dos maxilares</strong> (os ossos da boca: a maxila, em cima, e a mandíbula, embaixo), com intervenções que buscam favorecer o equilíbrio da <strong>mordida, da mastigação e das funções orais</strong> (respirar, mastigar, engolir e falar) durante a infância.</p>
 <div class="acoes">{{btn:Agendar avaliação}}<a class="liga" href="#sinais">Quando procurar?</a></div>
 </div>
 <div class="lp-foto of-foto">
@@ -2842,39 +2843,139 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 
 <!-- 2. Três destaques -->
 <section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls of-hls">
-<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4M19 4v3.5M19 4h-3.5"/></svg></span><div><strong>Crescimento e desenvolvimento</strong><span>Acompanhamento do crescimento dos maxilares e do desenvolvimento facial da criança.</span></div></li>
-<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><div><strong>Intervenção precoce</strong><span>Identificação de alterações da mordida e das funções orais ainda durante a fase de crescimento.</span></div></li>
-<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><strong>Aparelhos funcionais</strong><span>Dispositivos individualizados que utilizam estímulos funcionais para auxiliar no tratamento das alterações identificadas.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4M19 4v3.5M19 4h-3.5"/></svg></span><div><strong>Crescimento e desenvolvimento</strong><span>Acompanhamento do crescimento dos maxilares (ossos da boca) e do desenvolvimento facial da criança.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M8 10.5l2 2 3.5-4"/></svg></span><div><strong>Intervenção precoce</strong><span>Identificação de alterações da mordida (o encaixe entre os dentes) e das funções orais ainda durante a fase de crescimento.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><strong>Aparelhos funcionais</strong><span>Dispositivos individualizados que utilizam estímulos funcionais (os próprios movimentos da boca e do rosto) para auxiliar no tratamento das alterações identificadas.</span></div></li>
 </ul></div></section>
 
 <!-- 3. Quadro verde -->
 <section class="sec"><div class="wrap">
 <div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span><p class="sobre-k">A especialidade</p><h2>Mais do que dentes: o crescimento da face</h2></div>
-<div class="of-filo-tx"><p class="filo-tx">A Ortopedia Funcional dos Maxilares é uma <strong>especialidade odontológica</strong> que atua na <strong>prevenção e no tratamento</strong> de alterações relacionadas ao crescimento dos maxilares, à mordida e às funções orais. Na Family Tree, <strong>acompanhamos o desenvolvimento infantil</strong> para identificar quando uma intervenção pode ser necessária.</p>
+<div class="of-filo-tx"><p class="filo-tx">A Ortopedia Funcional dos Maxilares é uma <strong>especialidade odontológica</strong> que atua na <strong>prevenção e no tratamento</strong> de alterações relacionadas ao crescimento dos maxilares (os ossos da boca), à mordida (o encaixe entre os dentes de cima e os de baixo) e às funções orais (respirar, mastigar, engolir e falar). Na Family Tree, <strong>acompanhamos o desenvolvimento infantil</strong> para identificar quando uma intervenção pode ser necessária.</p>
 <p class="or-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span>Essa definição está alinhada ao escopo da especialidade reconhecida pelo <strong>Conselho Federal de Odontologia</strong>.</span></p></div></div>
 </div></section>
 
-<!-- 4. Quando procurar (sinais marcáveis, com envio pelo WhatsApp) -->
+<!-- 4. A importância de acompanhar o crescimento (maxilares de perfil, interativo) -->
+<section class="sec sec-neve of-cr-sec" id="crescimento"><div class="wrap of-cr">
+<div class="of-cr-tx">
+<div class="cab"><p class="sobre-k">O momento certo</p><h2>A importância de acompanhar o crescimento infantil</h2></div>
+<p class="or-qd-dest">O crescimento é uma oportunidade para intervir no momento certo.</p>
+<p>Durante a infância, <strong>os ossos da face e os maxilares ainda estão em desenvolvimento</strong>. O acompanhamento especializado permite identificar alterações precocemente (logo no início) e, quando indicado, utilizar recursos terapêuticos (tratamentos) que auxiliem no <strong>desenvolvimento da mordida</strong> e no <strong>equilíbrio das funções orais</strong>.</p>
+<ul class="of-fases" aria-label="Fases acompanhadas">
+<li><b>Dentição de leite</b><span>Só dentes de leite: a avaliação já pode acontecer</span></li>
+<li><b>Troca dos dentes</b><span>Os maxilares estão em pleno crescimento</span></li>
+<li><b>Adolescência</b><span>Continuidade com a ortodontia, quando necessário</span></li>
+</ul>
+</div>
+<figure class="of-perfil of-mord" data-perfil data-v="eq">
+<div class="of-pf-tabs" role="tablist" aria-label="Como os maxilares podem se encaixar">
+<button type="button" role="tab" id="pf-eq" aria-controls="pf-mtx" aria-selected="true" data-v="eq"><b>Em equilíbrio</b><small>encaixe esperado</small></button>
+<button type="button" role="tab" id="pf-ret" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="ret"><b>Mandíbula retraída</b><small>queixo para trás</small></button>
+<button type="button" role="tab" id="pf-pro" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="pro"><b>Mandíbula projetada</b><small>queixo para frente</small></button>
+<button type="button" role="tab" id="pf-abe" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="abe"><b>Mordida aberta</b><small>dentes da frente não se tocam</small></button>
+</div>
+<div class="of-pf-cena">
+<svg viewBox="70 0 310 290" role="img" aria-labelledby="ofm-t"><title id="ofm-t">Ilustração dos maxilares vistos de lado: maxila (osso de cima) e mandíbula (osso do queixo)</title><defs><linearGradient id="ofg-dente" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#f2f4f8"/><stop offset="1" stop-color="#dfe4ec"/></linearGradient><linearGradient id="ofg-raiz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f0e2"/><stop offset="1" stop-color="#ead8bb"/></linearGradient><linearGradient id="ofg-osso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcf6ec"/><stop offset="1" stop-color="#f1e1c6"/></linearGradient><linearGradient id="ofg-pele" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fdf3ec"/><stop offset="1" stop-color="#fadccc"/></linearGradient><linearGradient id="ofg-gen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b2c0"/><stop offset="1" stop-color="#e98ca2"/></linearGradient></defs>
+<path class="of-boca" d="M200 132H322V200H200Z"/>
+<g class="of-baixo">
+<path class="of-pele" d="M10 136H318C322 138 324 140 326 142C334 146 342 152 341 160C340 168 330 176 324 186C322 194 330 206 340 220C350 236 344 256 326 268C304 282 270 290 230 290H10Z"/>
+<path class="of-contorno" d="M326 142C334 146 342 152 341 160C340 168 330 176 324 186C322 194 330 206 340 220C350 236 344 256 326 268C304 282 270 290 230 290"/>
+<path class="of-labio" d="M318 142H326C336 146 342 152 341 160C340 168 333 174 326 178C322 166 320 154 318 142Z"/>
+<path class="of-osso" d="M100 74C96 60 116 54 122 66L128 120C132 160 140 182 152 190L292 188C308 190 318 204 318 222C318 244 302 258 280 260L150 262C118 262 98 244 96 220Z"/>
+<g class="of-raiz"><path d="M156 194C155 212 157 226 162 234C166 226 168 212 168 194Z"/><path d="M176 194C176 212 179 226 184 234C188 226 190 212 190 194Z"/><path d="M200 194C201 214 204 230 207 240C211 230 215 214 215 194Z"/><path d="M223 194C224 214 227 230 230 240C234 230 238 214 238 194Z"/><path d="M245 194C245 214 248 232 252 246C257 232 261 214 261 194Z"/><path d="M267 194C267 212 271 228 276 238C281 228 285 212 284 194Z"/></g>
+<path class="of-lingua" d="M200 186C214 170 248 160 278 164C292 166 304 170 312 176C304 184 290 186 270 186Z"/>
+<path class="of-gen" d="M150 188H286C292 188 294 194 290 200H152C148 200 146 196 146 192C146 190 148 188 150 188Z"/>
+<g class="of-coroa" transform="translate(0 -3)"><path d="M152 194H194C196 182 196 172 192 164C189 160 184 162 182 165C179 161 173 160 171 165C167 160 160 161 158 166C154 174 152 184 152 194Z"/><path d="M197 194H218C219 182 217 172 212 165C209 161 206 161 203 165C198 172 196 182 197 194Z"/><path d="M220 194H241C242 182 240 172 235 165C232 161 229 161 226 165C221 172 219 182 220 194Z"/><path d="M243 194H262C263 180 259 166 252 155C246 166 242 180 243 194Z"/><path d="M264 194C267 180 275 168 284 159C286 157 290 157 291 160C292 172 289 184 285 194Z"/></g>
+<path class="of-seta" d="M288 270l20 7M308 277l-8 2.5M308 277l-4-7"/></g>
+<g class="of-cima">
+<path class="of-pele" d="M70 0H300C304 20 320 40 340 56C350 64 350 74 340 78C334 80 330 84 332 90C338 100 344 112 343 122C342 132 334 138 326 142H70Z"/>
+<path class="of-contorno" d="M300 0C304 20 320 40 340 56C350 64 350 74 340 78C334 80 330 84 332 90C338 100 344 112 343 122C342 132 334 138 326 142"/>
+<path class="of-labio" d="M318 142H326C334 138 342 132 343 122C343 116 340 110 336 106C330 116 324 128 318 142Z"/>
+<path class="of-osso" d="M128 128C120 100 136 76 176 70C220 64 270 66 300 84C312 92 314 112 306 128Z"/>
+<g class="of-raiz"><path d="M150 126C149 110 152 96 157 88C161 96 163 110 163 126Z"/><path d="M169 126C169 110 172 96 177 88C181 96 183 110 183 126Z"/><path d="M193 126C194 106 197 92 200 84C204 92 208 106 208 126Z"/><path d="M217 126C218 106 221 92 224 84C228 92 232 106 232 126Z"/><path d="M240 124C240 100 244 80 248 70C252 80 256 100 256 124Z"/><path d="M268 124C262 106 258 90 258 76C266 84 278 102 290 122Z"/></g>
+<path class="of-gen" d="M148 118H292C298 118 300 124 296 130H150C146 130 144 126 144 124C144 120 146 118 148 118Z"/>
+<g class="of-coroa"><path d="M146 126H186C188 138 188 148 184 156C181 160 176 158 174 155C171 159 165 160 163 155C159 160 152 159 150 154C146 146 144 136 146 126Z"/><path d="M190 126H211C212 138 210 148 205 155C202 159 199 159 196 155C191 148 189 138 190 126Z"/><path d="M214 126H235C236 138 234 148 229 155C226 159 223 159 220 155C215 148 213 138 214 126Z"/><path d="M238 124H258C260 138 256 152 248 164C240 152 236 138 238 124Z"/><path class="atras" d="M258 124C260 138 270 152 281 164C284 167 288 166 288 162C288 148 284 134 278 122Z"/><path d="M266 124C268 138 280 156 293 170C296 173 300 172 301 168C300 152 297 136 290 122Z"/><path class="brilho" d="M286 132C290 142 294 152 296 162"/></g>
+<path class="of-seta" d="M262 30l26 9M288 39l-9 2.5M288 39l-5-7"/><g class="of-rot"><path d="M140 44C158 52 172 64 182 82"/><text x="86" y="24"><tspan class="of-rot-b">Maxila</tspan><tspan x="86" dy="14">(osso de cima)</tspan></text></g><text class="of-rot" x="126" y="281"><tspan class="of-rot-b">Mandíbula</tspan> (osso do queixo)</text></g>
+<g class="of-baixo of-frente"><g class="of-coroa" transform="translate(0 -3)"><path d="M264 194C267 180 275 168 284 159C286 157 290 157 291 160C292 172 289 184 285 194Z"/></g></g></svg>
+</div>
+<div class="of-pf-tx" id="pf-mtx" aria-live="polite">
+<p data-pf-tx="eq"><b>Maxilares em equilíbrio.</b> Os dentes de cima e os de baixo se encaixam bem, e o queixo acompanha o crescimento do rosto.</p>
+<p data-pf-tx="ret" hidden><b>Mandíbula retraída (queixo para trás).</b> O osso de baixo fica mais para trás em relação ao de cima, e os dentes da frente de cima parecem muito à frente.</p>
+<p data-pf-tx="pro" hidden><b>Mandíbula projetada (queixo para frente).</b> O osso de baixo fica mais à frente, e os dentes de baixo podem se encaixar na frente dos de cima.</p>
+<p data-pf-tx="abe" hidden><b>Mordida aberta (os dentes da frente não se tocam).</b> Mesmo com a boca fechada, sobra um espaço entre os dentes da frente. Pode estar relacionada a hábitos prolongados, como chupeta, e à posição da língua.</p>
+</div>
+<figcaption>Ilustração simplificada, vista de lado. A origem de cada alteração é investigada na avaliação.</figcaption>
+</figure>
+</div></section>
+
+<!-- 5. Como funcionam os aparelhos ortopédicos funcionais (perfil com aparelho, interativo) -->
+<section class="sec of-ap-sec" id="aparelhos"><div class="wrap of-cr of-cr-inv">
+<figure class="of-perfil of-func" data-perfil data-v="mus">
+<div class="of-pf-tabs of-pf-tabs3" role="tablist" aria-label="Estímulos utilizados pelo aparelho funcional">
+<button type="button" role="tab" id="pf-mus" aria-controls="pf-atx" aria-selected="true" data-v="mus"><b>Atividade muscular</b><small>força dos músculos</small></button>
+<button type="button" role="tab" id="pf-pos" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="pos"><b>Postura mandibular</b><small>posição do queixo</small></button>
+<button type="button" role="tab" id="pf-fun" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="fun"><b>Funções orais</b><small>respirar e engolir</small></button>
+</div>
+<div class="of-pf-cena">
+<svg viewBox="70 0 310 290" role="img" aria-labelledby="ofa-t"><title id="ofa-t">Ilustração de um aparelho ortopédico funcional na boca, vista de lado</title>
+<path class="of-boca" d="M200 132H322V200H200Z"/>
+<g class="of-baixo">
+<path class="of-pele" d="M10 136H318C322 138 324 140 326 142C334 146 342 152 341 160C340 168 330 176 324 186C322 194 330 206 340 220C350 236 344 256 326 268C304 282 270 290 230 290H10Z"/>
+<path class="of-contorno" d="M326 142C334 146 342 152 341 160C340 168 330 176 324 186C322 194 330 206 340 220C350 236 344 256 326 268C304 282 270 290 230 290"/>
+<path class="of-labio" d="M318 142H326C336 146 342 152 341 160C340 168 333 174 326 178C322 166 320 154 318 142Z"/>
+<path class="of-osso" d="M100 74C96 60 116 54 122 66L128 120C132 160 140 182 152 190L292 188C308 190 318 204 318 222C318 244 302 258 280 260L150 262C118 262 98 244 96 220Z"/>
+<g class="of-raiz"><path d="M156 194C155 212 157 226 162 234C166 226 168 212 168 194Z"/><path d="M176 194C176 212 179 226 184 234C188 226 190 212 190 194Z"/><path d="M200 194C201 214 204 230 207 240C211 230 215 214 215 194Z"/><path d="M223 194C224 214 227 230 230 240C234 230 238 214 238 194Z"/><path d="M245 194C245 214 248 232 252 246C257 232 261 214 261 194Z"/><path d="M267 194C267 212 271 228 276 238C281 228 285 212 284 194Z"/></g>
+<path class="of-lingua" d="M200 186C214 170 248 160 278 164C292 166 304 170 312 176C304 184 290 186 270 186Z"/>
+<path class="of-gen" d="M150 188H286C292 188 294 194 290 200H152C148 200 146 196 146 192C146 190 148 188 150 188Z"/>
+<g class="of-coroa" transform="translate(0 -3)"><path d="M152 194H194C196 182 196 172 192 164C189 160 184 162 182 165C179 161 173 160 171 165C167 160 160 161 158 166C154 174 152 184 152 194Z"/><path d="M197 194H218C219 182 217 172 212 165C209 161 206 161 203 165C198 172 196 182 197 194Z"/><path d="M220 194H241C242 182 240 172 235 165C232 161 229 161 226 165C221 172 219 182 220 194Z"/><path d="M243 194H262C263 180 259 166 252 155C246 166 242 180 243 194Z"/><path d="M264 194C267 180 275 168 284 159C286 157 290 157 291 160C292 172 289 184 285 194Z"/></g>
+</g>
+<g class="of-cima">
+<path class="of-pele" d="M70 0H300C304 20 320 40 340 56C350 64 350 74 340 78C334 80 330 84 332 90C338 100 344 112 343 122C342 132 334 138 326 142H70Z"/>
+<path class="of-contorno" d="M300 0C304 20 320 40 340 56C350 64 350 74 340 78C334 80 330 84 332 90C338 100 344 112 343 122C342 132 334 138 326 142"/>
+<path class="of-labio" d="M318 142H326C334 138 342 132 343 122C343 116 340 110 336 106C330 116 324 128 318 142Z"/>
+<path class="of-osso" d="M128 128C120 100 136 76 176 70C220 64 270 66 300 84C312 92 314 112 306 128Z"/>
+<g class="of-raiz"><path d="M150 126C149 110 152 96 157 88C161 96 163 110 163 126Z"/><path d="M169 126C169 110 172 96 177 88C181 96 183 110 183 126Z"/><path d="M193 126C194 106 197 92 200 84C204 92 208 106 208 126Z"/><path d="M217 126C218 106 221 92 224 84C228 92 232 106 232 126Z"/><path d="M240 124C240 100 244 80 248 70C252 80 256 100 256 124Z"/><path d="M268 124C262 106 258 90 258 76C266 84 278 102 290 122Z"/></g>
+<path class="of-gen" d="M148 118H292C298 118 300 124 296 130H150C146 130 144 126 144 124C144 120 146 118 148 118Z"/>
+<g class="of-coroa"><path d="M146 126H186C188 138 188 148 184 156C181 160 176 158 174 155C171 159 165 160 163 155C159 160 152 159 150 154C146 146 144 136 146 126Z"/><path d="M190 126H211C212 138 210 148 205 155C202 159 199 159 196 155C191 148 189 138 190 126Z"/><path d="M214 126H235C236 138 234 148 229 155C226 159 223 159 220 155C215 148 213 138 214 126Z"/><path d="M238 124H258C260 138 256 152 248 164C240 152 236 138 238 124Z"/><path class="atras" d="M258 124C260 138 270 152 281 164C284 167 288 166 288 162C288 148 284 134 278 122Z"/><path d="M266 124C268 138 280 156 293 170C296 173 300 172 301 168C300 152 297 136 290 122Z"/><path class="brilho" d="M286 132C290 142 294 152 296 162"/></g>
+</g>
+<g class="of-ap"><rect class="of-ap-acr" x="146" y="155" width="94" height="13" rx="5"/><path class="of-ap-fio" d="M226 142H233C237 142 237 133 241 133C245 133 245 142 249 142H294C299 142 301 148 299 153"/></g><g class="of-musc"><path d="M146 66C172 58 200 62 204 74L176 246C160 256 128 254 116 240Z"/><path class="of-musc-l" d="M160 74L132 236M176 70L148 244M192 72L164 248"/></g><g class="of-ar"><path d="M378 58C368 62 360 66 352 72"/><path d="M378 74C368 74 362 76 354 78"/></g><g class="of-sp"><path d="M332 250h28M352 242l8 8-8 8"/></g></svg>
+</div>
+<div class="of-pf-tx" id="pf-atx" aria-live="polite">
+<p data-pf-tx="mus"><b>Atividade muscular (a força dos músculos da boca e do rosto).</b> Os músculos da mastigação participam do desenvolvimento dos maxilares e são considerados no planejamento do aparelho.</p>
+<p data-pf-tx="pos" hidden><b>Postura mandibular (a posição do queixo).</b> Alguns aparelhos orientam a posição da mandíbula, buscando favorecer o encaixe entre os ossos de cima e de baixo durante o crescimento.</p>
+<p data-pf-tx="fun" hidden><b>Funções orais.</b> Respiração (de preferência pelo nariz), deglutição (o ato de engolir), mastigação e postura da língua (onde ela fica apoiada em repouso) também fazem parte da avaliação e do tratamento.</p>
+</div>
+<figcaption>Ilustração simplificada de um aparelho funcional. O modelo é definido para cada criança.</figcaption>
+</figure>
+<div class="of-cr-tx">
+<div class="cab"><p class="sobre-k">Aparelho ortopédico infantil</p><h2>Como funcionam os aparelhos ortopédicos funcionais?</h2></div>
+<p>Os aparelhos ortopédicos funcionais são <strong>dispositivos planejados de acordo com as características de cada paciente</strong>. Eles utilizam estímulos relacionados à <strong>atividade muscular</strong> (a força dos músculos da boca e do rosto), à <strong>postura mandibular</strong> (a posição do queixo) e às <strong>funções orais</strong> (respirar, mastigar e engolir), buscando favorecer o equilíbrio entre dentes, maxilares e musculatura.</p>
+<p class="of-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg><span>O <strong>tipo de aparelho</strong>, o <strong>tempo de utilização</strong> e a <strong>duração do tratamento</strong> são definidos após uma avaliação individualizada.</span></p>
+<div class="acoes">{{btn:Agendar avaliação}}</div>
+</div>
+</div></section>
+
+<!-- 6. Quando procurar (sinais marcáveis, com envio pelo WhatsApp) -->
 <section class="sec sec-neve of-si-sec" id="sinais"><div class="wrap">
 <div class="cab"><p class="sobre-k">Fique atento</p><h2>Quando procurar a Ortopedia Funcional dos Maxilares?</h2><p>Mordida cruzada infantil, queixo projetado, respiração pela boca... Toque no que você tem percebido no seu filho e envie a lista para a nossa equipe.</p></div>
 <div class="lp-sinais or-sinais of-sinais" data-sinais data-msg="Olá! Gostaria de agendar uma avaliação de ortopedia funcional dos maxilares para o meu filho." data-tx1="Você marcou {n}. Uma avaliação especializada ajuda a entender a origem e o momento de cuidar." data-tx3="Você marcou {n}. Quando vários sinais aparecem juntos, uma avaliação durante a fase de crescimento é especialmente recomendada.">
 <div class="lp-s-grupos">
 <div class="lp-s-g"><h3><span aria-hidden="true">01</span>Na mordida</h3><ul>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada (dentes de cima se encaixam por dentro dos de baixo)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta (os dentes da frente não se tocam)</span></button></li>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="5" height="8" rx="2"/><rect x="16" y="8" width="5" height="8" rx="2"/><path d="M10 12h4M11.5 10.5 10 12l1.5 1.5M12.5 10.5 14 12l-1.5 1.5"/></svg></i><span>Falta de espaço para os dentes permanentes</span></button></li>
 </ul></div>
 <div class="lp-s-g"><h3><span aria-hidden="true">02</span>No rosto e nos maxilares</h3><ul>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3c-2 3-2 6 0 8-1 2-1 4 1 5 0 2 2 4 6 4"/><path d="M15 17h5M18 15l2 2-2 2"/></svg></i><span>Queixo muito projetado para frente</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-2 3-2 6 0 8-1 2-1 4 1 5-1 2-3 4-5 4"/><path d="M8 17H3M5 15l-2 2 2 2"/></svg></i><span>Mandíbula aparentemente retraída</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4"/></svg></i><span>Alterações no crescimento dos maxilares</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3c-2 3-2 6 0 8-1 2-1 4 1 5 0 2 2 4 6 4"/><path d="M15 17h5M18 15l2 2-2 2"/></svg></i><span>Queixo muito projetado para frente (mandíbula projetada)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-2 3-2 6 0 8-1 2-1 4 1 5-1 2-3 4-5 4"/><path d="M8 17H3M5 15l-2 2 2 2"/></svg></i><span>Mandíbula aparentemente retraída (queixo para trás)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20v-5M12 20V9M17 20v-8"/><path d="M5 9l5-4 4 3 5-4"/></svg></i><span>Alterações no crescimento dos maxilares (ossos da boca)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial (um lado do rosto diferente do outro)</span></button></li>
 </ul></div>
 <div class="lp-s-g"><h3><span aria-hidden="true">03</span>Nas funções e nos hábitos</h3><ul>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldades na mastigação</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h7M4 13h9M4 17h6"/><ellipse cx="17" cy="13" rx="3.5" ry="2.5"/></svg></i><span>Respiração predominantemente pela boca</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span>Alterações no posicionamento da língua</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M12 13v3"/><rect x="8" y="16" width="8" height="4" rx="2"/></svg></i><span>Hábitos prolongados de chupeta ou sucção digital</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h7M4 13h9M4 17h6"/><ellipse cx="17" cy="13" rx="3.5" ry="2.5"/></svg></i><span>Respiração predominantemente pela boca (mais pela boca do que pelo nariz)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9.5c1.6 6.8 15.4 6.8 17 0"/><path d="M3.5 9.5h17"/><path d="M9.3 12.8c0 4.4 5.4 4.4 5.4 0"/></svg></i><span>Alterações no posicionamento da língua (fora do lugar em repouso ou ao engolir)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M12 13v3"/><rect x="8" y="16" width="8" height="4" rx="2"/></svg></i><span>Hábitos prolongados de chupeta ou sucção digital (chupar o dedo)</span></button></li>
 </ul></div>
 </div>
 <aside class="lp-res" aria-live="polite">
@@ -2886,105 +2987,12 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 </div>
 </div></section>
 
-<!-- 5. A importância de acompanhar o crescimento (perfil dos maxilares, interativo) -->
-<section class="sec of-cr-sec" id="crescimento"><div class="wrap of-cr">
-<div class="of-cr-tx">
-<div class="cab"><p class="sobre-k">O momento certo</p><h2>A importância de acompanhar o crescimento infantil</h2></div>
-<p class="or-qd-dest">O crescimento é uma oportunidade para intervir no momento certo.</p>
-<p>Durante a infância, <strong>os ossos da face e os maxilares ainda estão em desenvolvimento</strong>. O acompanhamento especializado permite identificar alterações precocemente e, quando indicado, utilizar recursos terapêuticos que auxiliem no <strong>desenvolvimento da mordida</strong> e no <strong>equilíbrio das funções orais</strong>.</p>
-<ul class="of-fases" aria-label="Fases acompanhadas">
-<li><b>Dentição de leite</b><span>A avaliação já pode acontecer</span></li>
-<li><b>Troca dos dentes</b><span>Maxilares em pleno crescimento</span></li>
-<li><b>Adolescência</b><span>Continuidade com a ortodontia, quando necessário</span></li>
-</ul>
-</div>
-<figure class="of-perfil of-mord" data-perfil data-v="eq">
-<div class="of-pf-tabs" role="tablist" aria-label="Relação entre os maxilares">
-<button type="button" role="tab" id="pf-eq" aria-controls="pf-mtx" aria-selected="true" data-v="eq">Em equilíbrio</button>
-<button type="button" role="tab" id="pf-ret" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="ret">Mandíbula retraída</button>
-<button type="button" role="tab" id="pf-pro" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="pro">Queixo projetado</button>
-<button type="button" role="tab" id="pf-abe" aria-controls="pf-mtx" aria-selected="false" tabindex="-1" data-v="abe">Mordida aberta</button>
-</div>
-<div class="of-pf-cena">
-<svg viewBox="28 10 334 236" role="img" aria-labelledby="ofm-t"><title id="ofm-t">Ilustração dos maxilares vistos de perfil</title>
-<defs><linearGradient id="ofm-o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeff2"/><stop offset="1" stop-color="#f2dce3"/></linearGradient></defs>
-<g class="of-baixo">
-<path class="of-mole" d="M308 136C320 148 316 162 304 170C300 180 320 192 318 210C314 230 290 240 262 240"/>
-<path class="of-osso" fill="url(#ofm-o)" d="M50 60C48 46 72 42 76 56L90 150C98 164 116 170 142 172H252C278 170 300 182 302 200C304 216 290 226 266 226H114C80 226 58 206 56 180Z"/>
-<path class="of-lingua" d="M112 164C140 140 206 128 244 142C258 148 258 160 246 164C200 172 150 172 112 168Z"/>
-<g class="of-dentes"><rect x="100" y="144" width="40" height="28" rx="8"/><rect x="148" y="144" width="24" height="26" rx="7"/><rect x="180" y="144" width="22" height="26" rx="7"/><path d="M212 172h18l-2-28c-1-5-13-5-14 0z"/><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
-<path class="of-seta" d="M168 206l36 8M204 214l-9 3M204 214l-6-7"/>
-</g>
-<g class="of-cima">
-<path class="of-mole" d="M296 18C314 38 336 54 334 66C332 78 314 76 308 82C316 94 320 106 312 120"/>
-<path class="of-osso" fill="url(#ofm-o)" d="M94 106C94 84 132 72 192 72C242 72 274 84 286 104L282 118H96Z"/>
-<g class="of-dentes"><rect x="100" y="114" width="40" height="30" rx="8"/><rect x="148" y="114" width="24" height="28" rx="7"/><rect x="180" y="114" width="22" height="28" rx="7"/><path d="M212 114h20l-2 30c-1 6-15 6-16 0z"/><path d="M254 114h20l14 34c2 6-6 9-10 5l-24-34z"/></g>
-<path class="of-seta" d="M180 90l36 8M216 98l-9 3M216 98l-6-7"/>
-</g>
-<g class="of-baixo of-frente"><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
-</svg>
-<span class="of-pf-rot" aria-hidden="true">maxilares em crescimento</span>
-</div>
-<div class="of-pf-tx" id="pf-mtx" aria-live="polite">
-<p data-pf-tx="eq"><b>Maxilares em equilíbrio.</b> Os dentes se encaixam e a mandíbula acompanha o crescimento do maxilar superior.</p>
-<p data-pf-tx="ret" hidden><b>Mandíbula aparentemente retraída.</b> O queixo fica mais para trás em relação ao maxilar superior.</p>
-<p data-pf-tx="pro" hidden><b>Queixo muito projetado.</b> A mandíbula se posiciona à frente, e os dentes de baixo podem ficar na frente dos de cima.</p>
-<p data-pf-tx="abe" hidden><b>Mordida aberta.</b> Os dentes da frente não se tocam ao fechar a boca. Pode estar relacionada a hábitos prolongados e à posição da língua.</p>
-</div>
-<figcaption>Ilustração simplificada. A origem de cada alteração é investigada na avaliação.</figcaption>
-</figure>
-</div></section>
-
-<!-- 6. Como funcionam os aparelhos ortopédicos funcionais (perfil com aparelho, interativo) -->
-<section class="sec sec-neve of-ap-sec" id="aparelhos"><div class="wrap of-cr of-cr-inv">
-<figure class="of-perfil of-func" data-perfil data-v="mus">
-<div class="of-pf-tabs" role="tablist" aria-label="Estímulos utilizados pelo aparelho funcional">
-<button type="button" role="tab" id="pf-mus" aria-controls="pf-atx" aria-selected="true" data-v="mus">Atividade muscular</button>
-<button type="button" role="tab" id="pf-pos" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="pos">Postura mandibular</button>
-<button type="button" role="tab" id="pf-fun" aria-controls="pf-atx" aria-selected="false" tabindex="-1" data-v="fun">Funções orais</button>
-</div>
-<div class="of-pf-cena">
-<svg viewBox="28 10 334 236" role="img" aria-labelledby="ofa-t"><title id="ofa-t">Ilustração dos maxilares vistos de perfil</title>
-<defs><linearGradient id="ofa-o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeff2"/><stop offset="1" stop-color="#f2dce3"/></linearGradient></defs>
-<g class="of-baixo">
-<path class="of-mole" d="M308 136C320 148 316 162 304 170C300 180 320 192 318 210C314 230 290 240 262 240"/>
-<path class="of-osso" fill="url(#ofa-o)" d="M50 60C48 46 72 42 76 56L90 150C98 164 116 170 142 172H252C278 170 300 182 302 200C304 216 290 226 266 226H114C80 226 58 206 56 180Z"/>
-<path class="of-lingua" d="M112 164C140 140 206 128 244 142C258 148 258 160 246 164C200 172 150 172 112 168Z"/>
-<g class="of-dentes"><rect x="100" y="144" width="40" height="28" rx="8"/><rect x="148" y="144" width="24" height="26" rx="7"/><rect x="180" y="144" width="22" height="26" rx="7"/><path d="M212 172h18l-2-28c-1-5-13-5-14 0z"/><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
-<path class="of-seta" d="M168 206l36 8M204 214l-9 3M204 214l-6-7"/>
-</g>
-<g class="of-ap"><path class="of-ap-acr" d="M98 118C130 112 200 110 232 118L236 176C200 182 130 182 100 176Z"/><path class="of-ap-fio" d="M226 132C246 126 280 126 296 138C298 148 292 156 284 158"/></g><g class="of-cima">
-<path class="of-mole" d="M296 18C314 38 336 54 334 66C332 78 314 76 308 82C316 94 320 106 312 120"/>
-<path class="of-osso" fill="url(#ofa-o)" d="M94 106C94 84 132 72 192 72C242 72 274 84 286 104L282 118H96Z"/>
-<g class="of-dentes"><rect x="100" y="114" width="40" height="30" rx="8"/><rect x="148" y="114" width="24" height="28" rx="7"/><rect x="180" y="114" width="22" height="28" rx="7"/><path d="M212 114h20l-2 30c-1 6-15 6-16 0z"/><path d="M254 114h20l14 34c2 6-6 9-10 5l-24-34z"/></g>
-<path class="of-seta" d="M180 90l36 8M216 98l-9 3M216 98l-6-7"/>
-</g>
-<g class="of-baixo of-frente"><path d="M246 172h16l8-30c1-5-7-7-9-3z"/></g>
-<g class="of-musc"><path d="M84 62C116 58 140 72 136 96L124 204C110 218 82 216 72 202L74 116C76 92 76 70 84 62Z"/><path class="of-musc-l" d="M92 78L84 196M108 76L98 204M122 84L112 206"/></g>
-<g class="of-ar"><path d="M356 58C346 58 338 60 332 64"/><path d="M356 70C346 70 338 70 332 70"/></g>
-<g class="of-sp"><path d="M318 200h30M340 192l8 8-8 8"/></g></svg>
-</div>
-<div class="of-pf-tx" id="pf-atx" aria-live="polite">
-<p data-pf-tx="mus"><b>Atividade muscular.</b> Os músculos da face e da mastigação participam do desenvolvimento dos maxilares e são considerados no planejamento do aparelho.</p>
-<p data-pf-tx="pos" hidden><b>Postura mandibular.</b> Alguns aparelhos orientam a posição da mandíbula, buscando favorecer a relação entre os maxilares durante o crescimento.</p>
-<p data-pf-tx="fun" hidden><b>Funções orais.</b> Respiração, deglutição, mastigação e postura da língua também fazem parte da avaliação e do tratamento.</p>
-</div>
-<figcaption>Ilustração simplificada de um aparelho funcional. O modelo é definido para cada criança.</figcaption>
-</figure>
-<div class="of-cr-tx">
-<div class="cab"><p class="sobre-k">Aparelho ortopédico infantil</p><h2>Como funcionam os aparelhos ortopédicos funcionais?</h2></div>
-<p>Os aparelhos ortopédicos funcionais são <strong>dispositivos planejados de acordo com as características de cada paciente</strong>. Eles utilizam estímulos relacionados à <strong>atividade muscular</strong>, à <strong>postura mandibular</strong> e às <strong>funções orais</strong>, buscando favorecer o equilíbrio entre dentes, maxilares e musculatura.</p>
-<p class="of-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg><span>O <strong>tipo de aparelho</strong>, o <strong>tempo de utilização</strong> e a <strong>duração do tratamento</strong> são definidos após uma avaliação individualizada.</span></p>
-<div class="acoes">{{btn:Agendar avaliação}}</div>
-</div>
-</div></section>
-
 <!-- 7. Ortodontia x Ortopedia (diagrama interativo) -->
 <section class="sec of-vn-sec"><div class="wrap">
 <div class="cab"><p class="sobre-k">Entenda a diferença</p><h2>Qual a diferença entre Ortodontia e Ortopedia Funcional dos Maxilares?</h2></div>
 <div class="of-vn" data-venn data-v="orto">
 <article class="of-vn-c of-vn-a"><span class="of-vn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><h3>Ortodontia</h3>
-<ul><li>Atua no alinhamento dos dentes, na correção da mordida e nas alterações dentofaciais.</li><li>Utiliza recursos como aparelhos fixos, removíveis e alinhadores transparentes.</li></ul>
+<ul><li>Atua no alinhamento dos dentes, na correção da mordida e nas alterações dentofaciais (dos dentes e do rosto).</li><li>Utiliza recursos como aparelhos fixos, removíveis e alinhadores transparentes.</li></ul>
 <p><a class="liga" href="{{r}}odontopediatria/ortodontia-infantil/">Conheça nossa ortodontia</a></p></article>
 <div class="of-vn-m">
 <svg viewBox="0 0 300 200" aria-hidden="true"><circle class="of-vn-o" cx="112" cy="100" r="80"/><circle class="of-vn-f" cx="188" cy="100" r="80"/><path class="of-vn-i" d="M150 29.6A80 80 0 0 1 150 170.4A80 80 0 0 1 150 29.6Z"/><text x="80" y="104" text-anchor="middle">Ortodontia</text><text x="222" y="98" text-anchor="middle">Ortopedia</text><text x="222" y="114" text-anchor="middle">funcional</text><text class="of-vn-t" x="150" y="105" text-anchor="middle">+</text></svg>
@@ -2994,13 +3002,13 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 <button type="button" role="tab" id="vn-orf" aria-controls="vn-tx" aria-selected="false" tabindex="-1" data-v="orf">Ortopedia</button>
 </div>
 <div class="of-vn-tx" id="vn-tx" aria-live="polite">
-<p data-vn-tx="orto">Foco no <strong>posicionamento dos dentes</strong> e na correção da mordida.</p>
+<p data-vn-tx="orto">Foco no <strong>posicionamento dos dentes</strong> (dentes tortos) e na correção da mordida.</p>
 <p data-vn-tx="comum" hidden>As duas especialidades possuem <strong>áreas de atuação em comum</strong> e podem se complementar durante o desenvolvimento infantil.</p>
-<p data-vn-tx="orf" hidden>Foco no <strong>crescimento dos maxilares</strong>, na musculatura e nas funções orais.</p>
+<p data-vn-tx="orf" hidden>Foco no <strong>crescimento dos maxilares</strong> (ossos da boca), nos músculos e nas funções orais.</p>
 </div>
 </div>
 <article class="of-vn-c of-vn-b"><span class="of-vn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><h3>Ortopedia Funcional dos Maxilares</h3>
-<ul><li>Enfatiza o crescimento dos maxilares, a atividade muscular e o equilíbrio das funções orais.</li><li>Utiliza recursos terapêuticos funcionais e aparelhos ortopédicos individualizados.</li></ul></article>
+<ul><li>Enfatiza o crescimento dos maxilares (ossos da boca), a atividade muscular (a força dos músculos) e o equilíbrio das funções orais (respirar, mastigar e engolir).</li><li>Utiliza recursos terapêuticos funcionais e aparelhos ortopédicos individualizados (feitos para cada criança).</li></ul></article>
 </div>
 </div></section>
 
@@ -3016,9 +3024,9 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 <li role="presentation"><button type="button" role="tab" id="pas5" aria-controls="pasp5" aria-selected="false" tabindex="-1"><b>5</b><span>Acompanhamento do desenvolvimento</span></button></li>
 </ol>
 <div class="fl-pas-ps">
-<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação especializada</h3><p>Análise da mordida, do crescimento facial, da dentição e das funções orais.</p></div></div>
-<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Diagnóstico e planejamento</h3><p>Identificação das alterações e definição da abordagem terapêutica mais adequada.</p></div></div>
-<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Confecção do aparelho</h3><p>Desenvolvimento de um aparelho individualizado, quando houver indicação.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação especializada</h3><p>Análise da mordida, do crescimento facial, da dentição (os dentes) e das funções orais (respirar, mastigar e engolir).</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17.5" rx="2.5"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Diagnóstico e planejamento</h3><p>Identificação das alterações e definição da abordagem terapêutica (o tipo de tratamento) mais adequada.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8c0 7 3 11 7 11s7-4 7-11"/><path d="M5 8c2-3 12-3 14 0"/><path d="M8 13c2 1.5 6 1.5 8 0"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Confecção do aparelho</h3><p>Desenvolvimento de um aparelho individualizado (feito sob medida para a criança), quando houver indicação.</p></div></div>
 <div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6 10v9.5h12V10"/><path d="M12 17.2s-2.5-1.4-2.5-3.1c0-1.3 1.6-1.7 2.5-.7.9-1 2.5-.6 2.5.7 0 1.7-2.5 3.1-2.5 3.1z"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 5</p><h3>Adaptação e orientações</h3><p>Acompanhamento da adaptação da criança e orientações sobre utilização, higiene e cuidados.</p></div></div>
 <div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Acompanhamento do desenvolvimento</h3><p>Consultas periódicas para avaliar a evolução do tratamento e realizar os ajustes necessários.</p></div></div>
 </div>
@@ -3032,7 +3040,7 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 <div class="wrap lp-rede">
 <div class="lp-rede-tx">
 <div class="cab"><p class="sobre-k">Atendimento multidisciplinar</p><h2>Um olhar que vai além dos dentes</h2></div>
-<p>O desenvolvimento facial está relacionado a diferentes funções, como <strong>respiração, mastigação, deglutição e postura da língua</strong>. Por isso, valorizamos a atuação integrada entre <strong>odontopediatras, ortodontistas, fonoaudiólogos e otorrinolaringologistas</strong>, quando necessário.</p>
+<p>O desenvolvimento facial está relacionado a diferentes funções, como <strong>respiração, mastigação, deglutição (o ato de engolir) e postura da língua</strong>. Por isso, valorizamos a atuação integrada entre <strong>odontopediatras, ortodontistas, fonoaudiólogos</strong> (que cuidam da fala, da respiração e da deglutição) <strong>e otorrinolaringologistas</strong> (médicos do nariz, do ouvido e da garganta), quando necessário.</p>
 <p class="lp-rede-obs">Seu filho já é acompanhado por fonoaudiólogo ou otorrinolaringologista? Traga os relatórios para a avaliação.</p>
 </div>
 <div class="lp-orb of-orb" aria-hidden="true">
@@ -3056,17 +3064,17 @@ rel: odontopediatria/ortodontia-infantil, prevencao-e-limpeza-infantil, odontope
 <section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/ortodontia-infantil,prevencao-e-limpeza-infantil,odontopediatria/primeira-consulta}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? O que é Ortopedia Funcional dos Maxilares?
-! É uma especialidade odontológica que atua na prevenção e no tratamento de alterações da mordida e das funções orais, considerando o crescimento dos maxilares e o equilíbrio muscular.
+! É uma especialidade odontológica que atua na prevenção e no tratamento de alterações da mordida e das funções orais (respirar, mastigar, engolir e falar), considerando o crescimento dos maxilares (os ossos da boca) e o equilíbrio muscular.
 ? Com que idade meu filho pode iniciar o tratamento?
-! Não existe uma idade única. A avaliação pode acontecer ainda durante a dentição de leite, e o momento da intervenção depende do desenvolvimento e das necessidades da criança.
+! Não existe uma idade única. A avaliação pode acontecer ainda durante a dentição de leite (quando a criança só tem dentes de leite), e o momento da intervenção depende do desenvolvimento e das necessidades da criança.
 ? Crianças com dentes de leite podem usar aparelhos ortopédicos?
 ! Sim. Em determinadas situações, o tratamento pode ser indicado antes do nascimento dos dentes permanentes.
 ? Qual a diferença entre aparelho ortodôntico e ortopédico funcional?
-! Os aparelhos ortodônticos atuam principalmente na movimentação dentária e na correção da mordida. Os ortopédicos funcionais utilizam estímulos relacionados à musculatura, à postura e às funções orais.
+! Os aparelhos ortodônticos atuam principalmente na movimentação dentária (mover os dentes) e na correção da mordida. Os ortopédicos funcionais utilizam estímulos relacionados à musculatura, à postura (posição do queixo) e às funções orais.
 ? Meu filho tem o queixo projetado para frente. O tratamento pode ajudar?
-! Dependendo da origem da alteração e da fase de crescimento, existem possibilidades terapêuticas. A avaliação especializada é fundamental para definir a abordagem adequada.
+! Dependendo da origem da alteração e da fase de crescimento, existem possibilidades terapêuticas (de tratamento). A avaliação especializada é fundamental para definir a abordagem adequada.
 ? Meu filho respira pela boca. Devo procurar uma avaliação?
-! Sim. A respiração bucal persistente merece investigação. Dependendo da causa, pode ser necessário acompanhamento com otorrinolaringologista, fonoaudiólogo e outros profissionais.
+! Sim. A respiração bucal (pela boca) persistente merece investigação. Dependendo da causa, pode ser necessário acompanhamento com otorrinolaringologista (médico do nariz, ouvido e garganta), fonoaudiólogo e outros profissionais.
 ? Quanto tempo dura o tratamento?
 ! A duração varia conforme a alteração identificada, a fase de crescimento, a resposta individual e a colaboração da criança.
 ? O aparelho ortopédico evita o uso de aparelho ortodôntico no futuro?
@@ -3098,7 +3106,7 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <div class="wrap heroi-in">
 <div class="heroi-tx">{{migas}}<span class="tag">Para crianças e adolescentes</span>
 <h1>Ortodontia infantil <span class="brilho">e adolescente</span></h1>
-<p class="lead">Acompanhamento especializado do <strong>desenvolvimento da dentição e da mordida</strong>, com tratamentos ortodônticos personalizados para cada fase do crescimento, unindo <strong>saúde, função e estética</strong>.</p>
+<p class="lead">Acompanhamento especializado do <strong>desenvolvimento da dentição e da mordida</strong> (como os dentes nascem e se encaixam), com tratamentos ortodônticos personalizados para cada fase do crescimento, unindo <strong>saúde, função e estética</strong>.</p>
 <div class="acoes">{{btn:Agendar avaliação ortodôntica}}<a class="liga" href="#quando">Quando levar meu filho?</a></div>
 </div>
 <div class="or-foto">
@@ -3112,14 +3120,14 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <!-- 2. Três destaques -->
 <section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls or-hls">
 <li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg></span><div><strong>O momento certo para tratar</strong><span>Acompanhamento do desenvolvimento dentário para identificar o momento adequado de iniciar o tratamento.</span></div></li>
-<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><strong>Tecnologia e planejamento digital</strong><span>Escaneamento intraoral e recursos digitais que auxiliam na avaliação e no planejamento ortodôntico.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><strong>Tecnologia e planejamento digital</strong><span>Escaneamento intraoral (imagens da boca em 3D) e recursos digitais que auxiliam na avaliação e no planejamento ortodôntico.</span></div></li>
 <li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><div><strong>Tratamento personalizado</strong><span>Aparelhos ortodônticos e alinhadores transparentes adequados às necessidades de cada paciente.</span></div></li>
 </ul></div></section>
 
 <!-- 3. Quadro verde + linha do cuidado (ortodontia como continuidade da odontopediatria) -->
 <section class="sec or-filo-sec"><div class="wrap">
 <div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><p class="sobre-k">A especialidade</p><h2>Muito além de dentes alinhados</h2></div>
-<p class="filo-tx">A ortodontia infantil e adolescente atua na <strong>prevenção, identificação e correção</strong> de alterações no posicionamento dos dentes e da mordida. Na Family Tree, <strong>acompanhamos cada fase do desenvolvimento</strong> para definir o momento e o tratamento mais adequados às necessidades de cada paciente.</p></div>
+<p class="filo-tx">A ortodontia infantil e adolescente atua na <strong>prevenção, identificação e correção</strong> de alterações no posicionamento dos dentes e da mordida (o encaixe entre os dentes de cima e os de baixo). Na Family Tree, <strong>acompanhamos cada fase do desenvolvimento</strong> para definir o momento e o tratamento mais adequados às necessidades de cada paciente.</p></div>
 <div class="or-cont">
 <div class="or-cont-tx"><h3>Uma continuidade natural da odontopediatria</h3><p>Acompanhamos a criança desde os primeiros dentes até a adolescência. A ortodontia faz parte desse caminho, na mesma clínica que já conhece a história do seu filho.</p></div>
 <ol class="or-linha pn-anima">
@@ -3139,14 +3147,14 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <div class="or-qd-tx">
 <div class="cab"><p class="sobre-k">O momento certo</p><h2>Quando levar meu filho ao ortodontista?</h2></div>
 <p class="or-qd-dest">Não é necessário esperar todos os dentes permanentes nascerem.</p>
-<p>A primeira avaliação ortodôntica é recomendada <strong>por volta dos 7 anos de idade</strong>, podendo acontecer antes quando são identificadas alterações no desenvolvimento da mordida ou no posicionamento dos dentes.</p>
+<p>A primeira avaliação ortodôntica é recomendada <strong>por volta dos 6 anos de idade</strong>, quando normalmente começa a troca dos primeiros dentes de leite, podendo acontecer antes quando são identificadas alterações no desenvolvimento da mordida ou no posicionamento dos dentes.</p>
 <p>O <strong>acompanhamento precoce</strong> permite identificar possíveis alterações e determinar o momento mais adequado para iniciar um tratamento, quando necessário.</p>
-<p class="or-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span>Essa orientação está alinhada às recomendações da <strong>Associação Brasileira de Ortodontia</strong>, divulgadas pelo <strong>Conselho Federal de Odontologia</strong>.</span></p>
+<p class="or-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><span>Essa orientação está alinhada às recomendações da <strong>Associação Brasileira de Ortodontia</strong>, divulgadas pelo <strong>Conselho Federal de Odontologia</strong>, de que a primeira avaliação aconteça cedo, ainda na infância.</span></p>
 </div>
 <div class="or-mito" data-mito>
 <button type="button" class="or-mito-in" aria-pressed="false" aria-describedby="or-mito-v">
 <span class="or-mito-f"><small>Mito ou verdade?</small><q>É preciso esperar todos os dentes de leite caírem para levar a criança ao ortodontista.</q><em>Toque para descobrir</em></span>
-<span class="or-mito-v" id="or-mito-v"><small>Mito</small><b>A primeira avaliação é recomendada por volta dos 7 anos.</b><span>Algumas alterações são mais simples de orientar enquanto a criança cresce.</span></span>
+<span class="or-mito-v" id="or-mito-v"><small>Mito</small><b>A primeira avaliação é recomendada por volta dos 6 anos, quando começa a troca dos dentes.</b><span>Algumas alterações são mais simples de orientar enquanto a criança cresce.</span></span>
 </button>
 </div>
 </div>
@@ -3178,16 +3186,16 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <figcaption class="or-id-leg"><span><i class="l" aria-hidden="true"></i>Dente de leite</span><span><i class="p" aria-hidden="true"></i>Dente permanente</span><span class="or-id-cont" aria-hidden="true"><b data-id-perm>0</b> permanentes · <b data-id-leite>0</b> de leite</span></figcaption>
 </figure>
 <div class="or-id-tx">
-<p class="or-id-anos" aria-hidden="true"><b data-id-n>7</b><span>anos</span></p>
+<p class="or-id-anos" aria-hidden="true"><b data-id-n>6</b><span>anos</span></p>
 <label class="or-vh" for="or-idade">Idade da criança</label>
-<div class="or-id-reg"><input type="range" id="or-idade" min="3" max="16" step="1" value="7" aria-valuetext="7 anos"><span class="or-id-sete" aria-hidden="true">7 anos</span></div>
+<div class="or-id-reg"><input type="range" id="or-idade" min="3" max="16" step="1" value="6" aria-valuetext="6 anos"><span class="or-id-sete" aria-hidden="true">6 anos</span></div>
 <div class="or-id-esc" aria-hidden="true"><span>3 anos</span><span>16 anos</span></div>
 <div class="or-id-fases" aria-live="polite">
-<div data-fase="3" hidden><p class="or-id-k">Dentição de leite</p><h4>Todos os dentes de leite já nasceram</h4><p>Alterações como mordida cruzada, mordida aberta e hábitos prolongados, como chupeta e sucção de dedo, já podem ser observadas.</p><p class="or-id-al">Se houver sinais, a avaliação pode acontecer antes dos 7 anos.</p></div>
-<div data-fase="6"><p class="or-id-k">Início da troca</p><h4>Chegam os primeiros dentes permanentes</h4><p>Nascem os primeiros molares permanentes e os dentes da frente começam a ser trocados. A mordida começa a ganhar a sua forma definitiva.</p><p class="or-id-al or-id-sel">Por volta dos 7 anos: momento recomendado para a primeira avaliação ortodôntica.</p></div>
-<div data-fase="8" hidden><p class="or-id-k">Dentição mista</p><h4>Dentes de leite e permanentes juntos</h4><p>Fase importante para acompanhar o espaço disponível e o desenvolvimento da mordida. Algumas alterações podem ser tratadas aproveitando o crescimento.</p><p class="or-id-al">Quando indicado, é a fase da ortodontia interceptativa e da ortopedia funcional.</p></div>
-<div data-fase="11" hidden><p class="or-id-k">Final da troca</p><h4>Caninos e pré-molares completam a troca</h4><p>Os últimos dentes de leite dão lugar aos permanentes e os segundos molares começam a nascer.</p><p class="or-id-al">Período frequente para iniciar aparelhos fixos ou alinhadores, conforme o caso.</p></div>
-<div data-fase="13" hidden><p class="or-id-k">Dentição permanente</p><h4>Os dentes permanentes estão presentes</h4><p>O tratamento corrige o alinhamento e a mordida, com aparelho fixo ou Invisalign®, quando indicados, respeitando a rotina do adolescente.</p><p class="or-id-al">A contenção ajuda a manter o resultado depois do tratamento.</p></div>
+<div data-fase="3" hidden><p class="or-id-k">Dentição de leite</p><h4>Todos os dentes de leite já nasceram</h4><p>Alterações como mordida cruzada, mordida aberta e hábitos prolongados, como chupeta e sucção de dedo, já podem ser observadas.</p><p class="or-id-al">Se houver sinais, a avaliação pode acontecer antes dos 6 anos.</p></div>
+<div data-fase="6"><p class="or-id-k">Início da troca</p><h4>Chegam os primeiros dentes permanentes</h4><p>Nascem os primeiros molares permanentes (dentes do fundo da boca, que nascem sem substituir nenhum dente de leite) e os dentes da frente começam a ser trocados. A mordida começa a ganhar a sua forma definitiva.</p><p class="or-id-al or-id-sel">Por volta dos 6 anos, com a troca dos primeiros dentes: momento recomendado para a primeira avaliação ortodôntica.</p></div>
+<div data-fase="8" hidden><p class="or-id-k">Dentição mista</p><h4>Dentes de leite e permanentes juntos na boca</h4><p>Fase importante para acompanhar o espaço disponível e o desenvolvimento da mordida. Algumas alterações podem ser tratadas aproveitando o crescimento.</p><p class="or-id-al">Quando indicado, é a fase da ortodontia interceptativa (tratamento precoce, feito enquanto a criança cresce) e da ortopedia funcional (que orienta o crescimento dos ossos da boca).</p></div>
+<div data-fase="11" hidden><p class="or-id-k">Final da troca</p><h4>Caninos e pré-molares completam a troca</h4><p>Os caninos (dentes pontudos) e os pré-molares (dentes do meio) substituem os últimos dentes de leite, e os segundos molares (dentes do fundo) começam a nascer.</p><p class="or-id-al">Período frequente para iniciar aparelhos fixos ou alinhadores, conforme o caso.</p></div>
+<div data-fase="13" hidden><p class="or-id-k">Dentição permanente</p><h4>Os dentes permanentes estão presentes</h4><p>O tratamento corrige o alinhamento e a mordida, com aparelho fixo ou Invisalign®, quando indicados, respeitando a rotina do adolescente.</p><p class="or-id-al">A contenção (aparelho que mantém os dentes no lugar) ajuda a preservar o resultado depois do tratamento.</p></div>
 </div>
 <p class="or-id-obs">As idades são aproximadas e variam de criança para criança.</p>
 </div>
@@ -3203,18 +3211,18 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <div class="lp-s-g"><h3><span aria-hidden="true">01</span>Nos dentes</h3><ul>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9l3 1.5L10 8l4 2 3-1.5 3 1"/><path d="M5 15h14"/><path d="M7 10.5V15M10 8v7M14 10v5M17 8.5V15"/></svg></i><span>Dentes tortos ou desalinhados</span></button></li>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="5" height="8" rx="2"/><rect x="16" y="8" width="5" height="8" rx="2"/><path d="M10 12h4M11.5 10.5 10 12l1.5 1.5M12.5 10.5 14 12l-1.5 1.5"/></svg></i><span>Falta de espaço para os dentes permanentes</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M7 7c0 4 1 7 3 7M17 7c0 4-1 7-3 7"/><path d="M10 17h4M12 14v6"/></svg></i><span>Dentes superiores muito projetados para frente</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M7 7c0 4 1 7 3 7M17 7c0 4-1 7-3 7"/><path d="M10 17h4M12 14v6"/></svg></i><span>Dentes superiores muito projetados para frente (dentes de cima muito à frente)</span></button></li>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="4" height="10" rx="1.8"/><rect x="10" y="7" width="4" height="10" rx="1.8"/><rect x="17" y="7" width="4" height="10" rx="1.8"/></svg></i><span>Espaços excessivos entre os dentes</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4c-1.8 0-3 1.4-3 3.4 0 2.5 1.1 3.6 1.5 6 .3 2.2.8 4.6 2 4.6 1.4 0 1.2-3.7 3-3.7s1.6 3.7 3 3.7c1.2 0 1.7-2.4 2-4.6.4-2.4 1.5-3.5 1.5-6C18 5.4 16.8 4 15 4c-1.6 0-2.2.8-3 .8S9.6 4 8 4z" stroke-dasharray="3 2.4"/><path d="M12 9v3M12 14v.1"/></svg></i><span>Perda precoce dos dentes de leite</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4c-1.8 0-3 1.4-3 3.4 0 2.5 1.1 3.6 1.5 6 .3 2.2.8 4.6 2 4.6 1.4 0 1.2-3.7 3-3.7s1.6 3.7 3 3.7c1.2 0 1.7-2.4 2-4.6.4-2.4 1.5-3.5 1.5-6C18 5.4 16.8 4 15 4c-1.6 0-2.2.8-3 .8S9.6 4 8 4z" stroke-dasharray="3 2.4"/><path d="M12 9v3M12 14v.1"/></svg></i><span>Perda precoce dos dentes de leite (antes da hora)</span></button></li>
 </ul></div>
 <div class="lp-s-g"><h3><span aria-hidden="true">02</span>Na mordida</h3><ul>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M12 4v3M12 17v3"/></svg></i><span>Alterações no desenvolvimento da mordida</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5c3 2 13 2 16 0"/><path d="M4 14.5c3-2 13-2 16 0"/><path d="M8 7l8 10M16 7 8 17"/></svg></i><span>Mordida cruzada (dentes de cima se encaixam por dentro dos de baixo)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c3 2.5 13 2.5 16 0"/><path d="M4 16c3-2.5 13-2.5 16 0"/><ellipse cx="12" cy="12" rx="3" ry="1.6"/></svg></i><span>Mordida aberta (os dentes da frente não se tocam)</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2.5-4 5.5-4 8 0s5.5 4 8 0"/><path d="M12 4v3M12 17v3"/></svg></i><span>Alterações no desenvolvimento da mordida (no encaixe dos dentes)</span></button></li>
 </ul></div>
 <div class="lp-s-g"><h3><span aria-hidden="true">03</span>Na função e no rosto</h3><ul>
 <li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M4 16h16"/></svg></i><span>Dificuldades na mastigação</span></button></li>
-<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial</span></button></li>
+<li><button type="button" class="lp-s" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3.4-7 8 0 5 3.5 10 7 10s7-5 7-10c0-4.6-3-8-7-8z"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="M8.5 10.5v.1M15.5 11.5v.1M9.5 16c1.3.6 3.6.9 5 0"/></svg></i><span>Assimetria facial (um lado do rosto diferente do outro)</span></button></li>
 </ul></div>
 </div>
 <aside class="lp-res" aria-live="polite">
@@ -3272,9 +3280,9 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 </svg>
 </div>
 <div class="or-ap-tx">
-<div data-ap-tx="fixo"><h3>Aparelhos fixos</h3><p>Tratamento ortodôntico para correção do alinhamento dos dentes e da mordida.</p><ul class="or-ap-tags"><li>Fixo nos dentes</li><li>Bráquetes metálicos ou estéticos</li><li>Ajustes nas consultas de manutenção</li></ul></div>
+<div data-ap-tx="fixo"><h3>Aparelhos fixos</h3><p>Tratamento ortodôntico para correção do alinhamento dos dentes e da mordida.</p><ul class="or-ap-tags"><li>Fixo nos dentes</li><li>Bráquetes (as pecinhas coladas nos dentes) metálicos ou estéticos</li><li>Ajustes nas consultas de manutenção</li></ul></div>
 <div data-ap-tx="mov" hidden><h3>Aparelhos removíveis</h3><p>Dispositivos indicados para determinadas alterações dentárias e necessidades durante o desenvolvimento infantil.</p><ul class="or-ap-tags"><li>Colocado e retirado pelo paciente</li><li>Indicado em fases específicas</li><li>Uso orientado pela ortodontista</li></ul></div>
-<div data-ap-tx="inv" hidden><h3>Invisalign®</h3><p>Alinhadores transparentes e removíveis, associados ao planejamento digital e indicados conforme as características de cada caso.</p><ul class="or-ap-tags"><li>Discreto</li><li>Retirado para comer e escovar</li><li>Planejamento com o iTero</li></ul><p><a class="liga" href="{{r}}invisalign/">Saiba mais sobre o Invisalign®</a></p></div>
+<div data-ap-tx="inv" hidden><h3>Invisalign®</h3><p>Alinhadores transparentes e removíveis (placas finas que o próprio paciente coloca e tira), associados ao planejamento digital e indicados conforme as características de cada caso.</p><ul class="or-ap-tags"><li>Discreto</li><li>Retirado para comer e escovar</li><li>Planejamento com o iTero</li></ul><p><a class="liga" href="{{r}}invisalign/">Saiba mais sobre o Invisalign®</a></p></div>
 </div>
 </div>
 </div>
@@ -3289,7 +3297,7 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <div class="wrap or-it">
 <div class="or-it-tx">
 <div class="cab"><p class="sobre-k">Tecnologia e planejamento digital</p><h2>Tecnologia para um planejamento mais preciso</h2></div>
-<p>Na Family Tree, utilizamos o <strong>scanner intraoral iTero</strong> para obter imagens digitais tridimensionais dos dentes e da mordida, auxiliando na <strong>avaliação</strong>, no <strong>planejamento ortodôntico</strong> e na <strong>apresentação das possibilidades de tratamento</strong>.</p>
+<p>Na Family Tree, utilizamos o <strong>scanner intraoral iTero</strong> (um aparelho que registra a boca por dentro, sem massa de moldagem) para obter imagens digitais tridimensionais (em 3D) dos dentes e da mordida, auxiliando na <strong>avaliação</strong>, no <strong>planejamento ortodôntico</strong> e na <strong>apresentação das possibilidades de tratamento</strong>.</p>
 <p class="or-it-frase">Uma experiência que une tecnologia, conforto e personalização.</p>
 <ul class="or-it-l">
 <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></i><span><b>Imagens em 3D</b>Registro digital dos dentes e da mordida</span></li>
@@ -3347,10 +3355,10 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 </ol>
 <div class="fl-pas-ps">
 <div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/><path d="M7.5 9.5c.6 2.6 5.4 2.6 6 0M10.5 10.6v2"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 5</p><h3>Avaliação ortodôntica</h3><p>Análise do posicionamento dos dentes, da mordida e do estágio de desenvolvimento.</p></div></div>
-<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Planejamento individualizado</h3><p>Escaneamento intraoral e exames complementares, quando indicados, para definição da conduta.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 15.5 8.5"/><rect x="14" y="3" width="7" height="7" rx="2" transform="rotate(45 17.5 6.5)"/><path d="M3 9h3M4.5 7.5v3M8 4h2M9 3v2"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 5</p><h3>Planejamento individualizado</h3><p>Escaneamento intraoral (imagens da boca em 3D) e exames complementares, como radiografias, quando indicados, para definição da conduta (o melhor caminho de tratamento).</p></div></div>
 <div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M4.5 12h15"/><rect x="7" y="10.5" width="2.4" height="3" rx=".6"/><rect x="10.8" y="10.5" width="2.4" height="3" rx=".6"/><rect x="14.6" y="10.5" width="2.4" height="3" rx=".6"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 5</p><h3>Escolha do aparelho</h3><p>Definição da alternativa de tratamento mais adequada às necessidades clínicas e à rotina do paciente.</p></div></div>
 <div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 5</p><h3>Acompanhamento e manutenção</h3><p>Consultas periódicas para acompanhar a evolução do tratamento e realizar os ajustes necessários.</p></div></div>
-<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Contenção ortodôntica</h3><p>Cuidados após o tratamento ativo para favorecer a estabilidade dos resultados alcançados.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 5</p><h3>Contenção ortodôntica</h3><p>Cuidados após o tratamento ativo, como o uso da contenção (aparelho que mantém os dentes no lugar), para favorecer a estabilidade dos resultados alcançados.</p></div></div>
 </div>
 <div class="fl-pas-nav"><button type="button" data-pas="-1" aria-label="Etapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="fl-pas-bar" aria-hidden="true"><i></i></span><button type="button" data-pas="1" aria-label="Próxima etapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
 </div>
@@ -3362,7 +3370,7 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <div class="or-vs">
 <article class="or-vs-c or-vs-a"><span class="or-vs-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path class="or-vs-dente" d="M17 10c-3.6 0-6 2.8-6 6.8 0 5 2.2 7.2 3 12 .6 4.4 1.6 9.2 4 9.2 2.8 0 2.4-7.4 6-7.4s3.2 7.4 6 7.4c2.4 0 3.4-4.8 4-9.2.8-4.8 3-7 3-12 0-4-2.4-6.8-6-6.8-3.2 0-4.4 1.6-7 1.6s-3.8-1.6-7-1.6z"/><path class="or-vs-seta" d="M4 24h6M7 21l-3 3 3 3M44 24h-6M41 21l3 3-3 3"/></svg></span><h3>Ortodontia</h3><p>Atua principalmente no <strong>alinhamento dos dentes</strong> e na <strong>correção da mordida</strong>.</p></article>
 <p class="or-vs-mais" aria-hidden="true"><b>+</b><span>Podem se complementar</span></p>
-<article class="or-vs-c or-vs-b"><span class="or-vs-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path class="or-vs-osso" d="M10 34c0-12 6-20 14-20s14 8 14 20"/><path class="or-vs-osso" d="M16 34c0-8 3.6-13 8-13s8 5 8 13"/><path class="or-vs-seta" d="M7 18l-3-3M4 15v4M4 15h4M41 18l3-3M44 15v4M44 15h-4M24 7V3M21 5l3-3 3 3"/></svg></span><h3>Ortopedia Funcional dos Maxilares</h3><p>Trabalha com o <strong>crescimento</strong>, o <strong>desenvolvimento dos maxilares</strong> e as <strong>funções orais</strong>.</p></article>
+<article class="or-vs-c or-vs-b"><span class="or-vs-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path class="or-vs-osso" d="M10 34c0-12 6-20 14-20s14 8 14 20"/><path class="or-vs-osso" d="M16 34c0-8 3.6-13 8-13s8 5 8 13"/><path class="or-vs-seta" d="M7 18l-3-3M4 15v4M4 15h4M41 18l3-3M44 15v4M44 15h-4M24 7V3M21 5l3-3 3 3"/></svg></span><h3>Ortopedia Funcional dos Maxilares</h3><p>Trabalha com o <strong>crescimento</strong>, o <strong>desenvolvimento dos maxilares</strong> (os ossos da boca) e as <strong>funções orais</strong> (respirar, mastigar e engolir).</p></article>
 </div>
 <p class="or-vs-tx">São abordagens que podem se complementar durante o desenvolvimento infantil. <a class="liga" href="{{r}}odontopediatria/ortopedia-funcional-dos-maxilares/">Conheça a Ortopedia Funcional dos Maxilares</a></p>
 </div></section>
@@ -3377,7 +3385,7 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 <section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:invisalign,odontopediatria/ortopedia-funcional-dos-maxilares,odontopediatria/estetica-dentaria-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Com que idade meu filho pode começar a usar aparelho?
-! A idade ideal depende do desenvolvimento dentário e das necessidades de cada criança. A primeira avaliação ortodôntica é recomendada por volta dos 7 anos, mas pode acontecer antes.
+! A idade ideal depende do desenvolvimento dentário e das necessidades de cada criança. A primeira avaliação ortodôntica é recomendada por volta dos 6 anos, quando normalmente começa a troca dos dentes, mas pode acontecer antes.
 ? Crianças com dentes de leite podem usar aparelho?
 ! Sim. Em determinadas situações, o tratamento pode ser indicado mesmo antes da troca completa dos dentes de leite.
 ? Toda criança precisa usar aparelho?
@@ -3391,9 +3399,9 @@ rel: invisalign, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediat
 ? Quem usa aparelho precisa fazer limpeza dentária?
 ! Sim. O acompanhamento preventivo é especialmente importante durante o tratamento ortodôntico para preservar a saúde dos dentes e gengivas.
 ? É necessário usar contenção após retirar o aparelho?
-! Geralmente, sim. A contenção auxilia na manutenção do posicionamento dos dentes após o tratamento.
+! Geralmente, sim. A contenção (aparelho fixo ou removível que mantém os dentes no lugar) auxilia na manutenção do posicionamento dos dentes após o tratamento.
 ? A Family Tree trabalha com escaneamento digital?
-! Sim. Utilizamos o scanner intraoral iTero como recurso auxiliar na avaliação e no planejamento dos tratamentos ortodônticos.
+! Sim. Utilizamos o scanner intraoral iTero, que registra os dentes em 3D sem massa de moldagem, como recurso auxiliar na avaliação e no planejamento dos tratamentos ortodônticos.
 
 === odontopediatria/estetica-dentaria-infantil
 tipo: servico

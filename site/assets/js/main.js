@@ -512,7 +512,7 @@
     const poe = () => {
       const a = +r.value; let per = 0, lei = 0;
       n.textContent = a; r.setAttribute('aria-valuetext', a + ' anos');
-      I.style.setProperty('--v', (a - r.min) / (r.max - r.min)); I.classList.toggle('sete', a === 7);
+      I.style.setProperty('--v', (a - r.min) / (r.max - r.min)); I.classList.toggle('sete', a === 6);
       ds.forEach(d => {
         const p = +d.dataset.p, l = d.dataset.l === '1', e = a >= p ? 'perm' : l ? 'leite' : 'aus';
         d.setAttribute('class', 'ot ' + e + (e === 'leite' && a === p - 1 ? ' mole' : ''));

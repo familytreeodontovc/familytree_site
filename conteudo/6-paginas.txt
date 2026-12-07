@@ -556,7 +556,7 @@ wa: Olá! Gostaria de agendar uma avaliação na Family Tree Studio.
 <div class='stv'><span class='stv-ic' aria-hidden='true'><svg viewBox='0 0 24 24'><path d="M8.5 3.5c-2.5 0-4 2-4 4.700 0 3.300 1.400 4.800 2 8.100.4 2.900 1 5.700 2.700 5.700 1.900 0 1.700-4.800 2.800-4.800s.9 4.800 2.800 4.800c1.700 0 2.300-2.800 2.700-5.700.6-3.300 2-4.800 2-8.100 0-2.700-1.500-4.700-4-4.700-2 0-2.600 1.100-3.500 1.100s-1.500-1.100-3.500-1.100z"/></svg></span><strong>Estética e reabilitações</strong><span>Resultados personalizados</span></div>
 </div>
 <p style="margin-top:36px">{{btn:Agende sua avaliação}}</p></div></section>
-<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Profissionais</h2></div><div class="equipe">{{equipe:vinicius-braz,cybele-goncalves,flavia-caires,juliana-camargo}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Profissionais</h2></div><div class="equipe">{{equipe:vinicius-braz,cybele-goncalves,bruno-carrocini,flavia-caires,juliana-camargo}}</div></div></section>
 <section class="sec"><div class="wrap">{{particular}}<div class="cab" style="margin-top:56px"><h2>Perguntas frequentes</h2></div>{{faq}}</div></section>
 ? Preciso ter filhos atendidos na clínica?
 ! Não. A Studio recebe qualquer paciente adulto.
