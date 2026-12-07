@@ -45,6 +45,27 @@ servicos: odontopediatria/atendimento-autismo-tea, odontopediatria/tratamento-de
 - Tratamento de canal (endodontia) de maior complexidade
 - Cirurgia oral menor
 
+=== equipe/bruno-klouczek
+tipo: prof
+nome: Dr. Bruno Klouczek
+crosp: 115985
+foto: equipe-bruno-klouczek.webp
+area: Sedação odontológica
+cat: sedacao odontopediatria tea
+resumo: Responsável pela sedação odontológica na Family Tree. Cirurgião-dentista e Mestre pela USP, com habilitações em diferentes modalidades de sedação e atualização em suporte básico e avançado de vida.
+servicos: odontopediatria/sedacao-odontologica, odontopediatria/atendimento-autismo-tea, odontopediatria/tratamento-de-canal-infantil
+---
+- Graduação em Odontologia pela Faculdade de Odontologia da USP (FOUSP), 2015
+- Especialização em Cirurgia Oral e Maxilofacial pela FFO-FOUSP, 2018
+- Mestrado em Ciências Odontológicas (Clínica Integrada) pela FOUSP, 2019
+- Especialização em Implantodontia pela ABO, 2022
+- Atualização em Cirurgia Periodontal e Peri-implantar pela ECO, 2023
+- Habilitação em Sedação Consciente Inalatória, 2020
+- Habilitação em Sedação Multimodal, 2024
+- Habilitação em Sedação Medicamentosa Endovenosa, 2024
+- Suporte Básico de Vida (BLS), 2024
+- Suporte Avançado de Vida, com atualizações em 2024, 2025 e 2026
+
 === equipe/amanda-coelho
 tipo: prof
 nome: Dra. Amanda Coelho

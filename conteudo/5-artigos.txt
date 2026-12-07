@@ -73,7 +73,7 @@ desc: Guia para famílias: o que contar à clínica, como preparar a criança co
 img: consulta-05.webp|Criança brinca de dentista com um boneco
 wa: Olá! Li o artigo sobre TEA e gostaria de conversar sobre o atendimento do meu filho.
 revisor: adriana-esteves
-rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil
+rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica
 ---
 > Para levar uma criança autista ao dentista, converse antes com a clínica sobre sensibilidades e comunicação, prepare a visita com apoios visuais e aceite um avanço gradual. A primeira consulta pode ser só para conhecer o lugar.
 
@@ -92,7 +92,7 @@ rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-d
 Entrar na sala, sentar ou deixar ver um dente já são avanços. Combine com o profissional qual será o próximo passo e repita em casa o que funcionou.
 
 ## Quando não dá para esperar
-Dor, inchaço, febre ou trauma precisam de avaliação rápida. Nesses casos, a equipe discute as opções de manejo e de [sedação](sedacao-infantil).
+Dor, inchaço, febre ou trauma precisam de avaliação rápida. Nesses casos, a equipe discute as opções de manejo e de [sedação](odontopediatria/sedacao-odontologica).
 
 === blog/meu-filho-nao-deixa-o-dentista-examinar
 tipo: artigo
@@ -104,7 +104,7 @@ desc: Entenda por que a criança recusa o exame, o que ajuda em casa, o que evit
 img: blog-consulta.webp|Criança em consulta odontológica
 wa: Olá! Li o artigo sobre medo de dentista e gostaria de agendar uma consulta de adaptação.
 revisor: amanda-coelho
-rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/primeira-consulta, sedacao-infantil
+rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/primeira-consulta, odontopediatria/sedacao-odontologica
 ---
 > Se a criança não deixa examinar e não há dor ou urgência, o melhor caminho costuma ser a adaptação: visitas curtas, com vínculo, previsibilidade e pequenas conquistas.
 
@@ -170,7 +170,7 @@ desc: Entenda quando o dente de leite precisa de canal, a diferença entre pulpo
 img: consulta-06.webp|Criança em atendimento odontológico
 wa: Olá! Li o artigo sobre canal em dente de leite e gostaria de agendar uma avaliação.
 revisor: fernanda-abreu
-rel: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries, sedacao-infantil
+rel: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries, odontopediatria/sedacao-odontologica
 ---
 > Sim, um dente de leite pode precisar de tratamento de canal quando a polpa está inflamada de forma irreversível ou infeccionada. Se não for possível mantê-lo com segurança, a extração é indicada.
 

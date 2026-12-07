@@ -516,7 +516,7 @@ rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/pre-natal-odontolog
 <p>Conte com acompanhamento especializado em um ambiente acolhedor, preparado para receber mães e bebês.</p>
 <p class="ca-fim-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Unidades <a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a> – São Paulo</span></p>
 <div class="acoes">{{btn:Agende sua consultoria}}</div>
-<p class="ca-fim-obs">Atendimento particular · Nota fiscal para reembolso</p>
+<p class="ca-fim-obs"><a href="{{r}}atendimento-particular/">Atendimento exclusivamente particular</a> · Nota fiscal para reembolso</p>
 </div></section>
 
 === odontopediatria/avaliacao-lingua-presa
@@ -1376,7 +1376,7 @@ rel: prevencao-e-limpeza-infantil, odontopediatria/tratamento-de-canal-infantil,
 <div class="cr-mj-links">
 <a class="cr-mj-l" href="{{r}}odontopediatria/adaptacao-e-medo-de-dentista/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Adaptação infantil</b><small>Para crianças com medo de dentista</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="cr-mj-l" href="{{r}}odontopediatria/atendimento-autismo-tea/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h6v5h5v6h-5v6H9v-6H4v-6h5z"/></svg></i><span><b>Atendimento de crianças com TEA</b><small>Estratégias individualizadas de adaptação</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="cr-mj-l" href="{{r}}sedacao-infantil/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação odontológica</b><small>Quando há indicação clínica</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="cr-mj-l" href="{{r}}odontopediatria/sedacao-odontologica/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação odontológica</b><small>Quando há indicação clínica</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 </div></section>
 
@@ -1418,7 +1418,7 @@ rel: prevencao-e-limpeza-infantil, odontopediatria/tratamento-de-canal-infantil,
 ? Toda cárie profunda precisa de canal?
 ! Não. Existem possibilidades de tratamento conservador, dependendo da extensão da lesão e das condições da polpa dentária.
 ? Meu filho tem várias cáries. É possível tratar com sedação?
-! Sim, em casos selecionados. A indicação da [sedação](sedacao-infantil) depende da avaliação clínica, da saúde e do comportamento da criança.
+! Sim, em casos selecionados. A indicação da [sedação](odontopediatria/sedacao-odontologica) depende da avaliação clínica, da saúde e do comportamento da criança.
 ? Meu filho tem cárie, mas não sente dor. Preciso tratar?
 ! A ausência de dor não significa ausência de doença. A avaliação precoce permite identificar a necessidade de tratamento antes que ocorram complicações.
 
@@ -1436,7 +1436,7 @@ lead: Cada criança tem seu próprio tempo. Na Family Tree, utilizamos técnicas
 img: consulta-11.webp|Odontopediatra brinca no chão com uma criança antes da consulta
 wa: Olá! Meu filho tem medo de dentista e gostaria de saber como funciona a adaptação.
 equipe: adriana-esteves, amanda-coelho, fernanda-abreu
-rel: odontopediatria/primeira-consulta, odontopediatria/atendimento-autismo-tea, sedacao-infantil
+rel: odontopediatria/primeira-consulta, odontopediatria/atendimento-autismo-tea, odontopediatria/sedacao-odontologica
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo ad- no CSS; reaproveita peças pn-, lp-, fl-, td-, cn- e cr-). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Uma das páginas mais importantes do posicionamento: a adaptação e o manejo comportamental fazem parte da essência da clínica, não são serviços complementares. Muitas famílias chegam depois de experiências frustrantes em outros consultórios. -->
@@ -1615,7 +1615,7 @@ rel: odontopediatria/primeira-consulta, odontopediatria/atendimento-autismo-tea,
 <p>Nesses casos, avaliamos individualmente outras possibilidades de atendimento, incluindo <strong>sessões adicionais de adaptação</strong> e recursos de <strong>sedação odontológica</strong>, quando clinicamente indicados.</p>
 </div>
 <div class="cr-mj-links ad-nc-links">
-<a class="cr-mj-l" href="{{r}}sedacao-infantil/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação odontológica infantil</b><small>Quando há indicação clínica</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="cr-mj-l" href="{{r}}odontopediatria/sedacao-odontologica/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação odontológica infantil</b><small>Quando há indicação clínica</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="cr-mj-l" href="{{r}}odontopediatria/atendimento-autismo-tea/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3.5h6v5h5v6h-5v6H9v-6H4v-6h5z"/></svg></i><span><b>Atendimento de crianças com TEA</b><small>Particularidades sensoriais e comportamentais</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="cr-mj-l" href="{{r}}odontopediatria/primeira-consulta/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2 2 4-4"/></svg></i><span><b>Primeira consulta odontopediátrica</b><small>Adaptação, avaliação e prevenção</small></span><svg class="cr-mj-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
@@ -1652,7 +1652,7 @@ rel: odontopediatria/primeira-consulta, odontopediatria/atendimento-autismo-tea,
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta,odontopediatria/atendimento-autismo-tea,sedacao-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/primeira-consulta,odontopediatria/atendimento-autismo-tea,odontopediatria/sedacao-odontologica}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Meu filho tem muito medo de dentista. Vocês podem ajudar?
 ! Sim. Nossa equipe utiliza técnicas de adaptação e manejo comportamental para trabalhar os receios da criança e construir uma relação de confiança.
@@ -1671,7 +1671,7 @@ rel: odontopediatria/primeira-consulta, odontopediatria/atendimento-autismo-tea,
 ? Vocês atendem crianças com autismo?
 ! Sim. Contamos com profissionais com experiência no [atendimento de crianças com TEA](odontopediatria/atendimento-autismo-tea), considerando suas particularidades sensoriais e comportamentais.
 ? Meu filho precisa de sedação porque tem medo de dentista?
-! Não necessariamente. A [sedação](sedacao-infantil) é uma possibilidade que depende da avaliação profissional, das necessidades clínicas e do comportamento da criança.
+! Não necessariamente. A [sedação](odontopediatria/sedacao-odontologica) é uma possibilidade que depende da avaliação profissional, das necessidades clínicas e do comportamento da criança.
 ? É possível realizar uma consulta apenas para adaptação?
 ! Dependendo das necessidades da criança e da urgência do tratamento, podem ser planejadas consultas específicas de adaptação.
 
@@ -1689,7 +1689,7 @@ lead: Odontopediatria com uma abordagem individualizada, que respeita as particu
 img: consulta-05.webp|Criança examina os dentes de um boneco com o espelhinho do dentista
 wa: Olá! Gostaria de saber como funciona o atendimento odontológico para crianças com autismo (TEA) na Family Tree.
 equipe: adriana-esteves, iasmim-barros
-rel: odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil, odontopediatria/primeira-consulta
+rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica, odontopediatria/primeira-consulta
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo au- no CSS; reaproveita peças pn-, lp-, fl-, td-, cn-, cr- e ad-). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Posicionamento: não basta dizer que atendemos crianças autistas. A página mostra COMO a equipe compreende as particularidades e personaliza o atendimento. Muitas famílias chegam depois de experiências difíceis, sem conseguir sequer uma avaliação. Objetivo: referência em odontopediatria inclusiva em São Paulo (Google e inteligências artificiais). -->
@@ -1841,7 +1841,7 @@ rel: odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil, odontopedia
 <li><a href="{{r}}odontopediatria/traumatismo-dentario/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M12.8 5.5l-2.3 4h3l-2.3 4"/></svg></i><span>Atendimento de traumatismos dentários</span></a></li>
 <li><a href="{{r}}odontopediatria/ortopedia-funcional-dos-maxilares/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M3.5 9h17"/><path d="M8 11.2v2.4M12 11.8v2.6M16 11.2v2.4"/></svg></i><span>Acompanhamento do desenvolvimento da mordida</span></a></li>
 <li><a href="{{r}}prevencao-e-limpeza-infantil/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l9-9"/><path d="M12 12l2-2 4 4-2 2z"/><path d="M14.5 9.5 17 7M16.5 11.5 19 9M18.5 13.5 21 11"/></svg></i><span>Orientações individualizadas de higiene bucal</span></a></li>
-<li><a href="{{r}}sedacao-infantil/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path d="M16 3.5v3M14.5 5h3M20 8.5v2M19 9.5h2"/></svg></i><span>Sedação odontológica, quando indicada</span></a></li>
+<li><a href="{{r}}odontopediatria/sedacao-odontologica/"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path d="M16 3.5v3M14.5 5h3M20 8.5v2M19 9.5h2"/></svg></i><span>Sedação odontológica, quando indicada</span></a></li>
 </ul>
 <p class="td-tab-nota au-tr-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A possibilidade de realizar cada procedimento depende da <strong>avaliação clínica</strong> e dos <strong>recursos necessários para um atendimento seguro</strong>.</span></p>
 </div></section>
@@ -1853,7 +1853,7 @@ rel: odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil, odontopedia
 <p>Em algumas situações, as técnicas de manejo comportamental podem não ser suficientes para a realização de determinados tratamentos.</p>
 <p>Na Family Tree, contamos com recursos de <strong>sedação odontológica</strong>, como o <strong>óxido nitroso</strong>, que podem auxiliar no atendimento de pacientes selecionados, mediante <strong>avaliação individualizada</strong> das condições de saúde e das necessidades da criança.</p>
 <p class="au-sed-nao"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16v.1"/></svg><span>O diagnóstico de TEA, <strong>por si só</strong>, não determina a necessidade de sedação.</span></p>
-<p><a class="liga" href="{{r}}sedacao-infantil/">Conheça nossa sedação odontológica infantil</a></p>
+<p><a class="liga" href="{{r}}odontopediatria/sedacao-odontologica/">Conheça nossa sedação odontológica infantil</a></p>
 </div>
 <ol class="au-deg pn-anima" aria-label="Níveis de apoio ao atendimento">
 <li><b aria-hidden="true">1</b><span><strong>Adaptação e manejo comportamental</strong><small>O ponto de partida de todo atendimento.</small></span></li>
@@ -1926,7 +1926,7 @@ rel: odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil, odontopedia
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/adaptacao-e-medo-de-dentista,sedacao-infantil,odontopediatria/primeira-consulta}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/adaptacao-e-medo-de-dentista,odontopediatria/sedacao-odontologica,odontopediatria/primeira-consulta}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? A Family Tree atende crianças com autismo (TEA)?
 ! Sim. Contamos com profissionais com experiência no atendimento odontológico de crianças autistas, utilizando estratégias individualizadas de adaptação e manejo comportamental.
@@ -1939,7 +1939,7 @@ rel: odontopediatria/adaptacao-e-medo-de-dentista, sedacao-infantil, odontopedia
 ? É possível realizar consultas apenas para adaptação?
 ! Dependendo das necessidades da criança, podem ser planejados encontros adicionais de adaptação e familiarização com o ambiente odontológico.
 ? Toda criança autista precisa de sedação para realizar tratamentos?
-! Não. Muitas crianças conseguem realizar atendimentos com estratégias de adaptação e manejo comportamental. A [sedação](sedacao-infantil) é avaliada individualmente, quando necessária.
+! Não. Muitas crianças conseguem realizar atendimentos com estratégias de adaptação e manejo comportamental. A [sedação](odontopediatria/sedacao-odontologica) é avaliada individualmente, quando necessária.
 ? Os pais podem acompanhar a consulta?
 ! A participação dos responsáveis é considerada no planejamento do atendimento, respeitando as necessidades e características de cada criança.
 ? Quanto tempo demora a adaptação de uma criança autista ao dentista?
@@ -1967,7 +1967,7 @@ lead: Tratamento endodôntico especializado em dentes de leite e permanentes, co
 img: consulta-06.webp|Odontopediatra acolhe criança durante o atendimento
 wa: Olá! Gostaria de agendar uma avaliação para tratamento de canal infantil.
 equipe: iasmim-barros, gil
-rel: odontopediatria/tratamento-de-caries, sedacao-infantil, odontopediatria/adaptacao-e-medo-de-dentista
+rel: odontopediatria/tratamento-de-caries, odontopediatria/sedacao-odontologica, odontopediatria/adaptacao-e-medo-de-dentista
 ---
 <!-- Página com layout próprio (topo: proprio, prefixo cn- no CSS; reaproveita peças pn-, lp-, fl- e td-). Perguntas frequentes no fim, no formato ? / ! -->
 <!-- Palavra-chave principal: tratamento de canal infantil. Secundárias: canal em dente de leite, endodontia infantil, pulpectomia infantil, canal em criança, fístula na gengiva infantil, tratamento de canal com sedação. -->
@@ -2120,7 +2120,7 @@ rel: odontopediatria/tratamento-de-caries, sedacao-infantil, odontopediatria/ada
 <p class="cn-sed-dest">Seu filho não conseguiu realizar o tratamento em outro consultório?</p>
 <p>Na Family Tree, utilizamos <strong>técnicas de manejo comportamental e adaptação</strong> para conduzir tratamentos odontológicos mais complexos.</p>
 <p>Em casos de <strong>medo intenso, ansiedade ou dificuldade de colaboração</strong>, contamos também com recursos de sedação odontológica, como o <strong>óxido nitroso</strong>, mediante avaliação individualizada.</p>
-<div class="acoes">{{btn:Agende uma avaliação}}<a class="liga" href="{{r}}sedacao-infantil/">Conheça nossa sedação odontológica infantil</a></div>
+<div class="acoes">{{btn:Agende uma avaliação}}<a class="liga" href="{{r}}odontopediatria/sedacao-odontologica/">Conheça nossa sedação odontológica infantil</a></div>
 <p class="cn-sed-mais">Veja também: <a href="{{r}}odontopediatria/adaptacao-e-medo-de-dentista/">criança com medo de dentista</a> e <a href="{{r}}odontopediatria/atendimento-autismo-tea/">atendimento de crianças com TEA</a>.</p>
 </div>
 <ol class="cn-cam pn-anima" aria-label="Recursos que usamos para o conforto da criança">
@@ -2233,7 +2233,7 @@ rel: odontopediatria/tratamento-de-caries, sedacao-infantil, odontopediatria/ada
 </div></section>
 
 <!-- Cuidados relacionados -->
-<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/tratamento-de-caries,sedacao-infantil,odontopediatria/adaptacao-e-medo-de-dentista}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+<section class="sec"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/tratamento-de-caries,odontopediatria/sedacao-odontologica,odontopediatria/adaptacao-e-medo-de-dentista}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
 
 ? Se o dente de leite vai cair, por que fazer tratamento de canal?
 ! Porque ele ainda tem funções importantes na mastigação, na fala e na manutenção do espaço para o dente permanente. Quando clinicamente indicado, o canal permite preservá-lo até o momento adequado da troca.
@@ -2246,7 +2246,7 @@ rel: odontopediatria/tratamento-de-caries, sedacao-infantil, odontopediatria/ada
 ? Quantas sessões são necessárias?
 ! Depende do caso, da extensão da infecção e da colaboração da criança. Algumas situações são resolvidas em uma sessão, outras em mais.
 ? Meu filho tem muito medo. É possível fazer o canal com sedação?
-! Sim, quando indicada. Utilizamos técnicas de adaptação e manejo e, em casos de medo intenso ou dificuldade de colaboração, podemos indicar a [sedação com óxido nitroso](sedacao-infantil), após avaliação individual.
+! Sim, quando indicada. Utilizamos técnicas de adaptação e manejo e, em casos de medo intenso ou dificuldade de colaboração, podemos indicar a [sedação com óxido nitroso](odontopediatria/sedacao-odontologica), após avaliação individual.
 ? A bolinha na gengiva sumiu. Ainda preciso levar meu filho ao dentista?
 ! Sim. O desaparecimento da bolinha não significa necessariamente que a infecção foi resolvida. A avaliação permite identificar a origem e definir o tratamento.
 ? O que acontece se a infecção no dente de leite não for tratada?
@@ -2254,49 +2254,325 @@ rel: odontopediatria/tratamento-de-caries, sedacao-infantil, odontopediatria/ada
 ? Vocês fazem canal em dentes permanentes de crianças e adolescentes?
 ! Sim. A endodontia em dentes permanentes de pacientes jovens é realizada pelo Dr. Gil, e o tratamento de canal em dentes de leite, pela Dra. Iasmim Barros.
 
-=== sedacao-infantil
+=== odontopediatria/sedacao-odontologica
 tipo: servico
 marca: odonto
 fase: Para crianças
-nome: Sedação odontológica
-resumo: Recursos de sedação que podem auxiliar no controle da ansiedade e na realização de tratamentos odontológicos, mediante avaliação individualizada.
-pontos: Sedação consciente|Com óxido nitroso, a criança permanece acordada e respirando sozinha.; Avaliação antes|Saúde geral, respiração e tipo de tratamento definem a indicação.; Monitoramento|A equipe acompanha a criança durante todo o procedimento.
-title: Sedação odontológica infantil em São Paulo
-desc: Sedação odontológica infantil com óxido nitroso em São Paulo: quando é indicada, como funciona, cuidados e alternativas. Family Tree Odontopediatria.
-h1: Sedação odontológica
-lead: Um apoio para determinados tratamentos, indicado depois de avaliar a criança e o procedimento.
-img: consultorio-safari.webp|Consultório infantil com tema de safári
-wa: Olá! Gostaria de informações sobre sedação odontológica infantil.
-equipe: fernanda-abreu, adriana-esteves
-rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/atendimento-autismo-tea, odontopediatria/tratamento-de-caries
+topo: proprio
+nome: Sedação odontológica infantil
+resumo: Sedação conduzida por um profissional dedicado, com avaliação prévia, planejamento individualizado e monitoramento, para mais conforto durante o tratamento.
+title: Sedação Odontológica Infantil em São Paulo | Family Tree
+desc: Sedação odontológica infantil com óxido nitroso em São Paulo. Atendimento individualizado com o Dr. Bruno Klouczek e equipe odontopediátrica.
+h1: Sedação odontológica infantil
+lead: Mais conforto e tranquilidade durante o tratamento odontológico, com um profissional dedicado à sedação e uma abordagem individualizada.
+img: sedacao-oxido-nitroso.webp|Dr. Bruno Klouczek acompanha uma paciente durante a sedação com óxido nitroso
+wa: Olá! Gostaria de saber como funciona a sedação odontológica infantil na Family Tree.
+equipe: bruno-klouczek, adriana-esteves
+rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/tratamento-de-canal-infantil
 ---
-> A sedação com óxido nitroso é uma técnica de sedação consciente: a criança respira uma mistura de óxido nitroso e oxigênio por uma máscara nasal, permanece acordada e responde aos comandos. O efeito costuma passar rapidamente depois que o gás é interrompido. A indicação depende de uma avaliação individual.
+<!-- Página com layout próprio (topo: proprio, prefixo sd- no CSS; reaproveita peças pn-, lp-, fl-, td-, cn- e au-). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Posicionamento: diferencial da Family Tree para crianças com medo intenso, ansiedade, dificuldade de colaboração, TEA ou tratamentos complexos. Quatro pilares: segurança, qualificação profissional, conforto e planejamento individualizado. Argumento de autoridade: formação do Dr. Bruno Klouczek (USP, mestrado, habilitações em sedação, suporte avançado de vida), trabalhando em conjunto com a odontopediatria. -->
+<!-- Palavra-chave principal: sedação odontológica infantil. Secundária: dentista infantil com sedação. Outras: sedação com óxido nitroso, sedação consciente infantil, dentista com gás do riso, tratamento de canal infantil com sedação, sedação odontológica para autistas. -->
+<!-- Fontes: American Academy of Pediatric Dentistry (AAPD), Use of Nitrous Oxide for Pediatric Dental Patients; AAP/AAPD, Guideline for Monitoring and Management of Pediatric Patients Before, During, and After Sedation. -->
+<!-- 1. Topo -->
+<section class="heroi lp-heroi sd-heroi">
+<div class="pn-bolhas" aria-hidden="true"><span style="--x:6%;--s:12px;--d:0s;--c:#c7a3d6"></span><span style="--x:22%;--s:9px;--d:-6s"></span><span style="--x:45%;--s:13px;--d:-10s;--c:#9fd3f2"></span><span style="--x:68%;--s:9px;--d:-3s;--c:#c7a3d6"></span><span style="--x:90%;--s:12px;--d:-12s;--c:#7ec7be"></span></div>
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<span class="tag">Para crianças e adolescentes</span>
+<h1>Sedação odontológica <span class="brilho">infantil</span></h1>
+<p class="lead">Mais <strong>conforto e tranquilidade</strong> durante o tratamento odontológico. Contamos com um <strong>profissional dedicado à sedação</strong>, com formação específica e uma abordagem individualizada que considera a saúde e as necessidades de cada paciente.</p>
+<div class="acoes">{{btn:Converse com nossa equipe}}<a class="liga" href="#oxido-nitroso">O que é a sedação com óxido nitroso?</a></div>
+<p class="td-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a><span aria-hidden="true">•</span><a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a></p>
+</div>
+<div class="lp-foto sd-foto">
+<div class="sd-foto-m"><img src="{{r}}assets/img/sedacao-oxido-nitroso.webp" alt="Dr. Bruno Klouczek acompanha uma paciente durante a sedação com óxido nitroso, com máscara nasal, no consultório da Family Tree" fetchpriority="high"></div>
+<p class="pn-chip c1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i><span><b>Sedação consciente</b><small>Com óxido nitroso</small></span></p>
+<p class="pn-chip c2 sd-chip-dr"><i aria-hidden="true"><img src="{{r}}assets/img/equipe-bruno-klouczek.webp" alt=""></i><span><b>Dr. Bruno Klouczek</b><small>Mestre pela USP</small></span></p>
+</div>
+</div></section>
 
-A sedação não substitui a adaptação. Ela é um recurso a mais, que pode reduzir a ansiedade e tornar possível um tratamento necessário com mais conforto. Antes de indicá-la, avaliamos se a criança se beneficiaria e se há alguma contraindicação.
+<!-- 2. Três destaques -->
+<section class="pontos-sec"><div class="wrap"><ul class="hls pn-hls sd-hls">
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></span><div><strong>Profissional qualificado</strong><span>Sedação conduzida pelo Dr. Bruno Klouczek, com formação pela USP e treinamento específico em diferentes técnicas de sedação.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M7.5 12.5h2l1.3-2.5 2 4.5 1.3-2h2.4"/></svg></span><div><strong>Segurança e monitoramento</strong><span>Avaliação prévia, planejamento individualizado e monitoramento adequado à técnica de sedação utilizada.</span></div></li>
+<li><span class="hl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></span><div><strong>Conforto durante o tratamento</strong><span>Controle da ansiedade e redução do desconforto, favorecendo a realização dos procedimentos odontológicos.</span></div></li>
+</ul></div></section>
 
-## Quando pode ser indicada
-- Ansiedade que dificulta um tratamento necessário.
-- Procedimentos mais longos.
-- Crianças com necessidades específicas, conforme avaliação.
-- Reflexo de vômito acentuado.
+<!-- 3. Quadro verde com os quatro pilares da página -->
+<section class="sec sd-filo-sec"><div class="wrap">
+<div class="filo"><div class="cab"><span class="hl-ic filo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></span><p class="sobre-k">Um recurso a serviço do cuidado</p><h2>Sedação com indicação individualizada</h2></div>
+<p class="filo-tx">A sedação odontológica é um recurso que auxilia no <strong>controle do medo, da ansiedade e do desconforto</strong> durante os tratamentos. Na Family Tree, sua indicação é individualizada e conduzida pelo <strong>Dr. Bruno Klouczek</strong>, em conjunto com a <strong>equipe odontopediátrica</strong>, considerando sempre as condições de saúde e as necessidades de cada paciente.</p></div>
+<ul class="sd-pil pn-anima" aria-label="Os quatro pilares da nossa sedação">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></i>Segurança</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></i>Qualificação profissional</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i>Conforto</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg></i>Planejamento individualizado</li>
+</ul>
+</div></section>
 
-## O que avaliamos antes
-Saúde geral, medicamentos, alergias, respiração nasal, comportamento, idade e tipo de tratamento. Obstrução nasal, algumas doenças respiratórias e outras condições podem contraindicar a técnica. Quando necessário, pedimos o parecer do pediatra.
+<!-- 4. Quando a sedação pode ser indicada -->
+<section class="sec sec-neve sd-ind-sec" id="indicacoes"><div class="wrap">
+<div class="sd-ind-top">
+<div class="cab"><p class="sobre-k">Indicações</p><h2>Quando a sedação odontológica pode ser indicada?</h2></div>
+<p>A sedação pode ajudar crianças que enfrentam <strong>dificuldades emocionais ou comportamentais</strong> durante o atendimento e também situações em que o <strong>tratamento é mais longo ou complexo</strong>.</p>
+</div>
+<div class="sd-ind">
+<div class="sd-ind-g"><h3><span aria-hidden="true">01</span>Medo, ansiedade e colaboração</h3><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 16.2c1.8-1.6 5.2-1.6 7 0M9 10v.1M15 10v.1"/></svg></i>Crianças com medo intenso de dentista</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h3.5l2-5 3 10 3-8 1.5 3H21"/></svg></i>Ansiedade durante o atendimento odontológico</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3.5 4v4h4"/><path d="M12 8v4l3 2"/></svg></i>Experiências odontológicas anteriores traumáticas</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V11M10 10V5a1.5 1.5 0 0 1 3 0v5M13 10V6a1.5 1.5 0 0 1 3 0v6"/><path d="M16 11a1.5 1.5 0 0 1 3 0v3a7 7 0 0 1-7 7c-3 0-4.6-1.5-6-4l-1.8-3.2a1.5 1.5 0 0 1 2.6-1.5L7 13.5"/></svg></i>Dificuldade de colaboração durante os procedimentos</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8.5a3.5 3.5 0 1 0 0 7c2.3 0 3.4-1.7 5-3.5s2.7-3.5 5-3.5a3.5 3.5 0 1 1 0 7c-2.3 0-3.4-1.7-5-3.5S9.3 8.5 7 8.5z"/></svg></i><a href="{{r}}odontopediatria/atendimento-autismo-tea/">Crianças com TEA e necessidades específicas</a></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></i><a href="{{r}}odontopediatria/adaptacao-e-medo-de-dentista/">Dificuldades que persistem mesmo após estratégias de adaptação</a></li>
+</ul></div>
+<div class="sd-ind-g"><h3><span aria-hidden="true">02</span>Tratamentos mais complexos</h3><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M12 14h2M16 14h.1M8 17h2"/></svg></i>Necessidade de tratamentos odontológicos extensos</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/><path d="M10.2 9v6.5M13.8 9v6.5"/></svg></i><a href="{{r}}odontopediatria/tratamento-de-canal-infantil/">Tratamentos de canal infantil</a></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7 14.5 7 17 0"/><path d="M3.5 9h17"/><path d="M8 11.2v2.4M12 11.8v2.6M16 11.2v2.4"/></svg></i><a href="{{r}}odontopediatria/tratamento-de-caries/">Múltiplas restaurações dentárias</a></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.5 10c-1.6 0-2.5 1.2-2.5 2.9 0 2 .9 2.9 1.3 4.9.3 1.8.7 3.7 1.8 3.7 1.2 0 1-3.1 2.9-3.1s1.7 3.1 2.9 3.1c1.1 0 1.5-1.9 1.8-3.7.4-2 1.3-2.9 1.3-4.9 0-1.7-.9-2.9-2.5-2.9-1.4 0-1.9.7-3.5.7S9.9 10 8.5 10z"/><path d="M12 7.5V2.5M9.8 4.6 12 2.4l2.2 2.2"/></svg></i>Procedimentos cirúrgicos</li>
+</ul>
+<div class="sd-ind-cta"><p>Quer saber se a sedação pode ajudar seu filho?</p>{{btn:Converse com nossa equipe}}</div>
+</div>
+</div>
+<p class="td-tab-nota sd-ind-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A indicação depende de <strong>avaliação individualizada</strong>. Nenhuma dessas condições determina, isoladamente, a necessidade de sedação.</span></p>
+</div></section>
 
-## Como é no dia
-1. **Orientações prévias.** Informamos alimentação e cuidados por escrito.
-2. **Máscara nasal.** A criança a conhece antes, com calma e de forma lúdica.
-3. **Monitoramento.** A equipe acompanha os sinais durante o procedimento.
-4. **Recuperação.** Oxigênio ao final e observação até a liberação.
+<!-- 5. O que é a sedação consciente com óxido nitroso (seção de grande destaque: muitos pais não conhecem essa possibilidade) -->
+<section class="sec sd-on-sec" id="oxido-nitroso">
+<div class="pn-estrelas" aria-hidden="true"><span style="--x:5%;--y:14%;--d:0s"></span><span style="--x:18%;--y:86%;--d:-1.4s"></span><span style="--x:40%;--y:8%;--d:-2.2s"></span><span style="--x:63%;--y:92%;--d:-.7s"></span><span style="--x:84%;--y:10%;--d:-1.9s"></span><span style="--x:96%;--y:72%;--d:-2.5s"></span></div>
+<div class="wrap">
+<div class="sd-on">
+<div class="sd-on-tx">
+<div class="cab"><p class="sobre-k">Uma experiência odontológica mais tranquila</p><h2>O que é a sedação consciente com óxido nitroso?</h2></div>
+<p>A sedação consciente inalatória utiliza uma <strong>mistura de oxigênio e óxido nitroso</strong>, administrada por meio de uma <strong>máscara nasal</strong>, para auxiliar no relaxamento e na redução da ansiedade durante o atendimento odontológico.</p>
+<p>Durante a sedação consciente, o paciente <strong>permanece acordado</strong>, respirando espontaneamente e mantendo a capacidade de responder aos estímulos, conforme o nível de sedação planejado.</p>
+<ul class="sd-on-est" aria-label="Durante a sedação consciente, a criança">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>Permanece acordada</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg>Respira sozinha</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10H10l-4 3.5v-3.5H4z"/><path d="M8 10.5h.1M12 10.5h.1M16 10.5h.1"/></svg>Responde e se comunica</li>
+</ul>
+</div>
+<figure class="sd-gas pn-anima" aria-hidden="true">
+<svg viewBox="0 0 400 340">
+<defs><radialGradient id="sd-gas-g"><stop offset="0" stop-color="#c7a3d6" stop-opacity=".55"/><stop offset=".7" stop-color="#7ec7be" stop-opacity=".18"/><stop offset="1" stop-color="#7ec7be" stop-opacity="0"/></radialGradient></defs>
+<circle class="sd-resp" cx="200" cy="170" r="150" fill="url(#sd-gas-g)"/>
+<circle class="sd-anel a1" cx="200" cy="170" r="96"/>
+<circle class="sd-anel a2" cx="200" cy="170" r="122"/>
+<g class="sd-masc"><path class="sd-tubo" d="M150 206C110 218 90 258 66 310M250 206c40 12 60 52 84 104"/><path class="sd-masc-c" d="M156 172c0-38 19-68 44-68s44 30 44 68l12 30c-36 19-76 19-112 0z"/><path class="sd-masc-v" d="M180 150h40M175 170h50"/></g>
+<g class="sd-b" style="--x:-96px;--d:0s"><circle r="25"/><text y="5">O₂</text></g>
+<g class="sd-b b2" style="--x:84px;--d:-1.6s"><circle r="29"/><text y="5">N₂O</text></g>
+<g class="sd-b" style="--x:-40px;--d:-3.2s"><circle r="21"/><text y="5">O₂</text></g>
+<g class="sd-b b2" style="--x:120px;--d:-4.4s"><circle r="24"/><text y="5">N₂O</text></g>
+<g class="sd-b" style="--x:40px;--d:-5.6s"><circle r="22"/><text y="5">O₂</text></g>
+</svg>
+<figcaption><span class="sd-in">Inspira…</span><span class="sd-ex">Expira…</span></figcaption>
+</figure>
+</div>
+<ul class="sd-car pn-anima">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 10c0-3 1.8-5.5 4-5.5s4 2.5 4 5.5l1.5 5c-3.5 2-7.5 2-11 0z"/><path d="M6.5 15c-2 .5-3 2-3 4.5M17.5 15c2 .5 3 2 3 4.5"/></svg></i><span><b>Administração por inalação</b><small>Por uma máscara nasal, sem agulhas.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i><span><b>Redução da ansiedade</b><small>Mais relaxamento durante o atendimento.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H10l-4 3.5v-3.5H4z"/><path d="M8 10.5h.1M12 10.5h.1M16 10.5h.1"/></svg></i><span><b>Manutenção da comunicação</b><small>A criança continua respondendo à equipe.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M10 3h4"/></svg></i><span><b>Início e recuperação geralmente rápidos</b><small>O efeito passa logo após a interrupção do gás.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></i><span><b>Administração ajustável</b><small>A concentração é ajustada ao longo do atendimento.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.5"/><path d="M6 11h3l1.5-3 3 6 1.5-3h3"/><path d="M9 20.5h6"/></svg></i><span><b>Acompanhamento profissional</b><small>Do início ao fim, pelo profissional responsável.</small></span></li>
+</ul>
+<p class="sd-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg><span>O óxido nitroso é reconhecido pela <strong>Academia Americana de Odontopediatria (AAPD)</strong> como um recurso para redução da ansiedade e auxílio no atendimento odontológico infantil.</span></p>
+</div></section>
 
-? Óxido nitroso é anestesia geral?
-! Não. A criança fica consciente e respirando sozinha. A anestesia local pode continuar sendo necessária para controlar a dor.
-? A sedação garante que a criança vai colaborar?
-! Não. Ela ajuda a reduzir a ansiedade, mas depende de a criança aceitar a máscara e respirar pelo nariz.
-? Toda criança com medo precisa de sedação?
-! Não. A maior parte se beneficia primeiro da [adaptação](odontopediatria/adaptacao-e-medo-de-dentista). A sedação entra quando há indicação clínica.
-? A criança pode voltar para a escola no mesmo dia?
-! Em geral, o efeito passa rapidamente. As orientações para o restante do dia são dadas conforme o procedimento realizado.
+<!-- 6. Modalidades de sedação odontológica -->
+<!-- As quatro modalidades foram confirmadas pela clínica em 07/12/2026 como oferecidas na Family Tree (técnica definida após avaliação). -->
+<section class="sec sd-mod-sec" id="modalidades"><div class="wrap">
+<div class="sd-ind-top">
+<div class="cab"><p class="sobre-k">Técnicas</p><h2>Modalidades de sedação odontológica</h2></div>
+<p>Existem diferentes técnicas de sedação, cada uma com <strong>indicações, requisitos e cuidados específicos</strong>. A modalidade mais adequada deve ser definida <strong>após avaliação profissional</strong>.</p>
+</div>
+<ul class="sd-mod pn-anima">
+<li class="sd-mod-on"><span class="sd-mod-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 10c0-3 1.8-5.5 4-5.5s4 2.5 4 5.5l1.5 5c-3.5 2-7.5 2-11 0z"/><path d="M6.5 15c-2 .5-3 2-3 4.5M17.5 15c2 .5 3 2 3 4.5"/></svg></span><p class="sd-mod-selo">Oferecida na Family Tree</p><h3>Sedação consciente inalatória</h3><p>Utilização de oxigênio e óxido nitroso por meio de uma máscara nasal.</p></li>
+<li><span class="sd-mod-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.6 8.6l4.8 6.8"/></svg></span><p class="sd-mod-selo">Oferecida na Family Tree</p><h3>Sedação medicamentosa</h3><p>Utilização de medicamentos específicos para auxiliar no controle da ansiedade e do comportamento.</p></li>
+<li><span class="sd-mod-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 21 8l-9 4.5L3 8z"/><path d="M3 12l9 4.5 9-4.5M3 16l9 4.5 9-4.5"/></svg></span><p class="sd-mod-selo">Oferecida na Family Tree</p><h3>Sedação multimodal</h3><p>Associação planejada de diferentes recursos e técnicas de sedação.</p></li>
+<li><span class="sd-mod-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8v7a4 4 0 0 1-8 0z"/><path d="M8 7h8M12 14v3M12 17c0 2 1 3.5 3 3.5h4"/></svg></span><p class="sd-mod-selo">Oferecida na Family Tree</p><h3>Sedação endovenosa</h3><p>Administração de medicamentos por via intravenosa, com requisitos específicos de habilitação, infraestrutura e monitoramento.</p></li>
+</ul>
+<p class="td-tab-nota sd-mod-nota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg><span>A modalidade mais adequada deve ser definida <strong>após avaliação profissional</strong>, considerando a idade, as condições de saúde, o tipo de tratamento e as necessidades de cada paciente.</span></p>
+</div></section>
+
+<!-- 7. Conheça o profissional responsável pela sedação (uma das principais seções da página) -->
+<section class="sec sec-neve sd-dr-sec" id="dr-bruno"><div class="wrap">
+<div class="sd-dr">
+<figure class="sd-dr-foto"><div class="sd-dr-m"><img src="{{r}}assets/img/equipe-bruno-klouczek.webp" alt="Dr. Bruno Klouczek, cirurgião-dentista responsável pela sedação odontológica na Family Tree" loading="lazy"></div><figcaption class="lp-dra-selo sd-dr-selo"><b>CROSP 115985</b><span>Mestre pela USP</span></figcaption></figure>
+<div class="sd-dr-tx">
+<div class="cab"><p class="sobre-k">Conheça nosso profissional</p><h2>Dr. Bruno Klouczek</h2><p class="sd-dr-cargo">Cirurgião-dentista · CROSP 115985 · Mestre pela USP · Atuação em sedação odontológica</p></div>
+<p>Responsável pela sedação odontológica na Family Tree, o Dr. Bruno possui <strong>formação acadêmica pela Universidade de São Paulo</strong>, especializações cirúrgicas e <strong>treinamento em diferentes modalidades de sedação</strong>, além de atualização em <strong>suporte básico e avançado de vida</strong>.</p>
+<ul class="sd-dr-num pn-anima">
+<li><b>USP</b><span>Graduação e mestrado</span></li>
+<li><b>3</b><span>Habilitações em sedação</span></li>
+<li><b>2026</b><span>Suporte avançado de vida atualizado</span></li>
+</ul>
+<p><a class="liga" href="{{r}}equipe/bruno-klouczek/">Conheça a trajetória do Dr. Bruno</a></p>
+</div>
+</div>
+<div class="sd-cv">
+<div class="sd-cv-ac">
+<h3><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11"/></svg></i>Formação acadêmica</h3>
+<ol class="sd-tl" data-linha>
+<li><b class="sd-tl-a">2015</b><div><strong>Graduação em Odontologia</strong><span>Faculdade de Odontologia da Universidade de São Paulo — FOUSP</span></div></li>
+<li><b class="sd-tl-a">2018</b><div><strong>Especialização em Cirurgia Oral e Maxilofacial</strong><span>Fundação Faculdade de Odontologia — FFO-FOUSP</span></div></li>
+<li><b class="sd-tl-a">2019</b><div><strong>Mestrado em Ciências Odontológicas — Clínica Integrada</strong><span>Faculdade de Odontologia da Universidade de São Paulo</span></div></li>
+<li><b class="sd-tl-a">2022</b><div><strong>Especialização em Implantodontia</strong><span>Associação Brasileira de Odontologia — ABO</span></div></li>
+<li><b class="sd-tl-a">2023</b><div><strong>Atualização em Cirurgia Periodontal e Peri-implantar</strong><span>ECO</span></div></li>
+</ol>
+</div>
+<div class="sd-cv-lado">
+<div class="sd-cv-sed">
+<h3><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></i>Formação em sedação odontológica</h3>
+<ul>
+<li><span>Habilitação em Sedação Consciente Inalatória</span><b>2020</b></li>
+<li><span>Habilitação em Sedação Multimodal</span><b>2024</b></li>
+<li><span>Habilitação em Sedação Medicamentosa Endovenosa</span><b>2024</b></li>
+</ul>
+</div>
+<div class="sd-cv-sv">
+<h3><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path d="M7 12h2.5l1.2-2 2 4 1.2-2H17"/></svg></i>Treinamento em segurança e suporte à vida</h3>
+<ul>
+<li><span>Suporte Básico de Vida (BLS)</span><b>2024</b></li>
+<li><span>Suporte Avançado de Vida</span><b>2024 · 2025 · 2026</b></li>
+</ul>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- 8. Atuação integrada (diferencial comercial: profissional dedicado à sedação + odontopediatria) -->
+<section class="sec sd-int-sec" id="atuacao-integrada"><div class="wrap sd-int">
+<figure class="sd-venn pn-anima" aria-label="A sedação e a odontopediatria trabalham juntas, com a criança no centro do cuidado">
+<span class="sd-vc v1" aria-hidden="true"><b>Sedação</b><small>Dr. Bruno Klouczek</small></span>
+<span class="sd-vc v2" aria-hidden="true"><b>Odontopediatria</b><small>Equipe odontopediátrica</small></span>
+<span class="sd-vc-m" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><b>Seu filho</b></span>
+</figure>
+<div class="sd-int-tx">
+<div class="cab"><p class="sobre-k">Nosso diferencial</p><h2>Um profissional dedicado à sedação, <span class="brilho">ao lado da odontopediatria.</span></h2></div>
+<p>Enquanto o Dr. Bruno se dedica à <strong>condução e ao monitoramento da sedação</strong>, a odontopediatra concentra-se no <strong>tratamento odontológico</strong>. Um atendimento multidisciplinar, planejado em conjunto para cada criança.</p>
+<ul class="sd-int-l">
+<li>Formação acadêmica do Dr. Bruno pela USP</li>
+<li>Mestrado em Ciências Odontológicas</li>
+<li>Formação em diferentes modalidades de sedação</li>
+<li>Atualização em suporte avançado de vida</li>
+<li>Integração com a equipe de odontopediatria</li>
+<li>Adaptação e manejo comportamental</li>
+<li>Atendimento de crianças com necessidades específicas</li>
+<li>Possibilidade de realização de tratamentos complexos</li>
+</ul>
+</div>
+</div></section>
+
+<!-- 9. Segurança em todas as etapas (seção indispensável: a maior preocupação dos pais é a segurança dos filhos) -->
+<section class="sec sd-seg-sec" id="seguranca">
+<svg class="sd-ecg" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 40h300l20-26 24 54 22-44 16 16h240l20-26 24 54 22-44 16 16h496"/></svg>
+<div class="wrap">
+<div class="sd-seg-top">
+<div class="cab"><p class="sobre-k">Segurança em todas as etapas</p><h2>Segurança começa muito antes do procedimento.</h2></div>
+<p>A sedação odontológica exige <strong>conhecimento técnico, avaliação criteriosa, planejamento e acompanhamento profissional</strong>. Cada paciente deve ser avaliado individualmente para que a técnica utilizada, os recursos de monitoramento e os cuidados durante a recuperação sejam adequados às suas condições de saúde.</p>
+</div>
+<div class="sd-seg pn-anima">
+<div class="sd-seg-f"><p class="sd-seg-k">Antes</p><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9 3.5v2h6v-2M8.5 11.5l2 2 4-4M8.5 17h7"/></svg></i><span><b>Avaliação pré-sedação</b><small>Análise do histórico de saúde, medicamentos, alergias e condições clínicas.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg></i><span><b>Planejamento individualizado</b><small>Definição da técnica e dos cuidados necessários para cada paciente.</small></span></li>
+</ul></div>
+<div class="sd-seg-f"><p class="sd-seg-k">Durante</p><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.5"/><path d="M6 11h3l1.5-3 3 6 1.5-3h3"/><path d="M9 20.5h6"/></svg></i><span><b>Monitoramento</b><small>Acompanhamento dos parâmetros clínicos conforme a modalidade de sedação.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path d="M7 12h2.5l1.2-2 2 4 1.2-2H17"/></svg></i><span><b>Suporte à vida</b><small>Profissional com treinamento em suporte básico e avançado de vida.</small></span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="2.8"/><circle cx="16" cy="7.5" r="2.8"/><path d="M3 19c.5-3.6 2.4-5.6 5-5.6s4.5 2 5 5.6M11 19c.5-3.6 2.4-5.6 5-5.6s4.5 2 5 5.6"/></svg></i><span><b>Atuação integrada</b><small>Comunicação entre o profissional responsável pela sedação e a equipe odontológica.</small></span></li>
+</ul></div>
+<div class="sd-seg-f"><p class="sd-seg-k">Depois</p><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M9 14l2.2 2.2L15 12.5"/></svg></i><span><b>Recuperação e alta</b><small>Avaliação da recuperação e orientações aos responsáveis após o procedimento.</small></span></li>
+</ul></div>
+</div>
+<p class="sd-fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg><span>Esses princípios estão alinhados às <strong>diretrizes de segurança em sedação pediátrica</strong>, que incluem avaliação prévia, capacitação profissional, monitoramento, equipamentos apropriados e critérios de alta.</span></p>
+</div></section>
+
+<!-- 10. Como funciona a sedação na Family Tree (passo a passo interativo, reaproveita fl-pas com 6 etapas) -->
+<section class="sec fl-pas-sec au-pas-sec" id="como-funciona"><div class="wrap">
+<div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como funciona a sedação na Family Tree?</h2><p>Da primeira avaliação à alta, cada etapa é planejada em conjunto pela odontopediatra e pelo Dr. Bruno.</p></div>
+<div class="fl-pas au-pas" data-passos>
+<ol class="fl-pas-l" role="tablist" aria-label="Etapas da sedação">
+<li role="presentation"><button type="button" role="tab" id="pas1" aria-controls="pasp1" aria-selected="true"><b>1</b><span>Avaliação odontopediátrica</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas2" aria-controls="pasp2" aria-selected="false" tabindex="-1"><b>2</b><span>Avaliação para sedação</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas3" aria-controls="pasp3" aria-selected="false" tabindex="-1"><b>3</b><span>Planejamento</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas4" aria-controls="pasp4" aria-selected="false" tabindex="-1"><b>4</b><span>Orientações à família</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas5" aria-controls="pasp5" aria-selected="false" tabindex="-1"><b>5</b><span>Sedação e tratamento</span></button></li>
+<li role="presentation"><button type="button" role="tab" id="pas6" aria-controls="pasp6" aria-selected="false" tabindex="-1"><b>6</b><span>Recuperação</span></button></li>
+</ol>
+<div class="fl-pas-ps">
+<div class="fl-pas-p" role="tabpanel" id="pasp1" aria-labelledby="pas1"><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3.5c-2.2 0-3.5 1.8-3.5 4.2 0 3 1.3 4.3 1.8 7.3.4 2.7 1 5.5 2.5 5.5 1.7 0 1.5-4.5 3.7-4.5s2 4.5 3.7 4.5c1.5 0 2.1-2.8 2.5-5.5.5-3 1.8-4.3 1.8-7.3 0-2.4-1.3-4.2-3.5-4.2-2 0-2.7 1-4.5 1s-2.5-1-4.5-1z"/></svg></span><div><p class="fl-pas-n">Etapa 1 de 6</p><h3>Avaliação odontopediátrica</h3><p>Identificação das <strong>necessidades de tratamento</strong> e das dificuldades apresentadas pela criança.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp2" aria-labelledby="pas2" hidden><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9 3.5v2h6v-2M8.5 11.5l2 2 4-4M8.5 17h7"/></svg></span><div><p class="fl-pas-n">Etapa 2 de 6</p><h3>Avaliação para sedação</h3><p>Análise das <strong>condições de saúde</strong> e definição da possibilidade de utilização da técnica.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp3" aria-labelledby="pas3" hidden><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="2.8"/><circle cx="16" cy="7.5" r="2.8"/><path d="M3 19c.5-3.6 2.4-5.6 5-5.6s4.5 2 5 5.6M11 19c.5-3.6 2.4-5.6 5-5.6s4.5 2 5 5.6"/></svg></span><div><p class="fl-pas-n">Etapa 3 de 6</p><h3>Planejamento do procedimento</h3><p><strong>Integração entre o Dr. Bruno e a odontopediatra</strong> responsável pelo tratamento.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp4" aria-labelledby="pas4" hidden><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10H10l-4 3.5v-3.5H4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><p class="fl-pas-n">Etapa 4 de 6</p><h3>Orientações prévias à família</h3><p>Informações sobre <strong>alimentação, medicamentos, preparo</strong> e demais cuidados necessários.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp5" aria-labelledby="pas5" hidden><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.5"/><path d="M6 11h3l1.5-3 3 6 1.5-3h3"/><path d="M9 20.5h6"/></svg></span><div><p class="fl-pas-n">Etapa 5 de 6</p><h3>Sedação e tratamento odontológico</h3><p>Condução do atendimento com <strong>acompanhamento e monitoramento</strong> compatíveis com a técnica utilizada.</p></div></div>
+<div class="fl-pas-p" role="tabpanel" id="pasp6" aria-labelledby="pas6" hidden><span class="fl-pas-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M9 14l2.2 2.2L15 12.5"/></svg></span><div><p class="fl-pas-n">Etapa 6 de 6</p><h3>Recuperação e acompanhamento</h3><p>Avaliação das condições do paciente <strong>antes da alta</strong> e orientações aos responsáveis.</p></div></div>
+</div>
+<div class="fl-pas-nav"><button type="button" data-pas="-1" aria-label="Etapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="fl-pas-bar" aria-hidden="true"><i></i></span><button type="button" data-pas="1" aria-label="Próxima etapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+</div></section>
+
+<!-- 11. Sedação em crianças com autismo (TEA) -->
+<section class="sec sec-neve au-sed-sec sd-tea-sec" id="autismo"><div class="wrap au-sed">
+<div class="au-sed-tx">
+<div class="cab"><p class="sobre-k">Sedação odontológica em crianças com autismo (TEA)</p><h2>Respeitando diferentes necessidades</h2></div>
+<p>Algumas crianças com Transtorno do Espectro Autista apresentam <strong>particularidades sensoriais e comportamentais</strong> que podem dificultar a realização de tratamentos odontológicos.</p>
+<p>Na Family Tree, associamos <strong>estratégias de adaptação e manejo comportamental</strong> à possibilidade de sedação, quando clinicamente indicada, buscando ampliar as possibilidades de atendimento e promover o acesso à saúde bucal.</p>
+<p class="au-sed-nao"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16v.1"/></svg><span>O diagnóstico de TEA, <strong>por si só</strong>, não determina a necessidade de sedação.</span></p>
+<p><a class="liga" href="{{r}}odontopediatria/atendimento-autismo-tea/">Conheça nosso atendimento odontológico para crianças com TEA</a></p>
+</div>
+<ol class="au-deg pn-anima" aria-label="Níveis de apoio ao atendimento">
+<li><b aria-hidden="true">1</b><span><strong>Adaptação e manejo comportamental</strong><small>O ponto de partida de todo atendimento.</small></span></li>
+<li><b aria-hidden="true">2</b><span><strong>Encontros adicionais de adaptação</strong><small>Quando a criança precisa de mais tempo.</small></span></li>
+<li><b aria-hidden="true">3</b><span><strong>Sedação odontológica</strong><small>Quando clinicamente indicada, após avaliação.</small></span></li>
+</ol>
+</div></section>
+
+<!-- 12. Sedação não substitui a adaptação (preserva a essência da Family Tree) -->
+<section class="sec sd-ess-sec" aria-labelledby="sd-ess-t"><div class="wrap sd-ess pn-anima">
+<span class="sd-ess-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span>
+<p class="sobre-k">Sedação não substitui a adaptação</p>
+<h2 id="sd-ess-t"><span class="sd-ess-a">A sedação é um recurso.</span> <span class="sd-ess-b">O acolhimento é <span class="brilho">nossa essência.</span></span></h2>
+<p>Continuamos valorizando a <strong>construção de vínculo</strong>, a <strong>adaptação</strong> e o <strong>respeito às particularidades</strong> de cada criança. A sedação pode complementar essa abordagem quando existe indicação clínica.</p>
+<p><a class="liga" href="{{r}}odontopediatria/adaptacao-e-medo-de-dentista/">Conheça nossa adaptação infantil</a></p>
+</div></section>
+
+<!-- 13 e 14. Perguntas frequentes e chamada lateral -->
+<section class="sec"><div class="wrap pn-faq-in">
+<div><div class="cab"><h2>Perguntas frequentes</h2></div>{{faq}}</div>
+<aside class="pn-cta sd-cta"><span class="pn-cta-ic sd-cta-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5M4 14c2-1.5 4-1.5 6 0s4 1.5 6 0 3-1 4-.5"/></svg></span><h3>Seu filho apresenta dificuldades para realizar tratamentos odontológicos?</h3><p>Conheça nossas possibilidades de atendimento com sedação e conte com uma equipe preparada para avaliar as necessidades da sua família.</p>{{btn:Converse com nossa equipe}}<p class="td-cta-un"><a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a><span aria-hidden="true">•</span><a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a></p></aside>
+</div></section>
+
+<!-- Cuidados relacionados -->
+<section class="sec sec-neve"><div class="wrap"><div class="cab"><h2>Cuidados relacionados</h2></div><div class="grade">{{grade:odontopediatria/atendimento-autismo-tea,odontopediatria/adaptacao-e-medo-de-dentista,odontopediatria/tratamento-de-canal-infantil}}</div><div style="margin-top:40px">{{particular}}</div></div></section>
+
+? A sedação odontológica infantil é segura?
+! A sedação possui riscos, como qualquer intervenção clínica. A avaliação prévia, a qualificação profissional, os equipamentos apropriados e o monitoramento são fundamentais para reduzir esses riscos.
+? Quem realiza a sedação na Family Tree?
+! O Dr. Bruno Klouczek, cirurgião-dentista com formação pela USP, treinamento em sedação odontológica e suporte básico e avançado de vida.
+? Meu filho ficará dormindo durante a sedação?
+! Na sedação consciente inalatória com óxido nitroso, o paciente geralmente permanece acordado e responsivo, apresentando maior relaxamento.
+? A sedação é a mesma coisa que anestesia geral?
+! Não. A sedação consciente e a anestesia geral são técnicas diferentes, com níveis distintos de consciência, requisitos profissionais e cuidados específicos.
+? A sedação substitui a anestesia local?
+! Não necessariamente. A anestesia local pode continuar sendo necessária para controlar a dor durante determinados procedimentos.
+? A partir de qual idade a criança pode fazer sedação?
+! Não existe uma idade única aplicável a todas as técnicas. A indicação depende da idade, desenvolvimento, condições de saúde e capacidade de colaboração da criança.
+? Crianças com autismo podem receber sedação?
+! Sim, em casos selecionados e após avaliação individualizada. O diagnóstico de TEA não determina automaticamente a necessidade de sedação. Conheça nosso [atendimento para crianças com TEA](odontopediatria/atendimento-autismo-tea).
+? É possível fazer tratamento de canal com sedação?
+! Sim. A sedação pode auxiliar na realização de [tratamentos endodônticos](odontopediatria/tratamento-de-canal-infantil) e outros procedimentos odontológicos, quando indicada.
+? É possível tratar vários dentes durante uma sessão com sedação?
+! Dependendo das necessidades clínicas, do tempo de atendimento e das condições do paciente, é possível planejar mais de um procedimento na mesma sessão.
+? Meu filho precisa ficar em jejum?
+! As orientações de alimentação e jejum dependem da modalidade de sedação. O profissional responsável fornecerá as instruções específicas antes do atendimento.
+? Quais são os efeitos colaterais da sedação com óxido nitroso?
+! Podem ocorrer náuseas, tontura, desconforto ou outras reações. Os riscos e as contraindicações são avaliados previamente.
+? Quanto tempo demora a recuperação após a sedação?
+! Na sedação inalatória exclusiva com óxido nitroso, a recuperação geralmente é rápida. Entretanto, a alta depende da avaliação profissional e da técnica utilizada.
+? Meu filho tem medo de dentista. Ele necessariamente precisará de sedação?
+! Não. Trabalhamos com técnicas de [adaptação e manejo comportamental](odontopediatria/adaptacao-e-medo-de-dentista). A sedação é um recurso complementar, indicado conforme as necessidades de cada criança.
 
 === odontopediatria/traumatismo-dentario
 tipo: servico
