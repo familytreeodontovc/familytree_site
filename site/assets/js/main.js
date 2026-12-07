@@ -607,3 +607,115 @@
   const pede = () => { if (!pend) { pend = true; requestAnimationFrame(mede); } };
   addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); mede();
 })();
+
+/* Unidade Faria Lima: vídeo do topo, pontos da recepção, consultórios em abas, letreiro com o nome e contador */
+(() => {
+  const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const IO = 'IntersectionObserver' in window;
+  const visto = (el, fn, th = .35) => { if (!IO) return fn(true); new IntersectionObserver(es => es.forEach(e => fn(e.isIntersecting)), { threshold: th }).observe(el); };
+  const toca = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+
+  // Vídeo da recepção: toca só visível e com movimento permitido; botão de pausa sempre disponível
+  const hv = $('[data-fa-heroi]');
+  if (hv) {
+    const bt = hv.parentElement.querySelector('.fa-pausa');
+    let parou = calmo;
+    const marca = () => { const p = hv.paused; bt.classList.toggle('parado', p); bt.setAttribute('aria-label', p ? 'Reproduzir o vídeo' : 'Pausar o vídeo'); };
+    bt.hidden = false; hv.addEventListener('play', marca); hv.addEventListener('pause', marca); marca();
+    bt.addEventListener('click', () => { if (hv.paused) { parou = false; toca(hv); } else { parou = true; hv.pause(); } });
+    visto(hv, v => { if (v && !parou) toca(hv); else if (!v) hv.pause(); }, .25);
+  }
+
+  // Recepção: pontos na foto e lista sincronizados; avança sozinho enquanto visível, até a pessoa tocar
+  const cena = $('[data-fa-cena]');
+  if (cena) {
+    const pts = $$('.fa-pt', cena), its = $$('.fa-itens li', cena), ms = 5000;
+    let i = 0, auto = null, tocou = false, vis = false;
+    cena.classList.add('pronto'); cena.style.setProperty('--dur', ms + 'ms');
+    const vai = k => {
+      i = (k + its.length) % its.length;
+      its.forEach((li, j) => { li.classList.toggle('on', j === i); li.querySelector('button').setAttribute('aria-expanded', j === i); });
+      pts.forEach((p, j) => { p.classList.toggle('on', j === i); p.setAttribute('aria-pressed', j === i); });
+      if (auto) { const li = its[i]; li.style.animation = 'none'; void li.offsetWidth; li.style.animation = ''; }
+    };
+    const para = () => { clearInterval(auto); auto = null; cena.classList.remove('auto'); };
+    const liga = () => { if (calmo || tocou || auto || !vis) return; cena.classList.add('auto'); auto = setInterval(() => vai(i + 1), ms); };
+    const escolhe = k => { tocou = true; para(); vai(k); };
+    pts.forEach(p => p.addEventListener('click', () => escolhe(+p.dataset.i)));
+    its.forEach(li => li.querySelector('button').addEventListener('click', e => escolhe(+e.currentTarget.dataset.i)));
+    // sem avanço automático: os pais exploram no próprio ritmo
+    vai(0);
+  }
+
+  // Consultórios: abas acessíveis; o vídeo da aba aberta só carrega e toca quando a seção está visível
+  const cons = $('[data-fa-cons]');
+  if (cons) {
+    const tabs = $$('[role=tab]', cons), pns = $$('[role=tabpanel]', cons), ms = 9000;
+    let i = 0, auto = null, tocou = false, vis = false;
+    cons.style.setProperty('--dur', ms + 'ms');
+    const video = () => {
+      pns.forEach((p, j) => { const v = $('video', p); if (j !== i || !vis) { v.pause(); return; }
+        if (!v.src) { v.src = v.dataset.src; v.preload = 'auto'; }
+        if (!calmo) toca(v); });
+    };
+    const vai = (k, foco) => {
+      i = (k + tabs.length) % tabs.length;
+      tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; });
+      pns.forEach((p, j) => { p.hidden = j !== i; });
+      if (foco) tabs[i].focus();
+      if (auto) { const t = tabs[i]; t.style.animation = 'none'; void t.offsetWidth; t.style.animation = ''; }
+      video();
+    };
+    const para = () => { clearInterval(auto); auto = null; cons.classList.remove('auto'); };
+    const liga = () => { if (calmo || tocou || auto || !vis) return; cons.classList.add('auto'); auto = setInterval(() => vai(i + 1), ms); };
+    const escolhe = (k, foco) => { tocou = true; para(); vai(k, foco); };
+    tabs.forEach((t, j) => {
+      t.addEventListener('click', () => escolhe(j));
+      t.addEventListener('keydown', e => {
+        const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (d) { e.preventDefault(); escolhe(i + d, true); }
+        else if (e.key === 'Home' || e.key === 'End') { e.preventDefault(); escolhe(e.key === 'Home' ? 0 : tabs.length - 1, true); }
+      });
+    });
+    // Tocar no vídeo pausa/retoma
+    pns.forEach(p => { const v = $('video', p); v.addEventListener('click', () => { tocou = true; para(); if (v.paused) toca(v); else v.pause(); }); });
+    visto(cons, v => { vis = v; video(); if (v) liga(); else para(); }, .3);
+    vai(0);
+  }
+
+  // Letreiro: o nome digitado aparece nas letras e vai para a mensagem do WhatsApp (nada é gravado)
+  const oi = $('[data-fa-oi]');
+  if (oi) {
+    const ip = $('[data-fa-nome]', oi), le = $('[data-fa-letras]', oi), wa = $('[data-fa-wa]', oi), cta = $('[data-fa-cta]', oi);
+    const base = 'https://wa.me/5511975758205?text=';
+    const escreve = t => { le.textContent = ''; [...t].forEach((c, k) => { const s = document.createElement('span'); s.textContent = c === ' ' ? ' ' : c; s.style.animationDelay = (k * 45) + 'ms'; le.appendChild(s); }); le.classList.toggle('longo', t.length > 8); };
+    let tm = null;
+    ip.addEventListener('input', () => {
+      const n = ip.value.replace(/[^\p{L}\p{M} '-]/gu, '').trim().slice(0, 12);
+      clearTimeout(tm); tm = setTimeout(() => escreve(n ? n.toLocaleUpperCase('pt-BR') : 'SEU FILHO'), 120);
+      const nome = n ? n.charAt(0).toLocaleUpperCase('pt-BR') + n.slice(1) : '';
+      cta.textContent = nome ? 'Agendar a visita de ' + nome : 'Agendar a primeira visita';
+      wa.href = base + encodeURIComponent(nome ? `Olá! Gostaria de agendar uma consulta para ${nome} na unidade Faria Lima.` : 'Olá! Gostaria de agendar uma consulta na unidade Faria Lima.');
+    });
+    escreve('SEU FILHO');
+  }
+
+  // Fotos dos consultÃ³rios: clique amplia (cria a janela da galeria se a pÃ¡gina nÃ£o tiver)
+  const fts = $$('.fa-cons-fotos button');
+  if (fts.length) {
+    let L = $('dialog.luz');
+    if (!L) { L = document.createElement('dialog'); L.className = 'luz'; L.setAttribute('aria-label', 'Imagem ampliada'); L.innerHTML = '<button aria-label="Fechar">&times;</button><img src="data:," alt=""><p></p>'; document.body.appendChild(L);
+      L.addEventListener('click', e => { if (e.target === L || e.target.closest('button')) L.close(); }); }
+    fts.forEach(b => b.addEventListener('click', () => { const i = $('img', b); $('img', L).src = i.src; $('img', L).alt = i.alt; $('p', L).textContent = b.dataset.leg || i.alt; L.showModal(); }));
+  }
+
+  // Contador do mural
+  $$('[data-fa-conta]').forEach(el => {
+    if (calmo) return;
+    let feito = false; const fim = +el.dataset.faConta, f = new Intl.NumberFormat('pt-BR');
+    visto(el, v => { if (!v || feito) return; feito = true; const t0 = performance.now();
+      const passo = t => { const p = Math.min((t - t0) / 2200, 1), e = p === 1 ? 1 : 1 - Math.pow(2, -10 * p); el.textContent = f.format(Math.round(fim * e)); if (p < 1) requestAnimationFrame(passo); };
+      el.textContent = '0'; requestAnimationFrame(passo); }, .6);
+  });
+})();

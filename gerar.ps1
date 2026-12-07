@@ -264,7 +264,9 @@ function Corpo($x, $r) {
       "<section class='sec'><div class='wrap'><div class='cab'><h2>Cuidados relacionados</h2></div><div class='grade'>$((Lista $x.rel | ForEach-Object { Card $_ $r }) -join '')</div><div style='margin-top:40px'>$(Particular $r)</div></div></section>"
     }
     'unidade' {
-      $dados = "<aside class='lado'><div class='caixa'><h3>Unidade $(Esc $x.nome)</h3><dl class='dados'><div><dt>Endereço</dt><dd>$(Esc $x.endereco), $(Esc $x.bairro), São Paulo/SP</dd></div><div><dt>WhatsApp e telefone</dt><dd>(11) 97575-8205</dd></div><div><dt>E-mail</dt><dd style='overflow-wrap:anywhere'>$(Esc $x.email)</dd></div></dl>$(Btn 'Quero agendar' $x.wa 'btn-p' 'lateral' $x.nome)</div></aside>"
+      # "topo: proprio": a unidade desenha a página inteira em HTML (como as páginas de serviço)
+      if ($x.topo -eq 'proprio') { return (Html-Livre $x $r) }
+      $dados ="<aside class='lado'><div class='caixa'><h3>Unidade $(Esc $x.nome)</h3><dl class='dados'><div><dt>Endereço</dt><dd>$(Esc $x.endereco), $(Esc $x.bairro), São Paulo/SP</dd></div><div><dt>WhatsApp e telefone</dt><dd>(11) 97575-8205</dd></div><div><dt>E-mail</dt><dd style='overflow-wrap:anywhere'>$(Esc $x.email)</dd></div></dl>$(Btn 'Quero agendar' $x.wa 'btn-p' 'lateral' $x.nome)</div></aside>"
       "$(Topo $x $r $x.h1 $x.lead $i[0] $i[1])<section class='sec'><div class='wrap corpo'><article class='prosa'>$(Texto-Html $x.corpo $r)</article>$dados</div></section><section class='sec sec-menta'><div class='wrap'><div class='cab'><h2>Como chegar</h2></div><div class='unid'><div class='mapa'><button type='button' class='chip' data-mapa='$(Esc $x.mapa)' data-titulo='unidade $(Esc $x.nome)'>Ver no mapa</button></div></div></div></section><section class='sec'><div class='wrap'><div class='cab'><h2>Perguntas frequentes</h2></div>$(FaqHtml $x.faq)<div style='margin-top:40px'>$(Particular $r)</div></div></section>"
     }
     'prof' {
