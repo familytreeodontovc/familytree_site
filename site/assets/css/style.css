@@ -4239,4 +4239,7 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
 .fa-bento .b4{transform:translateY(clamp(16px,3vw,40px))}
 .fa-bento figure{box-shadow:0 20px 40px -34px #47215488}
 @media(max-width:1180px){.fa-bento{grid-template-columns:repeat(2,minmax(0,1fr))}.fa-bento .b2,.fa-bento .b4{transform:none}}
-@media(max-width:860px){.fa-cena-f{max-width:520px}.fa-bento .b4{transform:none}}
+@media(max-width:860px){.fa-cena-f{max-width:520px}.fa-bento .b4{transform:none}}/* Fases da vida: rótulo da fase e fotos retangulares */
+.fase-k{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-txt)}
+.fase-p img.fase-foto{width:100%;max-width:300px;height:auto;max-height:380px;aspect-ratio:3/4;object-fit:cover;border-radius:28px;box-shadow:0 22px 40px -24px #47215488}
+.fase-p.troca li:nth-child(4){animation-delay:.49s}.fase-p.troca li:nth-child(5){animation-delay:.57s}

@@ -52,7 +52,7 @@ wa: Olá! Gostaria de agendar uma consulta na Family Tree.
 </div></div></div></section>
 
 <section class="sec"><div class="wrap">
-<div class="cab"><h2>Cuidado que acompanha cada fase da vida</h2><p>Uma família pode chegar com um recém-nascido e seguir conosco até a vida adulta. Escolha uma fase.</p></div>
+<div class="cab"><h2>Cuidando de cada fase da vida</h2><p>Da gestação à vida adulta, cada fase exige cuidados específicos com a saúde bucal. Na Family Tree, acompanhamos o desenvolvimento de cada paciente, oferecendo um atendimento individualizado para toda a família.</p><p>Conheça os cuidados de cada etapa.</p></div>
 <div class="fases" role="tablist" aria-label="Fases da vida">{{fases-abas}}</div>
 {{fases-paineis}}
 </div></section>
