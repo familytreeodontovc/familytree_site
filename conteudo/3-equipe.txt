@@ -30,7 +30,9 @@ servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/atendimento-au
 - Cirurgiã-dentista pela USP
 - Especialista em Odontopediatria pela USP
 - Atualização em atendimento a bebês pela USP
-- Traumatismos e urgências
+- Traumatismos e urgências pela USP
+- Cirurgia em odontopediatria pela USP
+- Curso de atendimento a paciente TEA
 
 === equipe/iasmim-barros
 tipo: prof
@@ -40,7 +42,7 @@ foto: equipe-iasmim-barros.webp
 area: Odontopediatria e tratamento de canal
 cat: odontopediatria endo
 resumo: Atende crianças e realiza tratamentos de canal de maior complexidade.
-servicos: odontopediatria/atendimento-autismo-tea, odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries
+servicos: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries
 ---
 - Especialista e Mestre em Odontopediatria pela USP
 - Tratamento de canal (endodontia) de maior complexidade
@@ -129,7 +131,7 @@ servicos: odontopediatria/tratamento-de-canal-infantil
 tipo: prof
 marca: studio
 nome: Dr. Vinicius Braz
-crosp:
+crosp: 171052
 foto: equipe-vinicius-braz.webp
 area: Clínica geral, adultos
 cat: adultos

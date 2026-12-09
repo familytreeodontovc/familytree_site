@@ -3109,12 +3109,9 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
 .au-man-tx{display:grid;gap:20px;justify-items:center;max-width:980px}
 .au-man-tx .sobre-k{margin:0}
 .au-man-tx h2{font-size:clamp(1.9rem,4.4vw,3.3rem);line-height:1.12;letter-spacing:-.02em}
-.au-man-a{display:block;position:relative;width:fit-content;margin:0 auto 10px;color:var(--suave);font-weight:600;font-size:.62em;line-height:1.35}
-.au-man-a::after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:3px;border-radius:3px;background:var(--vermelho);transform-origin:0 50%;transform:scaleX(0);transition:transform .9s 1.4s cubic-bezier(.6,0,.2,1)}
-.au-man-b{display:block;transition:opacity .8s 2s,transform .9s 2s cubic-bezier(.3,1.4,.5,1)}
-.au-man.on .au-man-a::after{transform:scaleX(1)}
+.au-man-b{transition:opacity .8s .9s,transform .9s .9s cubic-bezier(.3,1.4,.5,1)}
 .js .au-man:not(.on) .au-man-b{opacity:0;transform:translateY(16px)}
-.au-man-tx>p:last-child{margin:0;font-size:clamp(1.06rem,1.6vw,1.22rem);line-height:1.65;max-width:36em}
+.au-man-tx>p:last-child{margin:0;font-size:clamp(1.12rem,2vw,1.45rem);line-height:1.6;max-width:34em}
 .au-man-tx strong{color:var(--roxo);font-weight:600}
 .au-mol{margin:0;width:100%;max-width:560px}
 .au-mol svg{width:100%;height:auto;display:block;overflow:visible}
@@ -3214,15 +3211,7 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
 .js .au-rede:not(.on) .au-no{opacity:0;scale:.6}
 .au-rede.on .n2{transition-delay:.15s}.au-rede.on .n3{transition-delay:.3s}.au-rede.on .au-no-c{transition-delay:.5s}
 
-/* Equipe e vídeo da Dra. Adriana (o bloco do vídeo só aparece quando data-video estiver preenchido) */
-.au-pro .cn-pro-c:nth-child(2){background:linear-gradient(165deg,#fff 55%,#EEF7FD)}
-.au-vid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(28px,4vw,48px);padding:clamp(22px,3vw,36px);border-radius:36px;background:#fff;box-shadow:0 40px 80px -50px #472154aa,0 0 0 1.5px var(--linha)}
-.au-vid:has(.au-vid-f[data-video=""]){display:none}
-.au-vid-f{max-width:300px}
-.au-vid-tx{display:grid;gap:12px}
-.au-vid-tx .sobre-k{margin:0}
-.au-vid-tx h3{font-size:clamp(1.3rem,2.4vw,1.8rem)}
-.au-vid-tx p:last-child{margin:0;font-size:1.04rem;line-height:1.65}
+/* Equipe: reaproveita lp-dra (foto da Dra. Adriana vira vídeo quando data-video for preenchido) */
 
 /* Chamada lateral */
 .au-cta-ic{color:#2b7bb9}
@@ -3236,8 +3225,7 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
   .int .au-heroi .heroi-in{grid-template-columns:minmax(0,1fr)}
   .au-foto{justify-self:center;max-width:420px}
   .au-foto .pn-chip.c1{left:0}.au-foto .pn-chip.c2{right:0}
-  .au-tr-top,.au-sed,.au-fam,.au-vid{grid-template-columns:minmax(0,1fr)}
-  .au-vid-f{justify-self:center}
+  .au-tr-top,.au-sed,.au-fam{grid-template-columns:minmax(0,1fr)}
   .au-deg li:nth-child(n){width:100%}
 }
 @media(max-width:640px){
@@ -3250,7 +3238,7 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .au-man-sec::before,.au-foto .pn-chip i svg,.au-inf.on .au-inf-p,.au-rede-l,.au-rede-c,.au-no-c i svg,.au-cta-ic svg,.au-out .cn-cam-sed i svg,.au-mol.on .au-mol-f>*{animation:none!important}
   .au-mol-f>*,.au-tr li,.au-deg li,.au-no,.au-man-b{opacity:1!important;transform:none!important;scale:1!important;transition:none!important}
-  .au-man-a::after{transform:scaleX(1)!important;transition:none!important}
+
   .au-inf-l{stroke-dashoffset:0!important;transition:none!important}
   .au-inf-p{opacity:1!important}
 }
