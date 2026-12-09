@@ -4661,3 +4661,5 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.vc-zoo-selo,.vc-cena-q.on{animation:none}}
 .vc-pais-f .f3 img{object-position:62% 50%}
 @media(max-width:640px){.vc-zoo-f figcaption{padding:48px 16px 14px;font-size:.84rem}.vc-zoo-f figcaption b{font-size:1.08rem}.vc-zoo-selo{width:76px;height:76px;font-size:.64rem;top:12px;left:12px}.vc-zoo-selo svg{width:18px;height:18px}.vc-pais-f figcaption{white-space:nowrap;font-size:.7rem}}
+/* Foto da fundadora (retrato retangular, acabamento arredondado) */
+.sb-fund .lp-dra-foto img.sb-fund-ft{aspect-ratio:4/5;object-fit:cover;border-radius:36px;box-shadow:0 0 0 6px #fff,0 30px 50px -30px #472154aa;filter:none}
