@@ -750,3 +750,32 @@
   });
   addEventListener('afterprint', () => document.body.classList.remove('sv-imprime'));
 })();
+
+// Unidade Vila Clementino (vc-): recepção com fotos que trocam conforme o item e vídeos dos consultórios
+(() => {
+  const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const toca = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  const cena = $('[data-vc-cena]');
+  if (cena) {
+    const qs = $$('.vc-cena-q', cena), pts = $$('.fa-pt', cena), its = $$('.fa-itens li', cena);
+    cena.classList.add('pronto');
+    const vai = k => {
+      const q = its[k].querySelector('button').dataset.q;
+      qs.forEach(e => e.classList.toggle('on', e.dataset.q === q));
+      its.forEach((li, j) => { li.classList.toggle('on', j === k); li.querySelector('button').setAttribute('aria-expanded', j === k); });
+      pts.forEach(p => { const on = +p.dataset.i === k; p.classList.toggle('on', on); p.setAttribute('aria-pressed', on); });
+    };
+    pts.forEach(p => p.addEventListener('click', () => vai(+p.dataset.i)));
+    its.forEach((li, j) => li.querySelector('button').addEventListener('click', () => vai(j)));
+    vai(0);
+  }
+  // Vídeos dos consultórios: carregam e tocam só quando visíveis; tocar no vídeo pausa/retoma
+  $$('.vc-cons-p video').forEach(v => {
+    let parou = calmo;
+    const carrega = () => { if (!v.getAttribute('src')) { v.src = v.dataset.src; v.preload = 'auto'; } };
+    v.addEventListener('click', () => { carrega(); if (v.paused) { parou = false; toca(v); } else { parou = true; v.pause(); } });
+    if (!('IntersectionObserver' in window)) { carrega(); return; }
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { carrega(); if (!parou) toca(v); } else v.pause(); }), { threshold: .35 }).observe(v);
+  });
+})();

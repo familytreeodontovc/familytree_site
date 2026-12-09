@@ -54,7 +54,7 @@ mapa: Family Tree Odontologia, Av. Brigadeiro Faria Lima, 1572, São Paulo
 <button type="button" class="fa-pt" style="--x:93%;--y:68%" data-i="3" aria-label="Espaço de leitura"><span>4</span></button>
 <button type="button" class="fa-pt" style="--x:44%;--y:89%" data-i="4" aria-label="Conforto e liberdade para brincar"><span>5</span></button>
 </figure>
-<div class="fa-itens-w"><p class="fa-explore">Explore os detalhes da nossa recepção.</p>
+<div class="fa-itens-w"><p class="fa-explore">Toque nos números para conhecer cada espaço.</p>
 <ol class="fa-itens">
 <li class="on"><button type="button" data-i="0"><span class="fa-it-n">1</span><span class="fa-it-tx"><strong>Árvore dos animais</strong><span>Inspirada na natureza, nossa árvore estimula a imaginação e desperta a curiosidade das crianças.</span></span></button></li>
 <li><button type="button" data-i="1"><span class="fa-it-n">2</span><span class="fa-it-tx"><strong>Espaço gamer</strong><span>Uma opção de entretenimento para crianças maiores e adolescentes enquanto aguardam o atendimento.</span></span></button></li>
@@ -214,34 +214,187 @@ mapa: Family Tree Odontologia, Av. Brigadeiro Faria Lima, 1572, São Paulo
 === odontopediatra-vila-clementino
 tipo: unidade
 marca: odonto
+topo: proprio
+final: nao
 nome: Vila Clementino
-title: Odontopediatra na Vila Clementino | Dentista infantil em São Paulo
-desc: Dentista infantil na Vila Clementino, próximo ao metrô Hospital São Paulo. Odontopediatria particular perto de Moema, Vila Mariana e Chácara Klabin.
-h1: Odontopediatra na Vila Clementino
-lead: Dentista infantil próximo à estação Hospital São Paulo do metrô.
-img: consultorio-arvore.webp|Consultório infantil com árvore e nichos na parede
+title: Odontopediatria na Vila Clementino | Family Tree
+desc: Conheça a Family Tree Vila Clementino, clínica especializada em odontopediatria com consultórios temáticos, recepção interativa e atendimento individualizado.
+palavras: Odontopediatria Vila Clementino, dentista infantil Vila Mariana, odontopediatra Vila Clementino, dentista infantil Moema
+h1: Odontopediatria especializada na Vila Clementino
+lead: Ao lado do metrô Hospital São Paulo, com consultórios temáticos e uma recepção que convida a explorar.
+img: vila-clementino-casa.jpg|Recepção da unidade Vila Clementino, com casa na árvore, escorregador e piscina de bolinhas
 wa: Olá! Gostaria de agendar uma consulta na unidade Vila Clementino.
 endereco: Rua Pedro de Toledo, 980, conjunto 124
 bairro: Vila Clementino
 email: familytreeodontovc@gmail.com
 mapa: Rua Pedro de Toledo, 980, Vila Clementino, São Paulo
 ---
-> A unidade Vila Clementino da Family Tree fica na Rua Pedro de Toledo, 980, conjunto 124, próxima à estação Hospital São Paulo. Oferece odontopediatria particular para bebês, crianças e adolescentes.
+<!-- Página da unidade com layout próprio: mesma identidade da Faria Lima (reaproveita as classes fa-) + blocos próprios com prefixo vc- (CSS e main.js). Conceito: "Um universo de descobertas". -->
+<!-- Fotos e vídeos: pasta "Vila Clementino\Novo Site\Vila Clementino" (2026-12-09). Fotos em assets/img/vila-clementino-*.jpg; vídeos sem som em assets/video/vila-clementino-*.mp4 (capas .jpg ao lado). -->
+<!-- 1. Abertura: vídeo da recepção na janela em arco (mesmo desenho da Faria Lima) -->
+<section class="heroi fa-heroi vc-heroi">
+<div class="wrap heroi-in">
+<div class="heroi-tx">{{migas}}<p class="fa-kicker">Family Tree <span aria-hidden="true">•</span> Vila Clementino</p>
+<h1>Odontopediatria especializada na Vila Clementino</h1>
+<div class="fa-lead"><p class="lead">Uma clínica que une <strong>odontologia especializada</strong>, <strong>tecnologia</strong> e uma estrutura planejada para transformar a experiência odontológica de crianças e suas famílias.</p>
+<p>Cada ambiente foi pensado para despertar a curiosidade, favorecer a adaptação e proporcionar conforto durante todas as etapas do atendimento.</p></div>
+<div class="acoes">{{btn:Quero agendar}}</div>
+<p class="td-un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Rua Pedro de Toledo, 980 · Conjunto 124 · <a href="#como-chegar">Como chegar</a></span></p>
+</div>
+<div class="fa-tela">
+<div class="fa-arco"><video class="fa-v" data-fa-heroi muted loop playsinline preload="metadata" poster="{{r}}assets/video/vila-clementino-recepcao.jpg" aria-label="Vídeo da recepção da unidade Vila Clementino: sofá verde, casa na árvore com escorregador, mesa de brincar e prateleira de livros"><source src="{{r}}assets/video/vila-clementino-recepcao.mp4" type="video/mp4"></video>
+<button type="button" class="fa-pausa" aria-label="Pausar o vídeo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p" d="M8 5v14M16 5v14"/><path class="t" d="M7 4.5v15l12-7.5z"/></svg></button></div>
+<p class="pn-chip c2 vc-chip-m"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3.5"/><path d="M5 11.5h14M8.5 21l2-3.5M15.5 21l-2-3.5"/><circle cx="8.8" cy="14.5" r=".6"/><circle cx="15.2" cy="14.5" r=".6"/></svg></i><span><b>Ao lado do metrô</b><small>Estação Hospital São Paulo</small></span></p>
+</div>
+</div>
+<svg class="fa-montes" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="m1" d="M0 120V78l90-46 70 40 120-64 110 70 80-38 130 58 100-52 120 50 90-34 140 62 110-48 90 30 100-40 90 40v34z"/><path class="m2" d="M0 120v-20l130-40 90 30 140-52 120 56 110-30 120 40 130-50 110 44 120-30 140 46 130-38 100 24v40z"/></svg>
+</section>
+<!-- Diferenciais da unidade -->
+<section class="fa-num-sec"><div class="wrap"><ul class="fa-num">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5c1.8 0 3 1.2 3 3V13h7.5a2.5 2.5 0 0 1 2.5 2.5V17H7.5A2.5 2.5 0 0 1 5 14.5z"/><path d="M8 17v3M15 17v3M18 9.5h2"/><path d="M19 9.5V6.5"/></svg></i><span><strong>Consultórios temáticos</strong>Ambientes personalizados</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-4.5a2 2 0 0 1 4 0V20"/></svg></i><span><strong>Recepção interativa</strong>Diversão e descobertas</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 9.5h11v4.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.5M9 3.5c-.8 1 .8 2 0 3M12.5 3.5c-.8 1 .8 2 0 3"/></svg></i><span><strong>Conforto para os pais</strong>Hospitalidade e acolhimento</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="3.5"/><path d="M5 11.5h14M8.5 21l2-3.5M15.5 21l-2-3.5"/><circle cx="8.8" cy="14.5" r=".6"/><circle cx="15.2" cy="14.5" r=".6"/></svg></i><span><strong>Fácil acesso</strong>Ao lado do metrô Hospital São Paulo</span></li>
+</ul></div></section>
 
-## No coração da região médica
-Estamos perto de hospitais, clínicas e consultórios. Isso facilita a rotina de quem já leva os filhos ao pediatra ou ao fonoaudiólogo na região, e a comunicação entre profissionais quando o caso pede um cuidado conjunto.
+<!-- 2. Recepção: fotos grandes em composição assimétrica -->
+<section class="sec vc-rec-sec"><div class="wrap">
+<div class="vc-rec-cab">
+<div class="cab"><p class="sobre-k">Um universo de descobertas</p><h2>Uma experiência que começa antes da consulta</h2></div>
+<p>Na Family Tree Vila Clementino, a recepção foi projetada para despertar a imaginação e proporcionar momentos de diversão e acolhimento. Um ambiente onde as crianças podem <strong>explorar, brincar e se familiarizar com a clínica</strong> de forma leve e natural, enquanto seus familiares desfrutam de conforto e tranquilidade.</p>
+</div>
+<ul class="vc-mos">
+<li class="m1"><figure><img src="{{r}}assets/img/vila-clementino-recepcao.jpg" width="1600" height="1069" loading="lazy" alt="Recepção da Vila Clementino: casa na árvore com janelas em arco, escorregador, piscina de bolinhas, mesa de brincar e TV embaixo da casa"><figcaption>A casa na árvore</figcaption></figure></li>
+<li class="m2"><figure><img src="{{r}}assets/img/vila-clementino-balanco.jpg" width="1067" height="1600" loading="lazy" alt="Balanço de madeira com cordas cobertas de flores brancas, diante de painel iluminado com folhagens e o logo da Family Tree"><figcaption>O balanço de boas-vindas</figcaption></figure></li>
+<li class="m3"><figure><img src="{{r}}assets/img/vila-clementino-cozinha.jpg" width="1600" height="1069" loading="lazy" alt="Dentro da casa na árvore: mesa com comidinhas de madeira, torradeira e batedeira de brinquedo, vassourinhas e armário com corações"><figcaption>Dentro da casinha</figcaption></figure></li>
+<li class="m4"><figure><img src="{{r}}assets/img/vila-clementino-fantasias.jpg" width="935" height="1400" loading="lazy" alt="Arara embaixo da casa na árvore com fantasias de princesas e super-heróis"><figcaption>O cantinho das fantasias</figcaption></figure></li>
+<li class="m5"><figure><img src="{{r}}assets/img/vila-clementino-mural.jpg" width="935" height="1400" loading="lazy" alt="Corredor com parede iluminada coberta de fotos de crianças sorrindo"><figcaption>O mural de sorrisos</figcaption></figure></li>
+</ul>
+</div></section>
 
-## Fácil para famílias da zona sul
-Recebemos famílias da Vila Clementino, Moema, Vila Mariana, Chácara Klabin, Saúde, Paraíso e outros bairros.
+<!-- 3. Explore cada detalhe: pontos numerados na foto. Itens 5 e 6 trocam a foto (café e sofá não aparecem na foto da casa). -->
+<section class="sec sec-neve vc-exp-sec" id="tour"><div class="wrap">
+<div class="cab"><p class="sobre-k">Recepção interativa</p><h2>Explore cada detalhe da nossa recepção</h2></div>
+<div class="fa-cena vc-cena" data-vc-cena>
+<figure class="fa-cena-f vc-cena-f">
+<div class="vc-cena-q on" data-q="0"><img src="{{r}}assets/img/vila-clementino-casa.jpg" width="1067" height="1600" loading="lazy" alt="Casa na árvore da recepção, com escorregador à esquerda, piscina de bolinhas, mesa de brincar, TV, livros e arara de fantasias embaixo da casa">
+<button type="button" class="fa-pt" style="--x:46%;--y:22%" data-i="0" aria-label="Casa na árvore"><span>1</span></button>
+<button type="button" class="fa-pt" style="--x:10%;--y:56%" data-i="1" aria-label="Escorregador"><span>2</span></button>
+<button type="button" class="fa-pt" style="--x:30%;--y:88%" data-i="2" aria-label="Piscina de bolinhas"><span>3</span></button>
+<button type="button" class="fa-pt" style="--x:44%;--y:46%" data-i="3" aria-label="Espaço gamer"><span>4</span></button>
+</div>
+<div class="vc-cena-q" data-q="1"><img src="{{r}}assets/img/vila-clementino-cena-cafe.jpg" width="1066" height="1600" loading="lazy" alt="Bancada da recepção com máquina de café, purificador de água e xícaras, ao lado de balões coloridos">
+<button type="button" class="fa-pt" style="--x:60%;--y:52%" data-i="4" aria-label="Café e hospitalidade"><span>5</span></button>
+</div>
+<div class="vc-cena-q" data-q="2"><img src="{{r}}assets/img/vila-clementino-cena-sofa.jpg" width="1066" height="1600" loading="lazy" alt="Sofá verde da recepção diante das janelas, com poltronas de couro e a casa na árvore ao fundo">
+<button type="button" class="fa-pt" style="--x:46%;--y:70%" data-i="5" aria-label="Conforto para toda a família"><span>6</span></button>
+</div>
+</figure>
+<div class="fa-itens-w"><p class="fa-explore">Toque nos números para conhecer cada espaço.</p>
+<ol class="fa-itens">
+<li class="on"><button type="button" data-i="0" data-q="0"><span class="fa-it-n">1</span><span class="fa-it-tx"><strong>Casa na árvore</strong><span>Um universo de imaginação e descobertas, onde as crianças podem explorar, brincar e criar suas próprias aventuras enquanto se familiarizam com a clínica.</span></span></button></li>
+<li><button type="button" data-i="1" data-q="0"><span class="fa-it-n">2</span><span class="fa-it-tx"><strong>Escorregador</strong><span>Momentos de diversão que tornam a chegada à Family Tree mais descontraída, despertando a curiosidade e proporcionando experiências positivas.</span></span></button></li>
+<li><button type="button" data-i="2" data-q="0"><span class="fa-it-n">3</span><span class="fa-it-tx"><strong>Piscina de bolinhas</strong><span>Um espaço que convida à brincadeira e à interação, permitindo que as crianças aproveitem o ambiente de maneira leve e divertida.</span></span></button></li>
+<li><button type="button" data-i="3" data-q="0"><span class="fa-it-n">4</span><span class="fa-it-tx"><strong>Espaço gamer — Nintendo Switch 2</strong><span>Tecnologia e entretenimento para crianças e adolescentes, proporcionando momentos de diversão e tornando o tempo de espera mais agradável.</span></span></button></li>
+<li><button type="button" data-i="4" data-q="1"><span class="fa-it-n">5</span><span class="fa-it-tx"><strong>Café e hospitalidade</strong><span>Enquanto as crianças exploram nosso universo, os familiares podem desfrutar de um ambiente confortável, com café e chá, preparado para tornar a espera mais agradável.</span></span></button></li>
+<li><button type="button" data-i="5" data-q="2"><span class="fa-it-n">6</span><span class="fa-it-tx"><strong>Conforto para toda a família</strong><span>Uma recepção que combina arquitetura, funcionalidade e acolhimento, cuidadosamente planejada para receber crianças e seus familiares.</span></span></button></li>
+</ol></div>
+</div>
+</div></section>
 
-## Cuidados que as famílias mais procuram
-- [Primeira consulta odontopediátrica](odontopediatria/primeira-consulta)
-- [Avaliação de língua presa](odontopediatria/avaliacao-lingua-presa)
-- [Adaptação para crianças com medo](odontopediatria/adaptacao-e-medo-de-dentista)
-- [Prevenção e limpeza](prevencao-e-limpeza-infantil)
-- [Ortopedia funcional dos maxilares](odontopediatria/ortopedia-funcional-dos-maxilares)
+<!-- 4. Consultórios: destaque para a cadeira de girafa (Zoo), depois Cogumelos e aviso do 3º consultório -->
+<section class="sec vc-cons-sec" id="consultorios"><div class="wrap">
+<div class="cab"><p class="sobre-k">Estrutura clínica</p><h2>Tecnologia e cuidado em um universo infantil</h2><p>Consultórios que unem recursos odontológicos, conforto e elementos lúdicos, planejados para favorecer a adaptação e oferecer um atendimento individualizado.</p></div>
+<article class="vc-zoo" style="--tc:#c98a00;--tc2:#fff3cc">
+<figure class="vc-zoo-f"><img src="{{r}}assets/img/vila-clementino-zoo-1.jpg" width="1600" height="1069" loading="lazy" alt="Consultório Zoo: cadeira odontológica em forma de girafa amarela, refletor sobre um galho com folha, carrinho de joaninha e bichos de pelúcia, com mural de árvores ao fundo">
+<span class="vc-zoo-selo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.4 5 5.4.6-4 3.7 1.1 5.4L12 15.5l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/></svg>Destaque<br>da unidade</span>
+<figcaption><b>A cadeira odontológica de girafa</b> Um dos encantos do Consultório Zoo.</figcaption></figure>
+<div class="fa-cons-p vc-cons-p">
+<div class="fa-cons-v"><video muted loop playsinline preload="none" poster="{{r}}assets/video/vila-clementino-zoo.jpg" data-src="{{r}}assets/video/vila-clementino-zoo.mp4" aria-label="Vídeo do Consultório Zoo"></video></div>
+<div class="fa-cons-tx"><h3>Consultório Zoo</h3>
+<p>Um ambiente inspirado no universo infantil, que transforma a tradicional cadeira odontológica em um <strong>elemento de descoberta e familiarização</strong>.</p>
+<p>A proposta é aproximar a criança dos procedimentos odontológicos, unindo ludicidade, tecnologia e cuidado especializado.</p>
+<div class="fa-cons-fotos"><button type="button" data-leg="Consultório Zoo: cadeira de girafa, bancada verde-menta com armários em forma de nuvem e bichos de pelúcia"><img src="{{r}}assets/img/vila-clementino-zoo-2.jpg" width="1600" height="1069" loading="lazy" alt="Consultório Zoo: cadeira de girafa, bancada verde-menta com armários em forma de nuvem e bichos de pelúcia" class="lg"></button><button type="button" data-leg="Bancada do Consultório Zoo, com luminárias de borboleta, nuvens no teto e a girafa ao fundo"><img src="{{r}}assets/img/vila-clementino-zoo-3.jpg" width="1067" height="1600" loading="lazy" alt="Bancada do Consultório Zoo, com luminárias de borboleta, nuvens no teto e a girafa ao fundo"></button><button type="button" data-leg="Nicho iluminado com o logo da Family Tree, prateleiras de brinquedos e mesinha com cadeiras de ursinho"><img src="{{r}}assets/img/vila-clementino-brinquedos.jpg" width="1067" height="1600" loading="lazy" alt="Nicho iluminado com o logo da Family Tree, prateleiras de brinquedos e mesinha com cadeiras de ursinho"></button></div></div>
+</div>
+</article>
+<article class="fa-cons-p vc-cons-p vc-cog" style="--tc:#c0607a;--tc2:#fbe6ec">
+<div class="fa-cons-v"><video muted loop playsinline preload="none" poster="{{r}}assets/video/vila-clementino-cogumelos.jpg" data-src="{{r}}assets/video/vila-clementino-cogumelos.mp4" aria-label="Vídeo do Consultório Cogumelos"></video></div>
+<div class="fa-cons-tx"><h3>Consultório Cogumelos</h3>
+<p>Um ambiente acolhedor e funcional, preparado para atender às diferentes necessidades odontológicas das crianças, <strong>respeitando cada fase do seu desenvolvimento</strong>.</p>
+<div class="fa-cons-fotos"><button type="button" data-leg="Consultório Cogumelos: cadeira odontológica rosa, papel de parede com cogumelos e fadas, armários em forma de nuvem"><img src="{{r}}assets/img/vila-clementino-cogumelos-1.jpg" width="960" height="1280" loading="lazy" alt="Consultório Cogumelos: cadeira odontológica rosa, papel de parede com cogumelos e fadas, armários em forma de nuvem"></button><button type="button" data-leg="Cadeira odontológica diante da janela, papel de parede com cogumelos e boca gigante de brinquedo para ensinar a escovação"><img src="{{r}}assets/img/vila-clementino-cogumelos-4.jpg" width="960" height="1280" loading="lazy" alt="Cadeira odontológica diante da janela, papel de parede com cogumelos e boca gigante de brinquedo para ensinar a escovação"></button><button type="button" data-leg="Consultório Cogumelos: árvore de madeira, nuvens no teto, TV para a criança e nicho de brinquedos"><img src="{{r}}assets/img/vila-clementino-cogumelos-3.jpg" width="960" height="1280" loading="lazy" alt="Consultório Cogumelos: árvore de madeira, nuvens no teto, TV para a criança e nicho de brinquedos"></button><button type="button" data-leg="Bancada rosa com espelho em forma de gato e escovas e pastas infantis"><img src="{{r}}assets/img/vila-clementino-cogumelos-2.jpg" width="960" height="1280" loading="lazy" alt="Bancada rosa com espelho em forma de gato e escovas e pastas infantis"></button></div></div>
+</article>
+<!-- Terceiro consultório: quando estiver pronto, trocar este aviso pela apresentação do novo consultório. -->
+<aside class="vc-cresce"><span class="vc-cresce-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 2.6-6.6 7-7 0 4.4-2.6 7-7 7z"/><path d="M12 14c0-3.2-2.2-5.4-6-5.6 0 3.6 2.2 5.6 6 5.6z"/></svg></span><div><h3>Estamos crescendo para cuidar ainda melhor</h3><p>Nossa unidade está ampliando sua estrutura, com um terceiro consultório em fase final de construção, que em breve estará preparado para receber nossas famílias.</p></div></aside>
+<div class="fa-comp"><h3>O mesmo compromisso em todos os ambientes</h3><ul>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="12" rx="2.5"/><path d="M8.5 20h7M12 16.5V20"/><path d="M7.5 12.5l2.5-3 2.5 2 4-4"/></svg></i>Tecnologia odontológica</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></i>Protocolos de biossegurança</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6.2 7-6.2s6.2 2.2 7 6.2"/></svg></i>Atendimento individualizado</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i>Conforto durante a consulta</li>
+</ul></div>
+</div></section>
 
-? Qual é a estação de metrô mais próxima?
-! Hospital São Paulo.
-? Sou pediatra ou fonoaudiólogo. Como encaminho um paciente?
-! Fale com a equipe pelo WhatsApp. Com autorização da família, compartilhamos o retorno da avaliação com o profissional.
+<!-- 6. Conforto também para quem cuida -->
+<section class="sec sec-lilas vc-pais-sec"><div class="wrap vc-pais">
+<div class="vc-pais-tx">
+<div class="cab"><p class="sobre-k">Hospitalidade Family Tree</p><h2>Um espaço pensado para toda a família</h2></div>
+<p>Enquanto as crianças exploram um universo de descobertas, seus familiares encontram um ambiente <strong>acolhedor, confortável e cuidadosamente preparado</strong> para recebê-los.</p>
+<p>Da arquitetura aos pequenos detalhes, oferecemos uma experiência que valoriza o bem-estar de todos, com espaços de convivência, café e chá à disposição.</p>
+<ul class="vc-pais-l">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 9.5h11v4.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.5M9 3.5c-.8 1 .8 2 0 3M12.5 3.5c-.8 1 .8 2 0 3"/></svg></i>Café e chá à disposição</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5V10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5"/><path d="M3 13.5a1.5 1.5 0 0 1 3 0V15h12v-1.5a1.5 1.5 0 0 1 3 0V18H3zM5 18v2M19 18v2"/></svg></i>Espaços de convivência</li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg></i>Sala de amamentação</li>
+</ul>
+</div>
+<div class="vc-pais-f">
+<figure class="f1"><img src="{{r}}assets/img/vila-clementino-cafe.jpg" width="1600" height="1069" loading="lazy" alt="Recepção com sofá verde, bancada com máquina de café e purificador de água, balões coloridos e o balanço de flores ao fundo"></figure>
+<figure class="f2"><img src="{{r}}assets/img/vila-clementino-sofa.jpg" width="1600" height="1069" loading="lazy" alt="Sofá verde e poltronas de couro na recepção, diante das janelas, com a casa na árvore ao lado"></figure>
+<figure class="f3"><img src="{{r}}assets/img/vila-clementino-amamentacao.jpg" width="1600" height="1069" loading="lazy" alt="Sala de amamentação com poltrona, trocador, pia e papel de parede de flores e borboletas"><figcaption>Sala de amamentação</figcaption></figure>
+</div>
+</div></section>
+
+<!-- 7. Profissionais (a mesma equipe da Faria Lima) -->
+<section class="sec vc-eq-sec"><div class="wrap">
+<div class="cab"><p class="sobre-k">Nossa equipe</p><h2>Conheça os profissionais da Vila Clementino</h2><p>A mesma equipe da unidade Faria Lima também atende na Vila Clementino, com a mesma filosofia de cuidado em todas as etapas do tratamento.</p></div>
+<div class="equipe">{{equipe:*}}</div>
+<p class="vc-eq-obs">A agenda varia por profissional. Pelo WhatsApp, indicamos quem atende no dia e no horário de sua preferência.</p>
+</div></section>
+
+<!-- 8. Localização e facilidade de acesso -->
+<!-- Pendente: informações de estacionamento e acessibilidade (incluir em .fa-dados após confirmação). -->
+<section class="sec sec-neve fa-local-sec" id="como-chegar"><div class="wrap fa-local">
+<div class="fa-local-card">
+<p class="sobre-k">Como chegar</p>
+<h2>Cuidado especializado, perto de você</h2>
+<p>Localizada na Vila Clementino, nossa unidade possui fácil acesso para famílias da Vila Mariana, Saúde, Moema, Chácara Klabin e demais regiões de São Paulo.</p>
+<dl class="fa-dados">
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Family Tree — Vila Clementino</dt><dd>Rua Pedro de Toledo, 980<br>Conjunto 124 — São Paulo/SP</dd></div>
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="14" rx="3.5"/><path d="M5 11.5h14M8.5 21l2-3.5M15.5 21l-2-3.5"/></svg>Metrô</dt><dd>Ao lado da estação Hospital São Paulo<br><span class="vc-linha">Linha 5 — Lilás</span></dd></div>
+<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Atendimento mediante agendamento</dt><dd>Consulte os horários disponíveis com nossa equipe.</dd></div>
+</dl>
+<div class="fa-local-bt">{{btn:Quero agendar}}<a class="liga" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Pedro%20de%20Toledo%2C%20980%2C%20Vila%20Clementino%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener">Como chegar</a></div>
+<div class="fa-mapa"><iframe src="https://maps.google.com/maps?q=Rua%20Pedro%20de%20Toledo%2C%20980%2C%20Vila%20Clementino%2C%20S%C3%A3o%20Paulo&amp;z=16&amp;output=embed" title="Mapa da unidade Vila Clementino" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div>
+<div class="fa-bairros">
+<div class="cab"><h3>Perto de onde sua família vive</h3><p>Ao lado do metrô e no caminho de quem vem da Vila Mariana, de Moema, da Saúde e da Chácara Klabin.</p></div>
+<div class="fa-radar" aria-hidden="true">
+<span class="fa-onda"></span><span class="fa-onda o2"></span><span class="fa-onda o3"></span>
+<span class="fa-centro"><img src="{{r}}assets/img/icone.webp" alt="" width="40" height="40"></span>
+<span class="fa-b" style="--x:24%;--y:20%">Vila Mariana</span>
+<span class="fa-b" style="--x:78%;--y:22%">Chácara Klabin</span>
+<span class="fa-b c" style="--x:50%;--y:72%">Vila Clementino</span>
+<span class="fa-b vc-b-metro" style="--x:50%;--y:30%">Metrô Hospital São Paulo</span>
+<span class="fa-b" style="--x:18%;--y:56%">Moema</span>
+<span class="fa-b" style="--x:82%;--y:62%">Saúde</span>
+</div>
+<p class="fa-radar-l">Vila Clementino, Vila Mariana, Moema, Saúde e Chácara Klabin. Esquema ilustrativo, fora de escala.</p>
+</div>
+</div></section>
+
+<!-- 9. Encerramento -->
+<section class="final vc-final"><div class="wrap">
+<p class="vc-final-k">Family Tree <span aria-hidden="true">•</span> Vila Clementino</p>
+<h2>Um novo jeito de viver a odontologia infantil.</h2>
+<p>Conheça uma clínica onde o cuidado especializado, o acolhimento e o universo infantil se encontram para transformar a experiência de ir ao dentista.</p>
+{{btn:Quero agendar na Vila Clementino}}
+<p class="final-obs"><a href="{{r}}atendimento-particular/">Atendimento particular</a>, com emissão de nota fiscal para solicitação de reembolso.</p>
+</div></section>
