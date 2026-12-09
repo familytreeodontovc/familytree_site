@@ -240,9 +240,9 @@ rel: odontopediatria/nascimento-primeiros-dentes, odontopediatria/avaliacao-ling
 ? O bebê pode mamar durante a consulta?
 ! Pode. A mamada, inclusive, ajuda na avaliação quando há queixa de pega ou sucção.
 ? Desde quando usar creme dental com flúor?
-! Desde o primeiro dente, em quantidade equivalente a um grão de arroz cru. Na consulta, mostramos como fazer.
-? Chupeta e mamadeira prejudicam os dentes?
-! O uso prolongado pode interferir na mordida e no desenvolvimento dos maxilares, e a mamadeira com açúcar à noite aumenta o risco de cárie. Na consulta, orientamos como e quando fazer a retirada, respeitando a rotina da família.
+! Desde o primeiro dentinho, deve-se utilizar creme dental com flúor. Até os 3 anos, a quantidade indicada é equivalente a meio grão de arroz cru. Essa quantidade varia de acordo com a idade da criança. Durante a consulta, orientamos a quantidade ideal e demonstramos como realizar a escovação corretamente.
+? A chupeta e a mamadeira podem influenciar o desenvolvimento da criança?
+! O uso prolongado e frequente da chupeta e da mamadeira pode interferir no desenvolvimento das estruturas da boca e da face, favorecendo alterações na mordida, no posicionamento dos dentes, na musculatura oral e até na fala. Também pode influenciar o padrão de deglutição e a respiração. Por isso, é importante orientar o momento adequado para a retirada, respeitando o desenvolvimento e a individualidade de cada criança.
 
 === odontopediatria/nascimento-primeiros-dentes
 tipo: servico
@@ -336,8 +336,8 @@ rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, odont
 <div class="cab"><p class="sobre-k">Passo a passo</p><h2>Como escovar os primeiros dentes</h2><p>A escovação começa assim que nasce o primeiro dente. Uma rotina simples, feita com calma, já faz diferença.</p></div>
 <ol class="nd-passos">
 <li><b>Escolha a escova</b><span>Infantil, de cerdas macias e cabeça pequena.</span></li>
-<li><b>Coloque o creme dental</b><span>Com flúor, na quantidade de um grão de arroz cru.</span></li>
-<li><b>Escove com delicadeza</b><span>Em todas as faces dos dentes e na gengiva ao redor, com o bebê em posição confortável.</span></li>
+<li><b>Coloque o creme dental</b><span>Com flúor, na quantidade de meio grão de arroz cru.</span></li>
+<li><b>Escove com delicadeza</b><span>Em todas as faces dos dentes, com o bebê em posição confortável.</span></li>
 <li><b>Repita duas vezes ao dia</b><span>Com atenção especial à escovação antes de dormir.</span></li>
 </ol>
 </div></section>
@@ -402,7 +402,7 @@ rel: odontopediatria/primeira-consulta-bebe, prevencao-e-limpeza-infantil, odont
 ? Quando começar a escovar os dentes do bebê?
 ! A escovação deve começar assim que nascer o primeiro dente, utilizando uma escova de cerdas macias e uma pequena quantidade de creme dental fluoretado.
 ? Bebês podem usar pasta de dente com flúor?
-! Sim. O creme dental fluoretado é recomendado desde o primeiro dente, em quantidade adequada à idade, equivalente a um pequeno grão de arroz cru para bebês.
+! Sim. O creme dental fluoretado é recomendado desde o primeiro dente, em quantidade adequada à idade, equivalente a meio grão de arroz cru para bebês.
 ? Meu bebê tem um ano e ainda não tem dentes. É normal?
 ! O ritmo de desenvolvimento pode variar. Entretanto, recomendamos uma avaliação odontopediátrica até o primeiro ano de vida, mesmo que nenhum dente tenha nascido.
 ? Quantos dentes de leite uma criança tem?
@@ -1187,7 +1187,7 @@ rel: odontopediatria/primeira-consulta, odontopediatria/tratamento-de-caries, od
 ? De quanto em quanto tempo devo levar meu filho ao dentista?
 ! Em geral a cada seis meses. Quem tem maior risco de cárie, usa aparelho ou tem dificuldade de higiene pode precisar de retornos a cada três ou quatro meses. Essa decisão é clínica e revisada a cada visita.
 ? O creme dental infantil deve ter flúor?
-! Sim, desde o primeiro dente, em quantidade pequena: um grão de arroz cru para bebês e uma ervilha quando a criança já sabe cuspir.
+! Sim, desde o primeiro dente, em quantidade pequena: meio grão de arroz cru para bebês e uma ervilha quando a criança já sabe cuspir.
 ? Dente de leite também precisa de limpeza?
 ! Sim. Os dentes de leite guardam espaço para os permanentes, participam da fala e da mastigação e podem doer e infeccionar.
 ? Até que idade a criança precisa de ajuda para escovar?

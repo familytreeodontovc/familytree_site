@@ -719,3 +719,34 @@
       el.textContent = '0'; requestAnimationFrame(passo); }, .6);
   });
 })();
+
+// Central de conhecimento (artigos ce-): índice aberto no computador, seção atual destacada e barra de leitura
+(() => {
+  const art = document.querySelector('.ce'); if (!art) return;
+  const ind = document.querySelector('.ce-indice'), mq = matchMedia('(min-width:1000px)');
+  if (ind) { const ajusta = () => { if (mq.matches) ind.open = true; }; ajusta(); mq.addEventListener('change', ajusta);
+    ind.addEventListener('click', e => { if (e.target.closest('a') && !mq.matches) ind.open = false; }); }
+  const links = [...document.querySelectorAll('.ce-indice a')], alvos = links.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  const prog = document.querySelector('.ce-prog');
+  let pend = false;
+  const atualiza = () => { pend = false;
+    const txt = document.querySelector('.ce-texto'), b = txt.getBoundingClientRect(), h = innerHeight;
+    if (prog) prog.style.setProperty('--p', Math.min(1, Math.max(0, (h * .35 - b.top) / (b.height - h * .35))).toFixed(3));
+    let at = -1; alvos.forEach((el, i) => { if (el.getBoundingClientRect().top < 140) at = i; });
+    links.forEach((a, i) => a.classList.toggle('aqui', i === at));
+  };
+  addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(atualiza); } }, { passive: true });
+  atualiza();
+})();
+
+// Artigo TEA: imprime só a sequência visual "Minha visita ao dentista"
+(() => {
+  const b = document.querySelector('[data-sv-imprimir]');
+  if (!b) return;
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.sv img').forEach(i => { i.loading = 'eager'; });
+    document.body.classList.add('sv-imprime');
+    setTimeout(() => window.print(), 150);
+  });
+  addEventListener('afterprint', () => document.body.classList.remove('sv-imprime'));
+})();
