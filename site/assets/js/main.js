@@ -82,7 +82,7 @@
         ['Avaliação odontológica', 'family-tree-studio', 'Uma avaliação completa da saúde bucal, com planejamento personalizado de acordo com suas necessidades, expectativas e objetivos.'],
         ['Prevenção e limpeza', 'family-tree-studio', 'Cuidados periódicos para preservar a saúde dos dentes e gengivas, prevenir doenças bucais e manter um sorriso saudável.'],
         ['Odontologia estética', 'family-tree-studio', 'Tratamentos que buscam valorizar a harmonia, a naturalidade e a beleza do sorriso, respeitando as características individuais de cada paciente.'],
-        ['Invisalign®', 'family-tree-studio', 'Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.'],
+        ['Invisalign®', 'invisalign', 'Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.'],
         ['Cirurgias odontológicas', 'family-tree-studio', 'Procedimentos cirúrgicos conduzidos com planejamento individualizado, atenção ao conforto e acompanhamento profissional.'],
         ['Reabilitação oral', 'family-tree-studio', 'Tratamentos personalizados que buscam restabelecer a função mastigatória, a saúde bucal e a harmonia do sorriso.']]
     };
@@ -109,7 +109,7 @@
       N[quem].forEach(([t, s, d], i) => {
         const it = document.createElement('div'), id = `nec-${quem}-${i}`;
         it.className = 'nec-it'; it.style.setProperty('--i', i);
-        it.innerHTML = `<button type="button" class="nec" aria-expanded="false" aria-controls="${id}"><b class="nec-n">${i + 1}</b><span></span>${seta}<em class="nec-onda" aria-hidden="true"></em></button><div class="nec-pn" id="${id}" role="region"><div class="nec-in"><span class="nec-ic" aria-hidden="true">${icone}</span><p></p><div class="acoes"></div></div></div>`;
+        it.innerHTML = `<button type="button" class="nec" aria-expanded="false" aria-controls="${id}"><b class="nec-n" aria-hidden="true"></b><span></span>${seta}<em class="nec-onda" aria-hidden="true"></em></button><div class="nec-pn" id="${id}" role="region"><div class="nec-in"><span class="nec-ic" aria-hidden="true">${icone}</span><p></p><div class="acoes"></div></div></div>`;
         $('.nec span', it).textContent = t; $('p', it).textContent = d; $('.nec-pn', it).setAttribute('aria-label', t);
         const w = btn0.cloneNode(true); w.href = wa(`Olá! Estou no site e gostaria de falar sobre: ${t}.`);
         const l = document.createElement('a'); l.className = 'liga'; l.href = ir(root + s + '/'); l.textContent = 'Saiba como funciona';
@@ -399,7 +399,8 @@
       if (k) m.push('', d.intro || 'Tenho percebido:', ...on.map(b => '• ' + (b.querySelector('b') || b).textContent.trim()));
       if (btn) btn.href = 'https://wa.me/5511975758205?text=' + encodeURIComponent(m.join('\n'));
     };
-    bs.forEach(b => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); atualiza(); }));
+    // data-ex: opções que se excluem (ex.: comunicação verbal ou não verbal); marcar uma desmarca a outra
+    bs.forEach(b => b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; if (on && b.dataset.ex) bs.forEach(o => { if (o !== b && o.dataset.ex === b.dataset.ex) o.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', on); atualiza(); }));
   }
 
   // O que avaliamos: a linha se completa e os itens acendem conforme a rolagem
@@ -778,4 +779,24 @@
     if (!('IntersectionObserver' in window)) { carrega(); return; }
     new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { carrega(); if (!parou) toca(v); } else v.pause(); }), { threshold: .35 }).observe(v);
   });
+})();
+
+/* Tecnologia e inovação: índice que acompanha a rolagem, entrada das tecnologias e pausa dos desenhos com "reduzir movimento" */
+(() => {
+  const sec = document.querySelector('.tn-tec-sec');
+  if (!sec) return;
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calmo) document.querySelectorAll('.tn-heroi-svg').forEach(s => s.pauseAnimations && s.pauseAnimations());
+  if (!('IntersectionObserver' in window)) return;
+  const tecs = [...sec.querySelectorAll('.tn-tec')], links = [...sec.querySelectorAll('.tn-ind a')];
+  if (!calmo) {
+    sec.classList.add('tn-js');
+    const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -8% 0px' });
+    tecs.forEach(t => o.observe(t));
+  }
+  const ind = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  tecs.forEach(t => ind.observe(t));
 })();

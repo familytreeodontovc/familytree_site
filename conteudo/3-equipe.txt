@@ -106,7 +106,7 @@ servicos: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcion
 tipo: prof
 nome: Dra. Flávia Caires
 crosp: 116023
-foto: equipe-flavia-caires.webp
+foto: equipe-flavia-caires.png
 area: Ortodontia e Invisalign®
 cat: orto adultos
 resumo: Atua em ortodontia, ortopedia facial e tratamentos com Invisalign® para crianças, adolescentes e adultos.
@@ -115,15 +115,17 @@ servicos: invisalign, odontopediatria/ortodontia-infantil, odontopediatria/ortop
 - Cirurgiã-dentista pela USP
 - Bolsa mérito acadêmico USP/Universidade do Porto
 - Ortodontia e Ortopedia Facial pela USP Bauru
+- Invisalign® Doctor
 
 === equipe/gil
 tipo: prof
 nome: Dr. Gil
 crosp:
-foto:
+foto: equipe-gil.jpg
+moldura: studio
 area: Tratamento de canal de maior complexidade
-cat: endo
-resumo: Tratamentos de canal de maior complexidade em dentes de leite e em pacientes jovens.
+cat: endo adultos
+resumo: Tratamentos de canal de maior complexidade em dentes de leite e em pacientes jovens. Atende também adultos.
 servicos: odontopediatria/tratamento-de-canal-infantil
 ---
 

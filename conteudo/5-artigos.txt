@@ -295,7 +295,7 @@ img: faria-lima-consultorio-1a.jpg|Consultório infantil da Family Tree, com a c
 legenda: Consultório infantil da Family Tree, na unidade Faria Lima.
 wa: Olá! Li o artigo sobre como preparar uma criança autista para ir ao dentista e gostaria de conversar sobre o atendimento do meu filho.
 revisor: adriana-esteves
-rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica, prevencao-e-limpeza-infantil, odontopediatria/tratamento-de-caries, equipe, estrutura-e-espaco
+rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica, prevencao-e-limpeza-infantil, odontopediatria/tratamento-de-caries, equipe, unidades
 refs: American Academy of Pediatric Dentistry. Behavior guidance for the pediatric dental patient. The Reference Manual of Pediatric Dentistry.|https://www.aapd.org/research/oral-health-policies--recommendations/behavior-guidance-for-the-pediatric-dental-patient/; American Academy of Pediatric Dentistry. Nonpharmacological behavior guidance for the pediatric dental patient. Diretriz de prática clínica, 2023.|https://www.aapd.org/globalassets/media/policies_guidelines/g_behaviorguidance.pdf; Sensory adaptations to improve physiological and behavioral distress during dental visits in autistic children: a randomized crossover trial. JAMA Network Open, 2023, 6(6), e2316346.|https://pmc.ncbi.nlm.nih.gov/articles/PMC10238943/; Ministério da Saúde. Guia de atenção à saúde bucal da pessoa com deficiência. Brasília, 2019.|https://site.crosp.org.br/uploads/paginas/2c5dae09169f85536fef9ab9e70b0a76.pdf; National Autistic Society. Going to the dentist.|https://www.autism.org.uk/advice-and-guidance/physical-health/going-to-the-dentist; NHS England. Clinical standard: oral healthcare for autistic children and young people and/or those with a learning disability.|https://www.england.nhs.uk/publication/clinical-standard-oral-healthcare-for-autistic-children-and-young-people-and-or-those-with-a-learning-disability/
 ---
 > Converse antes com a equipe sobre a comunicação, as sensibilidades e as experiências anteriores do seu filho, prepare a visita com fotos e histórias sociais e aceite um avanço gradual. A primeira consulta pode ser dedicada apenas a conhecer o lugar e as pessoas.
@@ -337,7 +337,7 @@ Conte como ele se comunica, quais estímulos costumam causar desconforto, quais 
 Essas informações ajudam a equipe a planejar o atendimento e identificar possíveis adaptações necessárias.
 
 ### 2. Apresente o ambiente antes da consulta
-Mostrar fotografias e vídeos da clínica, dos consultórios e dos profissionais pode ajudar a criança a conhecer antecipadamente o local que irá visitar. Você pode usar as fotos da nossa [estrutura](estrutura-e-espaco) e da [nossa equipe](equipe).
+Mostrar fotografias e vídeos da clínica, dos consultórios e dos profissionais pode ajudar a criança a conhecer antecipadamente o local que irá visitar. Você pode usar as fotos das nossas [unidades](unidades) e da [nossa equipe](equipe).
 
 Para crianças que se beneficiam da previsibilidade, essa familiarização pode contribuir para reduzir a ansiedade diante de um ambiente desconhecido.
 
@@ -618,7 +618,7 @@ Apresente a visita como parte dos cuidados com a saúde, sem transformá-la em u
 Contar os dentes de um boneco, usar um espelho, examinar os dentes dos pais ou fazer de conta que está em um consultório aproximam a criança desse universo de forma lúdica. O objetivo é despertar curiosidade e familiaridade, sem pressioná-la a repetir o que se espera na consulta.
 
 ### 3. Mostre fotografias e vídeos da clínica
-Conhecer o ambiente antes da visita ajuda algumas crianças a se sentirem mais seguras. Mostrar a recepção, os consultórios, os espaços de brincar e os profissionais dá à criança uma referência visual. Na Family Tree, as famílias podem conhecer [a nossa estrutura](estrutura-e-espaco) em fotos e vídeos antes da primeira consulta.
+Conhecer o ambiente antes da visita ajuda algumas crianças a se sentirem mais seguras. Mostrar a recepção, os consultórios, os espaços de brincar e os profissionais dá à criança uma referência visual. Na Family Tree, as famílias podem conhecer [as nossas unidades](unidades) em fotos e vídeos antes da primeira consulta.
 
 ### 4. Escolha um horário adequado à rotina
 Sempre que possível, agende a consulta em um período em que a criança esteja descansada e confortável. Horários próximos à soneca, momentos de fome ou de maior cansaço dificultam a adaptação.

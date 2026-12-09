@@ -1,44 +1,307 @@
 === invisalign
 tipo: servico
-marca: studio
-fase: Para adolescentes e adultos
+marca: odonto
+fase: Para crianças, adolescentes e adultos
+topo: proprio
+final: nao
 nome: Invisalign®
-resumo: Ortodontia com alinhadores transparentes, escaneamento intraoral e planejamento digital, aliando discrição, conforto e tecnologia.
+resumo: Alinhadores transparentes, removíveis e personalizados, com escaneamento iTero e planejamento digital, para crianças, adolescentes e adultos.
 pontos: Discrição|Alinhadores transparentes e removíveis, que quase não aparecem.; Planejamento digital|Escaneamento iTero e simulação da movimentação dos dentes.; Acompanhamento ortodôntico|Consultas periódicas com ortodontista até a contenção.
-title: Invisalign® em São Paulo para adolescentes e adultos | Family Tree
-desc: Invisalign® em São Paulo para adolescentes e adultos, com escaneamento intraoral iTero, planejamento digital e acompanhamento ortodôntico. Faria Lima e Vila Clementino.
-h1: Invisalign®
-lead: Alinhadores transparentes e removíveis, com planejamento digital e acompanhamento ortodôntico.
-img: estrutura-tecnologia.png|Dentista faz escaneamento intraoral iTero em uma menina
-wa: Olá! Gostaria de informações sobre o tratamento com Invisalign®.
+title: Invisalign em São Paulo | Family Tree Odontologia
+desc: Conheça o tratamento Invisalign na Family Tree. Alinhadores transparentes para crianças, adolescentes e adultos, com planejamento digital e tecnologia iTero.
+h1: Invisalign® para crianças, adolescentes e adultos
+lead: Alinhadores transparentes, removíveis e personalizados para cada sorriso, com planejamento digital e tecnologia iTero.
+img: studio-home.jpg|Paciente adulta sorrindo
+wa: Olá! Gostaria de agendar uma avaliação para o tratamento com Invisalign®.
 equipe: flavia-caires, juliana-camargo
-rel: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, odontopediatria/estetica-dentaria-infantil
+rel: odontopediatria/ortodontia-infantil, odontopediatria/ortopedia-funcional-dos-maxilares, family-tree-studio
 ---
-> Invisalign® é um sistema de alinhadores transparentes e removíveis, trocados em sequência para movimentar os dentes. A indicação depende da avaliação ortodôntica, e o resultado depende do uso diário, em geral de 20 a 22 horas.
+<!-- Página com layout próprio (topo: proprio, final: nao, prefixo iv- no CSS/JS; a seção do iTero reaproveita or-it e or-scan da ortodontia infantil). Perguntas frequentes no fim, no formato ? / ! -->
+<!-- Identidade: mais sofisticada, tecnológica e comercial que as páginas de odontopediatria. Fundos claros, fotos grandes, poucos elementos lúdicos; fundo escuro só na seção do iTero. Pilares: saúde, funcionalidade e estética. -->
+<!-- SEO: palavra-chave principal "Invisalign São Paulo". Secundárias: Invisalign Faria Lima, Invisalign Vila Clementino, Invisalign infantil, Invisalign First, aparelho invisível, alinhadores transparentes. -->
+<!-- Fotos pendentes: (1) topo: foto grande e em alta resolução de paciente sorrindo com alinhador (imagem oficial autorizada da Invisalign ou produzida para a Family Tree); (2) seção "O que é": foto em alta dos alinhadores originais (troque o desenho .iv-alin por <img>); (3) fases da vida: uma foto por fase (troque cada .iv-fase-arte por <img>); (4) fotos reais do iTero da clínica. -->
 
-Os alinhadores permitem comer, escovar os dentes e usar fio dental normalmente, porque são retirados nesses momentos. Por serem transparentes, são discretos, o que agrada tanto adolescentes quanto adultos.
+<!-- 1. Abertura -->
+<section class="heroi iv-heroi">
+<div class="wrap heroi-in iv-heroi-in">
+<div class="heroi-tx iv-heroi-tx">{{migas}}
+<h1><span class="iv-h1-k">Invisalign® para crianças, adolescentes e adultos</span>Transforme seu sorriso. <span class="iv-h1-b">Sem mudar seu estilo de vida.</span></h1>
+<p class="lead">Alinhadores <strong>transparentes, removíveis e personalizados</strong> para cada sorriso. Tecnologia e planejamento digital para o tratamento ortodôntico de crianças, adolescentes e adultos.</p>
+<div class="acoes">{{btn:Quero transformar meu sorriso}}<a class="liga" href="#itero">Conheça a avaliação digital</a></div>
+<p class="iv-local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span><a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a> · São Paulo</span></p>
+</div>
+<figure class="iv-heroi-f">
+<img src="{{r}}assets/img/studio-home.jpg" alt="Paciente adulta sorrindo, com a mão no rosto" width="433" height="535" fetchpriority="high">
+<figcaption class="iv-vidro iv-vidro-a"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></i><span><b>Escaneamento 3D</b><small>Scanner intraoral iTero™</small></span></figcaption>
+<p class="iv-vidro iv-vidro-b" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/></svg></i><span><b>Alinhadores</b><small>transparentes e removíveis</small></span></p>
+</figure>
+</div>
+<div class="wrap"><ul class="iv-difs" aria-label="Diferenciais">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2.5"/><path d="M8 20.5h8M12 16.5v4"/><path d="M7 12.5c1.8-3 3.6-3 5-1.4s3.2 1.6 5-1.6"/></svg>Planejamento digital</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9c2.5 7.2 14.5 7.2 17 0"/><path d="M6.5 10c2.2 4.6 8.8 4.6 11 0"/><path d="M18.5 2.5l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z"/></svg>Alinhadores discretos</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>Tratamento personalizado</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="9" r="2.3"/><circle cx="17" cy="7" r="3"/><path d="M3 19c.5-3 2-4.6 4-4.6s3.5 1.6 4 4.6M11.5 19c.6-3.8 2.8-6 5.5-6s4.9 2.2 5.5 6"/></svg>Para diferentes idades</li>
+</ul></div>
+</section>
 
-## Como funciona
-1. **Avaliação.** Dentes, mordida, gengiva e objetivos.
-2. **Escaneamento iTero.** Registro digital da boca, sem moldagem com massa na maioria dos casos.
-3. **Planejamento digital.** A ortodontista define a sequência de movimentos e você visualiza a previsão do tratamento.
-4. **Alinhadores e retornos.** Acompanhamento periódico até a fase de contenção.
+<!-- 2. O que é Invisalign -->
+<section class="sec iv-oq"><div class="wrap iv-oq-in">
+<div class="iv-oq-tx">
+<div class="cab"><p class="iv-k">Ortodontia com tecnologia</p><h2>Uma maneira diferente de alinhar os dentes</h2></div>
+<p>O <strong>Invisalign®</strong> é um sistema de alinhadores transparentes e removíveis, desenvolvidos individualmente para movimentar os dentes de maneira <strong>gradual e planejada</strong>.</p>
+<p>Diferentemente dos aparelhos ortodônticos convencionais, o tratamento utiliza uma <strong>sequência de alinhadores personalizados</strong>, produzidos a partir de um planejamento digital.</p>
+<p>Uma alternativa que combina estética, praticidade e tecnologia, respeitando as necessidades de cada paciente.</p>
+<ul class="iv-pil" aria-label="Os três pilares do tratamento"><li><b>Saúde</b><span>Dentes e gengivas preservados</span></li><li><b>Funcionalidade</b><span>Mordida e mastigação</span></li><li><b>Estética</b><span>Harmonia do sorriso</span></li></ul>
+</div>
+<figure class="iv-alin">
+<svg viewBox="0 0 400 300" role="img" aria-label="Ilustração de um alinhador transparente sobre a arcada dentária">
+<defs>
+<radialGradient id="ivAlinFundo" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eef6"/></radialGradient>
+<linearGradient id="ivAlinCasca" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".45" stop-color="#d7ecf4" stop-opacity=".45"/><stop offset="1" stop-color="#b9d6e6" stop-opacity=".7"/></linearGradient>
+<linearGradient id="ivAlinDente" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ecebf1"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#ivAlinFundo)"/>
+<ellipse cx="200" cy="262" rx="150" ry="14" fill="#5C3D67" opacity=".07"/>
+<g transform="translate(0 22)">
+<path d="M74 182A132 180 0 0 1 326 182" fill="none" stroke="#d8d4e2" stroke-width="50" stroke-linecap="round" opacity=".55"/>
+<g class="iv-alin-d" fill="url(#ivAlinDente)" stroke="#c9c2d4" stroke-width="1.4">
+<g transform="translate(183.5 53.4) rotate(170.2)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g>
+<g transform="translate(216.5 53.4) rotate(9.8)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g>
+<g transform="translate(155.5 62.5) rotate(154)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g>
+<g transform="translate(244.5 62.5) rotate(26)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g>
+<g transform="translate(132.8 77) rotate(141.1)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g>
+<g transform="translate(267.2 77) rotate(38.9)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g>
+<g transform="translate(113.6 95.9) rotate(130.2)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g>
+<g transform="translate(286.4 95.9) rotate(49.8)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g>
+<g transform="translate(98.5 117) rotate(121.4)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g>
+<g transform="translate(301.5 117) rotate(58.6)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g>
+<g transform="translate(84.6 144.7) rotate(112.1)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g>
+<g transform="translate(315.4 144.7) rotate(67.9)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g>
+<g transform="translate(74.1 178) rotate(103)"><rect x="-15.5" y="-15" width="31" height="30" rx="9"/></g>
+<g transform="translate(325.9 178) rotate(77)"><rect x="-15.5" y="-15" width="31" height="30" rx="9"/></g>
+</g>
+<path class="iv-alin-casca" d="M74 182A132 180 0 0 1 326 182" fill="none" stroke="url(#ivAlinCasca)" stroke-width="44" stroke-linecap="round"/>
+<path d="M60 176A146 194 0 0 1 340 176" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+<path d="M90 186A116 164 0 0 1 310 186" fill="none" stroke="#a9c9dc" stroke-width="1.4" stroke-linecap="round" opacity=".8"/>
+<path class="iv-alin-brilho" d="M150 44c18-9 52-11 74-4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
+<figcaption>Alinhadores produzidos sob medida, em sequência, a partir do planejamento digital.</figcaption>
+</figure>
+</div></section>
 
-## Para quem
-- Adolescentes, com acompanhamento do uso e da higiene.
-- Adultos que buscam um tratamento discreto.
-- Diferentes problemas de alinhamento e de mordida, conforme avaliação.
+<!-- 3. Invisalign para cada fase da vida -->
+<section class="sec iv-fases-sec" id="fases"><div class="wrap">
+<div class="cab iv-cab-c"><p class="iv-k">Para cada fase da vida</p><h2>Invisalign® para crianças, adolescentes e adultos</h2><p>O tratamento pode acompanhar diferentes fases do desenvolvimento, sempre a partir de uma avaliação ortodôntica.</p></div>
+<div class="iv-fases">
+<article class="iv-fase">
+<div class="iv-fase-arte" aria-hidden="true"><svg viewBox="60 30 280 190"><path class="iv-fa-g" d="M98.5 125A132 180 0 0 1 301.5 125"/><g class="iv-fa-d"><g transform="translate(183.5 53.4) rotate(170.2)"><rect x="-13" y="-10" width="26" height="20" rx="7"/></g><g transform="translate(216.5 53.4) rotate(9.8)"><rect x="-13" y="-10" width="26" height="20" rx="7"/></g><g transform="translate(155.5 62.5) rotate(154)"><rect x="-10" y="-8.5" width="20" height="17" rx="6"/></g><g transform="translate(244.5 62.5) rotate(26)"><rect x="-10" y="-8.5" width="20" height="17" rx="6"/></g><g transform="translate(132.8 77) rotate(141.1)"><rect x="-10" y="-10" width="20" height="20" rx="8"/></g><g transform="translate(267.2 77) rotate(38.9)"><rect x="-10" y="-10" width="20" height="20" rx="8"/></g><g transform="translate(113.6 95.9) rotate(130.2)"><rect x="-10" y="-11" width="20" height="22" rx="8"/></g><g transform="translate(286.4 95.9) rotate(49.8)"><rect x="-10" y="-11" width="20" height="22" rx="8"/></g><g transform="translate(98.5 120) rotate(121.4)"><rect x="-11" y="-12.5" width="22" height="25" rx="8"/></g><g transform="translate(301.5 120) rotate(58.6)"><rect x="-11" y="-12.5" width="22" height="25" rx="8"/></g></g><path class="iv-fa-c" d="M98.5 125A132 180 0 0 1 301.5 125"/></svg><span class="iv-fase-id">6 a 10 anos</span></div>
+<div class="iv-fase-tx"><p class="iv-k">Infância</p><h3>Invisalign First®</h3><p>Desenvolvido especialmente para crianças em fase de crescimento e troca dentária, geralmente entre 6 e 10 anos.</p><p>Pode auxiliar no tratamento de determinadas alterações ortodônticas desde a infância, quando existe indicação clínica.</p><a class="iv-seta" href="{{r}}odontopediatria/ortodontia-infantil/">Ortodontia infantil e adolescente</a></div>
+</article>
+<article class="iv-fase">
+<div class="iv-fase-arte" aria-hidden="true"><svg viewBox="60 30 280 190"><path class="iv-fa-g" d="M84.6 150A132 180 0 0 1 315.4 150"/><g class="iv-fa-d"><g transform="translate(183.5 53.4) rotate(170.2)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g><g transform="translate(216.5 53.4) rotate(9.8)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g><g transform="translate(155.5 62.5) rotate(154)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g><g transform="translate(244.5 62.5) rotate(26)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g><g transform="translate(132.8 77) rotate(141.1)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g><g transform="translate(267.2 77) rotate(38.9)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g><g transform="translate(113.6 95.9) rotate(130.2)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g><g transform="translate(286.4 95.9) rotate(49.8)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g><g transform="translate(98.5 117) rotate(121.4)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g><g transform="translate(301.5 117) rotate(58.6)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g><g transform="translate(84.6 144.7) rotate(112.1)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g><g transform="translate(315.4 144.7) rotate(67.9)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g></g><path class="iv-fa-c" d="M84.6 150A132 180 0 0 1 315.4 150"/></svg><span class="iv-fase-id">Adolescência</span></div>
+<div class="iv-fase-tx"><p class="iv-k">Adolescência</p><h3>Invisalign® para adolescentes</h3><p>Uma opção de tratamento que acompanha uma fase marcada por descobertas, mudanças e novas experiências.</p><p>Alinhadores discretos e removíveis que podem se integrar à rotina escolar, às atividades esportivas e à vida social.</p><a class="iv-seta" href="#comparar">Invisalign ou aparelho fixo?</a></div>
+</article>
+<article class="iv-fase">
+<div class="iv-fase-arte" aria-hidden="true"><svg viewBox="60 30 280 190"><path class="iv-fa-g" d="M74 182A132 180 0 0 1 326 182"/><g class="iv-fa-d"><g transform="translate(183.5 53.4) rotate(170.2)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g><g transform="translate(216.5 53.4) rotate(9.8)"><rect x="-15" y="-11" width="30" height="22" rx="6"/></g><g transform="translate(155.5 62.5) rotate(154)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g><g transform="translate(244.5 62.5) rotate(26)"><rect x="-12" y="-9.5" width="24" height="19" rx="6"/></g><g transform="translate(132.8 77) rotate(141.1)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g><g transform="translate(267.2 77) rotate(38.9)"><rect x="-12.5" y="-12" width="25" height="24" rx="9"/></g><g transform="translate(113.6 95.9) rotate(130.2)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g><g transform="translate(286.4 95.9) rotate(49.8)"><rect x="-12" y="-12.5" width="24" height="25" rx="9"/></g><g transform="translate(98.5 117) rotate(121.4)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g><g transform="translate(301.5 117) rotate(58.6)"><rect x="-11.5" y="-13" width="23" height="26" rx="9"/></g><g transform="translate(84.6 144.7) rotate(112.1)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g><g transform="translate(315.4 144.7) rotate(67.9)"><rect x="-17" y="-16.5" width="34" height="33" rx="9"/></g><g transform="translate(74.1 178) rotate(103)"><rect x="-15.5" y="-15" width="31" height="30" rx="9"/></g><g transform="translate(325.9 178) rotate(77)"><rect x="-15.5" y="-15" width="31" height="30" rx="9"/></g></g><path class="iv-fa-c" d="M74 182A132 180 0 0 1 326 182"/></svg><span class="iv-fase-id">Vida adulta</span></div>
+<div class="iv-fase-tx"><p class="iv-k">Vida adulta</p><h3>Invisalign® para adultos</h3><p>Tratamento ortodôntico que combina estética, funcionalidade e praticidade.</p><p>Uma alternativa para quem deseja melhorar o alinhamento dos dentes sem utilizar os tradicionais bráquetes metálicos.</p><a class="iv-seta" href="{{r}}family-tree-studio/">Family Tree Studio</a></div>
+</article>
+</div>
+<p class="iv-nota">A indicação do Invisalign First® considera a fase de desenvolvimento dentário, e não somente a idade cronológica.</p>
+</div></section>
 
-Alguns casos são mais previsíveis com aparelho fixo, e isso é dito com clareza na avaliação. Saiba mais sobre a [ortodontia](odontopediatria/ortodontia-infantil).
+<!-- 4. Por que escolher Invisalign -->
+<section class="sec iv-bens-sec"><div class="wrap">
+<div class="cab iv-cab-c"><p class="iv-k">Benefícios</p><h2>Por que escolher Invisalign®?</h2></div>
+<ul class="iv-bens">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg><h3>Discrição</h3><p>Alinhadores transparentes que interferem pouco na aparência do sorriso.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M7 10v11"/><path d="M17 21V3c-2.2 1.2-3.5 4-3.5 7.5 0 1.8 1.2 3 3.5 3"/></svg><h3>Liberdade na alimentação</h3><p>Retire os alinhadores durante as refeições e mantenha seus hábitos alimentares.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><h3>Conforto</h3><p>Alinhadores personalizados, sem os fios e bráquetes dos aparelhos convencionais.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 14.5 9.5"/><rect x="13" y="3.5" width="8" height="5" rx="1.5" transform="rotate(45 17 6)"/><path d="M15 5.5l1-1M16.8 7.3l1-1M18.6 9.1l1-1"/></svg><h3>Facilidade na higiene</h3><p>A remoção dos alinhadores facilita a escovação e o uso do fio dental.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2.5"/><path d="M8 20.5h8M12 16.5v4"/><path d="M7 12.5c1.8-3 3.6-3 5-1.4s3.2 1.6 5-1.6"/></svg><h3>Planejamento digital</h3><p>Visualização das movimentações dentárias planejadas antes do início do tratamento.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg><h3>Personalização</h3><p>Cada sequência de alinhadores é desenvolvida de acordo com as necessidades do paciente.</p></li>
+</ul>
+</div></section>
 
-## Cuidados durante o tratamento
-Retire os alinhadores para comer e beber qualquer coisa além de água, escove os dentes antes de recolocá-los e mantenha as consultas de prevenção e limpeza em dia.
+<!-- 5. Tecnologia iTero (fundo escuro só aqui; reaproveita or-it-sec e a ilustração interativa or-scan) -->
+<!-- Fotos do iTero: quando houver fotos reais da clínica, troque a imagem .iv-it-foto. -->
+<section class="sec or-it-sec iv-it-sec" id="itero">
+<div class="wrap or-it">
+<div class="or-it-tx">
+<div class="cab"><p class="sobre-k">Experiência digital</p><h2>Conheça as possibilidades do seu novo sorriso</h2></div>
+<p>Com o <strong>scanner intraoral iTero™</strong>, realizamos a digitalização tridimensional dos dentes, permitindo uma <strong>avaliação detalhada</strong> da arcada dentária.</p>
+<p>A tecnologia auxilia no planejamento ortodôntico e permite <strong>visualizar uma simulação</strong> das possíveis mudanças no sorriso antes mesmo de iniciar o tratamento.</p>
+<ul class="iv-it-n">
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg></i><span>Escaneamento 3D</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2.5"/><path d="M8 20.5h8M12 16.5v4"/><path d="M7 12.5c1.8-3 3.6-3 5-1.4s3.2 1.6 5-1.6"/></svg></i><span>Simulação digital</span></li>
+<li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></i><span>Planejamento individualizado</span></li>
+</ul>
+<div class="acoes">{{btn:Agendar minha avaliação digital}}</div>
+<p class="iv-it-ob">A simulação digital é uma estimativa do planejamento. Os resultados clínicos podem variar.</p>
+</div>
+<div class="iv-it-vis">
+<figure class="or-scan" data-scan data-s="atual">
+<div class="or-scan-tela">
+<div class="or-scan-top" aria-hidden="true"><span><i></i>Escaneamento digital 3D</span><b><span data-scan-n>0</span>%</b></div>
+<svg viewBox="40 22 320 186" role="img" aria-label="Ilustração: o scanner percorre a arcada e forma a imagem digital dos dentes; depois, a simulação mostra os dentes alinhados">
+<defs><linearGradient id="orScanD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9b6d6"/></linearGradient>
+<radialGradient id="orScanL"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#8fe3f0"/><stop offset="1" stop-color="#44A394" stop-opacity="0"/></radialGradient></defs>
+<path class="or-scan-grade" d="M40 52H360M40 82H360M40 112H360M40 142H360M40 172H360M80 22V208M120 22V208M160 22V208M200 22V208M240 22V208M280 22V208M320 22V208"/>
+<path class="or-scan-gen" d="M74 182A132 180 0 0 1 326 182"/>
+<path class="or-scan-rota" id="orRota" d="M74 182A132 180 0 0 1 326 182"/>
+<g class="or-scan-d">
+<g transform='translate(183.5 53.4) rotate(170.2)'><g class='it-d' style='--dx:3px;--dy:4px;--r:9deg'><rect x='-15' y='-11' width='30' height='22' rx='6'/><path d='M-10 0h20'/></g></g>
+<g transform='translate(216.5 53.4) rotate(9.8)'><g class='it-d' style='--dx:-3px;--dy:4px;--r:-9deg'><rect x='-15' y='-11' width='30' height='22' rx='6'/><path d='M-10 0h20'/></g></g>
+<g transform='translate(155.5 62.5) rotate(154)'><g class='it-d' style='--dx:-4px;--dy:-5px;--r:-14deg'><rect x='-12' y='-9.5' width='24' height='19' rx='6'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(244.5 62.5) rotate(26)'><g class='it-d' style='--dx:4px;--dy:-5px;--r:14deg'><rect x='-12' y='-9.5' width='24' height='19' rx='6'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(132.8 77) rotate(141.1)'><g class='it-d' style='--dx:2px;--dy:6px;--r:12deg'><rect x='-12.5' y='-12' width='25' height='24' rx='9'/><path d='M-7.5 0h15'/></g></g>
+<g transform='translate(267.2 77) rotate(38.9)'><g class='it-d' style='--dx:-2px;--dy:6px;--r:-12deg'><rect x='-12.5' y='-12' width='25' height='24' rx='9'/><path d='M-7.5 0h15'/></g></g>
+<g transform='translate(113.6 95.9) rotate(130.2)'><g class='it-d' style='--dx:-3px;--dy:2px;--r:-8deg'><rect x='-12' y='-12.5' width='24' height='25' rx='9'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(286.4 95.9) rotate(49.8)'><g class='it-d' style='--dx:3px;--dy:2px;--r:8deg'><rect x='-12' y='-12.5' width='24' height='25' rx='9'/><path d='M-7 0h14'/></g></g>
+<g transform='translate(98.5 117) rotate(121.4)'><g class='it-d' style='--dx:4px;--dy:-3px;--r:6deg'><rect x='-11.5' y='-13' width='23' height='26' rx='9'/><path d='M-6.5 0h13'/></g></g>
+<g transform='translate(301.5 117) rotate(58.6)'><g class='it-d' style='--dx:-4px;--dy:-3px;--r:-6deg'><rect x='-11.5' y='-13' width='23' height='26' rx='9'/><path d='M-6.5 0h13'/></g></g>
+<g transform='translate(84.6 144.7) rotate(112.1)'><g class='it-d' style='--dx:-2px;--dy:3px;--r:-5deg'><rect x='-17' y='-16.5' width='34' height='33' rx='9'/><path d='M-12 0h24'/></g></g>
+<g transform='translate(315.4 144.7) rotate(67.9)'><g class='it-d' style='--dx:2px;--dy:3px;--r:5deg'><rect x='-17' y='-16.5' width='34' height='33' rx='9'/><path d='M-12 0h24'/></g></g>
+<g transform='translate(74.1 178) rotate(103)'><g class='it-d' style='--dx:0px;--dy:2px;--r:-3deg'><rect x='-15.5' y='-15' width='31' height='30' rx='9'/><path d='M-10.5 0h21'/></g></g>
+<g transform='translate(325.9 178) rotate(77)'><g class='it-d' style='--dx:0px;--dy:2px;--r:3deg'><rect x='-15.5' y='-15' width='31' height='30' rx='9'/><path d='M-10.5 0h21'/></g></g>
+</g>
+<g class="or-scan-varinha"><circle r="26" fill="url(#orScanL)"/><circle class="or-scan-anel" r="12"/></g>
+</svg>
+</div>
+<div class="or-scan-bt">
+<div class="or-scan-mod" role="group" aria-label="Comparar posição atual e simulação do planejamento"><button type="button" data-modo="atual" aria-pressed="true">Posição atual</button><button type="button" data-modo="plan" aria-pressed="false">Simulação do planejamento</button></div>
+<button type="button" class="or-scan-de" data-scan-de><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></svg>Escanear de novo</button>
+</div>
+<figcaption>Ilustração simplificada. A simulação auxilia o planejamento e a conversa com a família, sem representar garantia de resultado.</figcaption>
+</figure>
+<figure class="iv-it-foto"><img src="{{r}}assets/img/estrutura-tecnologia.png" alt="Dentista da Family Tree faz o escaneamento intraoral iTero; na tela, a arcada em 3D" width="391" height="324" loading="lazy"><figcaption><b>Na Family Tree</b>O escaneamento iTero auxilia a avaliação e o planejamento ortodôntico.</figcaption></figure>
+</div>
+</div>
+<div class="wrap"><p class="iv-it-cc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>O planejamento digital <strong>ClinCheck®</strong> permite à ortodontista avaliar e planejar os movimentos dentários ao longo de todo o tratamento.</span></p></div>
+</section>
 
-? Quanto tempo dura o tratamento?
-! Varia com a complexidade e o tempo de uso. A estimativa é apresentada depois do planejamento.
-? Dói usar alinhadores?
-! É comum sentir pressão nos primeiros dias de cada troca.
-? Preciso usar contenção depois?
-! Sim. A contenção ajuda a manter a posição dos dentes.
-? Posso tirar os alinhadores para eventos?
-! Por períodos curtos, sim. O resultado depende do uso diário recomendado.
+<!-- 6. Quais problemas o Invisalign pode tratar -->
+<section class="sec iv-pb-sec"><div class="wrap">
+<div class="cab iv-cab-c"><p class="iv-k">Indicações</p><h2>Quais problemas o Invisalign® pode tratar?</h2></div>
+<ul class="iv-pbs">
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="10" y="3" width="100" height="14" rx="7"/><rect class="g" x="14" y="67" width="92" height="13" rx="6.5"/><rect class="t" x="24" y="45" width="17" height="24" rx="6"/><rect class="t" x="42" y="45" width="17" height="24" rx="6"/><rect class="t" x="60" y="45" width="17" height="24" rx="6"/><rect class="t" x="78" y="45" width="17" height="24" rx="6"/><rect class="t a" x="16" y="12" width="20" height="30" rx="7" transform="rotate(-10 26 27)"/><rect class="t a" x="49" y="15" width="20" height="30" rx="7" transform="rotate(12 59 30)"/><rect class="t" x="33" y="11" width="20" height="31" rx="7"/><rect class="t" x="66" y="11" width="20" height="31" rx="7"/><rect class="t a" x="84" y="13" width="20" height="30" rx="7" transform="rotate(-8 94 28)"/></svg><h3>Apinhamento dentário</h3><p>Dentes desalinhados por falta de espaço na arcada.</p></li>
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="6" y="3" width="108" height="14" rx="7"/><rect class="g" x="14" y="67" width="92" height="13" rx="6.5"/><rect class="t" x="24" y="45" width="17" height="24" rx="6"/><rect class="t" x="42" y="45" width="17" height="24" rx="6"/><rect class="t" x="60" y="45" width="17" height="24" rx="6"/><rect class="t" x="78" y="45" width="17" height="24" rx="6"/><rect class="t" x="8" y="11" width="20" height="31" rx="7"/><rect class="t" x="34" y="11" width="20" height="31" rx="7"/><rect class="t" x="66" y="11" width="20" height="31" rx="7"/><rect class="t" x="92" y="11" width="20" height="31" rx="7"/><path class="m" d="M31 22v10M60 22v10M89 22v10"/></svg><h3>Diastemas</h3><p>Espaços excessivos entre os dentes.</p></li>
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="10" y="3" width="100" height="14" rx="7"/><rect class="g" x="14" y="67" width="92" height="13" rx="6.5"/><rect class="t" x="24" y="45" width="17" height="24" rx="6"/><rect class="t" x="42" y="45" width="17" height="24" rx="6"/><rect class="t" x="60" y="45" width="17" height="24" rx="6"/><rect class="t" x="78" y="45" width="17" height="24" rx="6"/><rect class="t a" x="18" y="11" width="20" height="43" rx="7"/><rect class="t a" x="39" y="11" width="20" height="43" rx="7"/><rect class="t a" x="60" y="11" width="20" height="43" rx="7"/><rect class="t a" x="81" y="11" width="20" height="43" rx="7"/></svg><h3>Sobremordida</h3><p>Sobreposição vertical excessiva dos dentes anteriores.</p></li>
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="10" y="3" width="100" height="14" rx="7"/><rect class="g" x="14" y="67" width="92" height="13" rx="6.5"/><rect class="t" x="18" y="11" width="20" height="28" rx="7"/><rect class="t a" x="39" y="11" width="20" height="22" rx="7"/><rect class="t a" x="60" y="11" width="20" height="22" rx="7"/><rect class="t" x="81" y="11" width="20" height="28" rx="7"/><rect class="t" x="24" y="44" width="17" height="25" rx="6"/><rect class="t a" x="42" y="51" width="17" height="18" rx="6"/><rect class="t a" x="60" y="51" width="17" height="18" rx="6"/><rect class="t" x="78" y="44" width="17" height="25" rx="6"/><path class="m" d="M44 42h32" stroke-dasharray="3 4"/></svg><h3>Mordida aberta</h3><p>Ausência de contato entre determinados dentes ao fechar a boca.</p></li>
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="10" y="3" width="100" height="14" rx="7"/><rect class="g" x="14" y="67" width="92" height="13" rx="6.5"/><rect class="t" x="18" y="11" width="20" height="31" rx="7"/><rect class="t" x="39" y="11" width="20" height="31" rx="7"/><rect class="t" x="60" y="11" width="20" height="31" rx="7"/><rect class="t" x="81" y="11" width="20" height="31" rx="7"/><rect class="t" x="60" y="44" width="17" height="25" rx="6"/><rect class="t" x="78" y="44" width="17" height="25" rx="6"/><rect class="t a" x="21" y="34" width="18" height="35" rx="6"/><rect class="t a" x="40" y="34" width="18" height="35" rx="6"/></svg><h3>Mordida cruzada</h3><p>Alterações na relação entre os dentes superiores e inferiores.</p></li>
+<li><svg viewBox="0 0 120 84" aria-hidden="true"><rect class="g" x="14" y="3" width="64" height="14" rx="7"/><rect class="g" x="14" y="67" width="52" height="13" rx="6.5"/><rect class="t" x="40" y="35" width="15" height="34" rx="6" transform="rotate(4 47 69)"/><rect class="t a" x="50" y="10" width="16" height="40" rx="7" transform="rotate(-35 58 12)"/><path class="m" d="M58 47h17M71 43l4 4-4 4"/></svg><h3>Dentes projetados</h3><p>Projeção excessiva dos dentes anteriores superiores.</p></li>
+</ul>
+<p class="iv-nota">A possibilidade de tratamento com alinhadores depende da complexidade do caso, da idade, das características da mordida e da avaliação ortodôntica.</p>
+</div></section>
+
+<!-- 7. Como funciona o tratamento (linha do tempo) -->
+<section class="sec iv-lt-sec" id="tratamento"><div class="wrap iv-lt-in">
+<div class="cab iv-lt-cab"><p class="iv-k">A jornada na Family Tree</p><h2>Como funciona o tratamento Invisalign®?</h2><p>Da primeira avaliação à contenção, cada etapa é planejada e explicada a você.</p><div class="acoes">{{btn:Agendar minha avaliação}}</div></div>
+<ol class="iv-lt pn-anima">
+<li><h3>Avaliação ortodôntica</h3><p>Conhecemos suas expectativas, avaliamos sua saúde bucal e identificamos as necessidades de tratamento.</p></li>
+<li><h3>Escaneamento intraoral</h3><p>Digitalizamos os dentes com o scanner iTero, obtendo um modelo tridimensional da arcada dentária.</p></li>
+<li><h3>Planejamento digital</h3><p>A ortodontista analisa e planeja as movimentações necessárias para atingir os objetivos do tratamento.</p></li>
+<li><h3>Confecção dos alinhadores</h3><p>Após a aprovação do planejamento, os alinhadores personalizados são produzidos.</p></li>
+<li><h3>Início do tratamento</h3><p>Você recebe seus alinhadores e todas as orientações necessárias para sua utilização.</p></li>
+<li><h3>Acompanhamento ortodôntico</h3><p>Consultas periódicas permitem acompanhar a evolução e realizar ajustes no planejamento, quando necessário.</p></li>
+<li><h3>Finalização e contenção</h3><p>Após a conclusão do tratamento, são indicadas contenções para auxiliar na manutenção dos resultados.</p></li>
+</ol>
+</div></section>
+
+<!-- 8. Invisalign ou aparelho convencional -->
+<section class="sec iv-cmp-sec" id="comparar"><div class="wrap">
+<div class="cab iv-cab-c"><p class="iv-k">Compare</p><h2>Invisalign® ou aparelho convencional?</h2><p>Uma comparação para ajudar quem ainda está decidindo qual tratamento realizar.</p></div>
+<div class="iv-cmp-w"><table class="iv-cmp">
+<thead><tr><th scope="col">Característica</th><th scope="col" class="iv-cmp-i"><span>Invisalign®</span></th><th scope="col">Aparelho fixo metálico</th></tr></thead>
+<tbody>
+<tr><th scope="row">Estética</th><td class="iv-cmp-i">Transparente</td><td>Bráquetes visíveis</td></tr>
+<tr><th scope="row">Removível</th><td class="iv-cmp-i">Sim</td><td>Não</td></tr>
+<tr><th scope="row">Alimentação</th><td class="iv-cmp-i">Retirado durante as refeições</td><td>Algumas restrições</td></tr>
+<tr><th scope="row">Higiene bucal</th><td class="iv-cmp-i">Realizada sem os alinhadores</td><td>Requer cuidados adicionais</td></tr>
+<tr><th scope="row">Fios metálicos</th><td class="iv-cmp-i">Não utiliza no sistema padrão</td><td>Utiliza</td></tr>
+<tr><th scope="row">Disciplina de uso</th><td class="iv-cmp-i">Fundamental</td><td>Permanece fixado aos dentes</td></tr>
+<tr><th scope="row">Acompanhamento profissional</th><td class="iv-cmp-i">Necessário</td><td>Necessário</td></tr>
+<tr><th scope="row">Duração do tratamento</th><td class="iv-cmp-i">Individualizada</td><td>Individualizada</td></tr>
+</tbody></table></div>
+<p class="iv-nota">Ambos os tratamentos podem oferecer bons resultados quando corretamente indicados. A escolha deve considerar as necessidades ortodônticas e o perfil de cada paciente.</p>
+</div></section>
+
+<!-- 9. Nossas especialistas (dados de conteudo/3-equipe.txt) -->
+<section class="sec iv-esp-sec" id="especialistas"><div class="wrap">
+<div class="cab iv-cab-c"><p class="iv-k">Quem cuida do seu planejamento</p><h2>Conheça nossas especialistas</h2><p>A decisão de iniciar um tratamento ortodôntico não depende somente da marca dos alinhadores, mas também da confiança na profissional responsável pelo planejamento.</p></div>
+<div class="iv-esps">
+<article class="iv-esp">
+<a class="iv-esp-ft" href="{{r}}equipe/flavia-caires/"><img src="{{r}}assets/img/equipe-flavia-caires.png" alt="Dra. Flávia Caires, ortodontista da Family Tree" loading="lazy"><span class="iv-esp-selo">Invisalign® Doctor</span></a>
+<div class="iv-esp-tx"><p class="iv-k">Ortodontia e Invisalign®</p><h3><a href="{{r}}equipe/flavia-caires/">Dra. Flávia Caires</a></h3><p class="iv-esp-cro">CROSP 116023</p><p>Atua em ortodontia, ortopedia facial e tratamentos com Invisalign® para crianças, adolescentes e adultos.</p>
+<ul class="iv-esp-f"><li>Cirurgiã-dentista pela USP</li><li>Bolsa mérito acadêmico USP/Universidade do Porto</li><li>Ortodontia e Ortopedia Facial pela USP Bauru</li><li>Invisalign® Doctor</li></ul></div>
+</article>
+<article class="iv-esp">
+<a class="iv-esp-ft" href="{{r}}equipe/juliana-camargo/"><img src="{{r}}assets/img/equipe-juliana-camargo.webp" alt="Dra. Juliana Camargo, ortodontista da Family Tree" loading="lazy"><span class="iv-esp-selo">Invisalign® Doctor</span></a>
+<div class="iv-esp-tx"><p class="iv-k">Ortodontia e ortopedia facial</p><h3><a href="{{r}}equipe/juliana-camargo/">Dra. Juliana Camargo</a></h3><p class="iv-esp-cro">CROSP 108750</p><p>Atua em ortodontia, ortopedia facial dos maxilares e Invisalign®.</p>
+<ul class="iv-esp-f"><li>Cirurgiã-dentista pela Unicamp</li><li>Especialização em Ortodontia e Ortopedia Facial dos Maxilares pela SPO</li><li>Invisalign® Doctor</li><li>Credenciada pela Easy Solution</li></ul></div>
+</article>
+</div>
+</div></section>
+
+<!-- 10. Por que realizar seu tratamento na Family Tree -->
+<section class="sec iv-pq-sec"><div class="wrap iv-pq-in">
+<div class="iv-pq-cab"><div class="cab"><p class="iv-k">Family Tree</p><h2>Por que realizar seu tratamento na Family Tree?</h2><p>Uma clínica que acompanha toda a família, com estrutura própria para crianças e adultos.</p></div>
+<figure class="iv-pq-f"><img src="{{r}}assets/img/unidade-faria-lima.jpg" alt="Unidade Faria Lima da Family Tree" width="900" height="1200" loading="lazy"></figure></div>
+<ul class="iv-pq">
+<li><h3>Acompanhamento especializado</h3><p>Planejamento e acompanhamento por profissional da área de ortodontia.</p></li>
+<li><h3>Tecnologia digital</h3><p>Escaneamento intraoral e recursos digitais para auxiliar no planejamento.</p></li>
+<li><h3>Cuidado integrado</h3><p>Uma equipe multidisciplinar que permite acompanhar outras necessidades odontológicas durante o tratamento.</p></li>
+<li><h3>Atendimento individualizado</h3><p>Um planejamento que considera suas expectativas, necessidades e rotina.</p></li>
+<li><h3>Estrutura diferenciada</h3><p>Ambientes cuidadosamente planejados para proporcionar conforto e acolhimento.</p></li>
+<li><h3>Duas unidades em São Paulo</h3><p>Estrutura Family Tree na <a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a> e na <a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a>.</p></li>
+</ul>
+</div></section>
+
+<!-- 11. Perguntas frequentes -->
+<section class="sec iv-faq-sec" id="perguntas"><div class="wrap iv-faq-in">
+<div class="cab"><p class="iv-k">Dúvidas</p><h2>Perguntas frequentes sobre Invisalign®</h2><p>Não encontrou sua dúvida? Fale com a nossa equipe pelo WhatsApp.</p></div>
+<div>{{faq}}<div class="iv-partic">{{particular}}</div></div>
+</div></section>
+
+<!-- 12. Encerramento e agendamento -->
+<section class="iv-fim"><div class="wrap iv-fim-in">
+<p class="iv-k">Seu novo sorriso começa aqui</p>
+<h2>Descubra o que Invisalign® pode fazer pelo seu sorriso.</h2>
+<p>Agende uma avaliação ortodôntica e conheça as possibilidades de tratamento para você ou para seu filho.</p>
+{{btn:Agendar minha avaliação}}
+<p class="iv-fim-ob">Atendimento particular · Consulte condições de pagamento</p>
+<p class="iv-fim-un"><a href="{{r}}odontopediatra-faria-lima/">Faria Lima</a><span aria-hidden="true">•</span><a href="{{r}}odontopediatra-vila-clementino/">Vila Clementino</a></p>
+</div></section>
+
+? A partir de qual idade uma criança pode utilizar Invisalign?
+! O Invisalign First foi desenvolvido para crianças em fase de crescimento e troca dentária, geralmente entre 6 e 10 anos. A indicação depende do desenvolvimento dentário e das necessidades ortodônticas de cada criança.
+? Existe limite de idade para utilizar Invisalign?
+! Não existe uma idade máxima determinada para o tratamento. Adultos de diferentes idades podem utilizar alinhadores transparentes, desde que apresentem condições de saúde bucal adequadas e indicação ortodôntica.
+? Quanto tempo dura o tratamento com Invisalign?
+! A duração varia conforme a complexidade do caso, as movimentações necessárias e a disciplina do paciente na utilização dos alinhadores. A estimativa é apresentada após a avaliação e o planejamento ortodôntico.
+? Quantas horas por dia preciso utilizar os alinhadores?
+! Geralmente, recomenda-se utilizar os alinhadores entre 20 e 22 horas por dia, retirando-os principalmente durante as refeições e a higiene bucal. O tempo de uso deve seguir as orientações da ortodontista.
+? Invisalign dói?
+! Durante os primeiros dias de utilização de um novo alinhador, pode ocorrer uma sensação de pressão ou desconforto temporário, relacionada à movimentação dos dentes.
+? Posso comer utilizando Invisalign?
+! Os alinhadores devem ser retirados durante as refeições. Recomenda-se também realizar a higiene bucal antes de recolocá-los.
+? Preciso fazer manutenção durante o tratamento?
+! Sim. As consultas periódicas são fundamentais para acompanhar a evolução das movimentações dentárias, avaliar a adaptação dos alinhadores e realizar ajustes no planejamento, quando necessário.
+? Invisalign trata os mesmos problemas que o aparelho convencional?
+! O Invisalign pode ser utilizado no tratamento de diferentes alterações ortodônticas. Entretanto, nem todos os casos apresentam a mesma indicação, e alguns podem exigir recursos complementares ou outras modalidades de tratamento.
+? O que são attachments?
+! São pequenos acessórios de resina, geralmente da cor dos dentes, que podem ser fixados em determinadas regiões para auxiliar na realização das movimentações dentárias planejadas.
+? É necessário fazer moldagem para utilizar Invisalign?
+! O escaneamento intraoral digital permite obter um modelo tridimensional dos dentes, substituindo a moldagem convencional em muitas situações.
+? Posso visualizar meu sorriso antes de iniciar o tratamento?
+! Por meio de recursos digitais, é possível visualizar uma simulação das mudanças planejadas para o sorriso. Essa simulação auxilia na compreensão do tratamento, mas não representa uma garantia do resultado final.
+? Quanto custa o tratamento com Invisalign?
+! O investimento depende da complexidade do caso, da modalidade de tratamento indicada e dos recursos necessários. Após a avaliação ortodôntica, apresentamos um planejamento personalizado e as condições de pagamento disponíveis.
+? Invisalign é mais rápido que o aparelho convencional?
+! Não necessariamente. A duração depende das características individuais do caso, das movimentações dentárias necessárias e da resposta ao tratamento.
+? Já utilizei aparelho e meus dentes entortaram novamente. Posso fazer Invisalign?
+! Sim. Os alinhadores podem ser uma alternativa para pacientes que apresentaram alterações no alinhamento dos dentes após um tratamento ortodôntico anterior, mediante avaliação especializada.
+? Preciso utilizar contenção após finalizar o tratamento?
+! Sim. A contenção é uma etapa importante para auxiliar na manutenção dos resultados obtidos e reduzir a possibilidade de novas movimentações dentárias.
+? A Family Tree atende convênios odontológicos?
+! Nossos atendimentos são realizados de forma particular. Emitimos nota fiscal para que o paciente possa solicitar reembolso ao seu plano, conforme as condições contratuais de cobertura. [Saiba mais sobre o atendimento particular](atendimento-particular).
