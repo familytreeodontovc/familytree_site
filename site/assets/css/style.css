@@ -4581,3 +4581,14 @@ html:not(.js) .td-fases li{opacity:1;transform:none}
   .ce:has(.cq-guia) .ce-assina{font-size:.82rem;padding-top:10px}
   .ce:has(.cq-guia) .ce-cab-in{gap:10px}
 }
+
+/* Faria Lima: consultórios no celular — vídeo e fotos lado a lado (fotos deslizam), texto embaixo */
+@media(max-width:860px){
+  .fa-cons-p{grid-template-columns:auto minmax(0,1fr);gap:16px 10px;align-items:start;padding:12px 12px 22px;border-radius:28px}
+  .fa-cons-v{max-width:none;width:auto;height:clamp(230px,68vw,320px);aspect-ratio:9/16;justify-self:start;border-width:5px;border-radius:22px}
+  .fa-cons-tx{display:contents}
+  .fa-cons-fotos{grid-column:2;grid-row:1;margin:0;padding:0 2px 6px;gap:10px;align-self:stretch}
+  .fa-cons-fotos img,.fa-cons-fotos img.lg{height:clamp(230px,68vw,320px);border-width:4px;border-radius:20px}
+  .fa-cons-tx>h3,.fa-cons-tx>p,.fa-tags{grid-column:1/-1;padding-inline:6px}
+  .fa-cons-tx>h3{margin-top:4px}
+}
