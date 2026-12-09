@@ -284,7 +284,7 @@ mapa: Rua Pedro de Toledo, 980, Vila Clementino, São Paulo
 <button type="button" class="fa-pt" style="--x:44%;--y:46%" data-i="3" aria-label="Espaço gamer"><span>4</span></button>
 </div>
 <div class="vc-cena-q" data-q="1"><img src="{{r}}assets/img/vila-clementino-cena-cafe.jpg" width="1066" height="1600" loading="lazy" alt="Bancada da recepção com máquina de café, purificador de água e xícaras, ao lado de balões coloridos">
-<button type="button" class="fa-pt" style="--x:60%;--y:52%" data-i="4" aria-label="Café e hospitalidade"><span>5</span></button>
+<button type="button" class="fa-pt" style="--x:53%;--y:52%" data-i="4" aria-label="Café e hospitalidade"><span>5</span></button>
 </div>
 <div class="vc-cena-q" data-q="2"><img src="{{r}}assets/img/vila-clementino-cena-sofa.jpg" width="1066" height="1600" loading="lazy" alt="Sofá verde da recepção diante das janelas, com poltronas de couro e a casa na árvore ao fundo">
 <button type="button" class="fa-pt" style="--x:46%;--y:70%" data-i="5" aria-label="Conforto para toda a família"><span>6</span></button>
@@ -307,7 +307,6 @@ mapa: Rua Pedro de Toledo, 980, Vila Clementino, São Paulo
 <div class="cab"><p class="sobre-k">Estrutura clínica</p><h2>Tecnologia e cuidado em um universo infantil</h2><p>Consultórios que unem recursos odontológicos, conforto e elementos lúdicos, planejados para favorecer a adaptação e oferecer um atendimento individualizado.</p></div>
 <article class="vc-zoo" style="--tc:#c98a00;--tc2:#fff3cc">
 <figure class="vc-zoo-f"><img src="{{r}}assets/img/vila-clementino-zoo-1.jpg" width="1600" height="1069" loading="lazy" alt="Consultório Zoo: cadeira odontológica em forma de girafa amarela, refletor sobre um galho com folha, carrinho de joaninha e bichos de pelúcia, com mural de árvores ao fundo">
-<span class="vc-zoo-selo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.4 5 5.4.6-4 3.7 1.1 5.4L12 15.5l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"/></svg>Destaque<br>da unidade</span>
 <figcaption><b>A cadeira odontológica de girafa</b> Um dos encantos do Consultório Zoo.</figcaption></figure>
 <div class="fa-cons-p vc-cons-p">
 <div class="fa-cons-v"><video muted loop playsinline preload="none" poster="{{r}}assets/video/vila-clementino-zoo.jpg" data-src="{{r}}assets/video/vila-clementino-zoo.mp4" aria-label="Vídeo do Consultório Zoo"></video></div>
