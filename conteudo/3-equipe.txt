@@ -123,11 +123,15 @@ nome: Dr. Gil
 crosp:
 foto: equipe-gil.jpg
 moldura: studio
-area: Tratamento de canal de maior complexidade
+area: Endodontia (tratamento de canal) em dentes permanentes
 cat: endo adultos
-resumo: Tratamentos de canal de maior complexidade em dentes de leite e em pacientes jovens. Atende também adultos.
+resumo: Realiza tratamentos de canal em dentes permanentes, de crianças a adultos. Especialista em endodontia, com especialização também em implantodontia.
 servicos: odontopediatria/tratamento-de-canal-infantil
 ---
+- Graduado em Odontologia pela USP (2005–2010)
+- Especialização em Endodontia pelo Hospital Militar de Área de São Paulo (2012–2014)
+- Especialização em Implantodontia pela UNIFIA (2022–2024)
+- Tratamento de canal em dentes permanentes
 
 === equipe/vinicius-braz
 tipo: prof
