@@ -5104,5 +5104,5 @@ body[data-slug="invisalign"]{--iv-ink:#2B2130;--iv-cl:#F6F5F9;--iv-li:#E7E3EC;--
 
 /* Moldura Family Tree Studio (moldura: studio no 3-equipe.txt): verde-oliva com bolinhas bege e vinho, como nas fotos do Studio */
 .mold-st img{z-index:1}
-.mold-st::after{content:"";position:absolute;top:-7%;right:-17%;width:26%;aspect-ratio:1;background:radial-gradient(circle at 40% 36%,#D9C6A5 0 30%,transparent 31%),radial-gradient(circle at 74% 92%,#69515B 0 14%,transparent 15%);pointer-events:none}
+.mold-st::after{content:"";position:absolute;top:1%;right:-15%;width:24%;aspect-ratio:1;background:radial-gradient(circle at 40% 36%,#D9C6A5 0 30%,transparent 31%),radial-gradient(circle at 74% 92%,#69515B 0 14%,transparent 15%);pointer-events:none}
 .mini span .mold-st::after{display:none}

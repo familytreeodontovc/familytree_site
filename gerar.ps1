@@ -364,7 +364,7 @@ function Corpo($x, $r) {
     }
     'prof' {
       $sv = (Lista $x.servicos | ForEach-Object { Card $_ $r }) -join ''
-      $pd = if ($x.crosp) { '' } else { '<p class="pend">Perfil em preparação: confirmar nome completo, CROSP, formação e foto antes de publicar. Esta página está fora do Google até lá.</p>' }
+      $pd = if ($x.crosp) { '' } else { '<!-- Perfil sem CROSP: a página fica fora do Google até o número ser cadastrado. -->' }
       $fm = if ($x.corpo) { "<div class='prosa'><h2>Formação e atuação</h2>$(Texto-Html $x.corpo $r)</div>" } else { '' }
       $x.wa = "Olá! Gostaria de agendar uma consulta com $($x.nome)."
       "<section class='heroi'><div class='wrap ficha' style='padding-block:clamp(32px,4vw,64px)'><div class='ft'>$(FotoProf $x $r)</div><div class='heroi-tx'>$(Migas $x $r)<h1>$(Esc $x.nome)</h1><p class='lead'><strong>$(Esc $x.area)</strong><br>$(Cro $x)</p><p>$(Esc $x.resumo)</p>$pd$fm<div class='acoes'>$(Btn "Agendar com $($x.nome)" $x.wa '' 'perfil')</div><p class='reg'>A unidade de atendimento depende da agenda. Consulte pelo WhatsApp.</p></div></div></section><section class='sec'><div class='wrap'><div class='cab'><h2>Áreas de atuação</h2></div><div class='grade'>$sv</div></div></section>"
