@@ -195,25 +195,25 @@ wa: Olá! Gostaria de conhecer a Family Tree e agendar uma consulta.
 <div class="sb-hist-fotos" aria-hidden="true">
 <img class="a" src="{{r}}assets/img/consulta-09.webp" alt="" loading="lazy">
 <img class="b" src="{{r}}assets/img/consulta-02.webp" alt="" loading="lazy">
-<span class="sb-hist-selo"><b>2021</b><small>o começo da nossa história</small></span>
+<span class="sb-hist-selo"><b>2020</b><small>o começo da nossa história</small></span>
 </div>
 <div class="sb-hist-tx">
 <div class="cab"><p class="sobre-k">Nossa história</p><h2>Uma história que nasceu do desejo de fazer diferente</h2></div>
-<p>A Family Tree nasceu em <strong>2021</strong>, da visão da <strong>Dra. Fernanda Abreu</strong>, odontopediatra formada pela <strong>Universidade de São Paulo (USP)</strong>, de transformar a relação das crianças com a odontologia.</p>
+<p>A Family Tree nasceu em <strong>2020</strong>, da visão da <strong>Dra. Fernanda Abreu</strong>, odontopediatra formada pela <strong>Universidade de São Paulo (USP)</strong>, de transformar a relação das crianças com a odontologia.</p>
 <p>Acreditamos que ir ao dentista pode ser uma <strong>experiência positiva desde os primeiros anos de vida</strong>. Foi com esse propósito que desenvolvemos uma clínica em que o conhecimento científico, a adaptação infantil e o acolhimento caminham juntos.</p>
 <p>Com o crescimento da Family Tree, ampliamos nossa equipe, investimos em tecnologia, inauguramos uma segunda unidade e expandimos nosso cuidado para o público adulto.</p>
 <blockquote class="sb-hist-q"><p>Hoje, somos uma clínica multidisciplinar preparada para acompanhar diferentes gerações de uma mesma família, sem perder a essência que nos trouxe até aqui: <strong>cuidar de pessoas, respeitando suas individualidades.</strong></p></blockquote>
 </div>
 </div></section>
 
-<!-- 4. Linha do tempo. Anos confirmados: 2021 (fundação e unidade Faria Lima), 2023 (crescimento da equipe e Studio), 2026 (Vila Clementino). Fotos reais da evolução da empresa podem substituir as atuais. -->
+<!-- 4. Linha do tempo. Anos confirmados: 2020 (fundação), 2021 (unidade Faria Lima e crescimento da equipe), 2022 (Studio), 2026 (Vila Clementino). Fotos reais da evolução da empresa podem substituir as atuais. -->
 <section class="sec sec-neve sb-tl-sec" id="linha-do-tempo"><div class="wrap">
 <div class="cab"><p class="sobre-k">A evolução da Family Tree</p><h2>Uma árvore que cresce a cada ano</h2><p>Cada etapa da nossa trajetória ampliou o cuidado que oferecemos às famílias, sem mudar o propósito que nos guia.</p></div>
 <ol class="sb-tl" data-linha>
-<li><div class="sb-tl-f"><img src="{{r}}assets/img/consulta-07.webp" alt="Menino sorri no colo da odontopediatra da Family Tree" loading="lazy"></div><div class="sb-tl-tx"><b class="sb-ano">2021</b><h3>O nascimento da Family Tree</h3><p>Uma nova proposta de atendimento odontopediátrico, idealizada pela Dra. Fernanda Abreu.</p></div></li>
+<li><div class="sb-tl-f"><img src="{{r}}assets/img/consulta-07.webp" alt="Menino sorri no colo da odontopediatra da Family Tree" loading="lazy"></div><div class="sb-tl-tx"><b class="sb-ano">2020</b><h3>O nascimento da Family Tree</h3><p>Uma nova proposta de atendimento odontopediátrico, idealizada pela Dra. Fernanda Abreu.</p></div></li>
 <li><div class="sb-tl-f"><img class="ret" src="{{r}}assets/img/unidade-faria-lima.jpg" alt="Recepção da unidade Faria Lima, com árvore, brinquedos e vista da cidade" loading="lazy" style="object-position:50% 45%"></div><div class="sb-tl-tx"><b class="sb-ano">2021</b><h3>Unidade Faria Lima</h3><p>A consolidação de uma estrutura especialmente planejada para o atendimento infantil.</p></div></li>
-<li><div class="sb-tl-f"><img class="ret" src="{{r}}assets/img/equipe-reunida.webp" alt="Equipe da Family Tree reunida na recepção, com uniformes estampados com o símbolo da clínica" loading="lazy" style="object-position:50% 30%"></div><div class="sb-tl-tx"><b class="sb-ano">2023</b><h3>Crescimento da equipe</h3><p>A chegada de novos profissionais e a ampliação das áreas de atuação.</p></div></li>
-<li><div class="sb-tl-f sb-tl-st"><img class="ret" src="{{r}}assets/img/studio-home.jpg" alt="Paciente adulta sorrindo, Family Tree Studio" loading="lazy" style="object-position:50% 30%"></div><div class="sb-tl-tx"><b class="sb-ano">2023</b><h3>Family Tree Studio</h3><p>A expansão do nosso conceito de cuidado para a odontologia adulta.</p></div></li>
+<li><div class="sb-tl-f"><img class="ret" src="{{r}}assets/img/equipe-reunida.webp" alt="Equipe da Family Tree reunida na recepção, com uniformes estampados com o símbolo da clínica" loading="lazy" style="object-position:50% 30%"></div><div class="sb-tl-tx"><b class="sb-ano">2021</b><h3>Crescimento da equipe</h3><p>A chegada de novos profissionais e a ampliação das áreas de atuação.</p></div></li>
+<li><div class="sb-tl-f sb-tl-st"><img class="ret" src="{{r}}assets/img/studio-home.jpg" alt="Paciente adulta sorrindo, Family Tree Studio" loading="lazy" style="object-position:50% 30%"></div><div class="sb-tl-tx"><b class="sb-ano">2022</b><h3>Family Tree Studio</h3><p>A expansão do nosso conceito de cuidado para a odontologia adulta.</p></div></li>
 <li><div class="sb-tl-f"><img class="ret" src="{{r}}assets/img/unidade-vila-clementino.jpg" alt="Recepção da unidade Vila Clementino, com casinha de brincar" loading="lazy" style="object-position:62% 50%"></div><div class="sb-tl-tx"><b class="sb-ano">2026</b><h3>Unidade Vila Clementino</h3><p>Uma nova etapa de crescimento, levando nossa filosofia de atendimento a mais famílias.</p></div></li>
 <li class="sb-tl-hoje"><div class="sb-tl-f sb-tl-num"><span><i>+</i>4.300</span><small>pacientes atendidos</small></div><div class="sb-tl-tx"><b class="sb-ano">Hoje</b><h3>Uma história em constante crescimento</h3><p>Milhares de pacientes atendidos e o compromisso de continuar evoluindo.</p></div></li>
 </ol>
@@ -261,7 +261,7 @@ wa: Olá! Gostaria de conhecer a Family Tree e agendar uma consulta.
 
 <!-- 8. Conheça nossa fundadora. Vídeo: coloque o arquivo em site/assets/video/ e preencha data-video="fundadora.mp4" (ou o código do YouTube). Vazio = só a foto. -->
 <section class="sec lp-dra-sec sb-fund-sec" id="fundadora"><div class="wrap lp-dra sb-fund">
-<figure class="lp-dra-foto" data-video="" data-video-tx="Por que criei a Family Tree"><img class="sb-fund-ft" src="{{r}}assets/img/fernanda-fundadora.jpg" width="960" height="1200" alt="Dra. Fernanda Abreu, fundadora da Family Tree Odontologia, sentada à mesa de trabalho" loading="lazy"><figcaption class="lp-dra-selo"><b>CROSP 116020</b><span>Fundadora e responsável técnica</span></figcaption></figure>
+<figure class="lp-dra-foto" data-video="" data-video-tx="Por que criei a Family Tree"><img class="sb-fund-ft" src="{{r}}assets/img/fernanda-fundadora.webp" width="854" height="1280" alt="Dra. Fernanda Abreu, fundadora da Family Tree Odontologia, com o uniforme da clínica na recepção" loading="lazy" style="object-position:50% 20%"><figcaption class="lp-dra-selo"><b>CROSP 116020</b><span>Fundadora e responsável técnica</span></figcaption></figure>
 <div class="lp-dra-tx">
 <div class="cab"><p class="sobre-k">Conheça nossa fundadora</p><h2>Dra. Fernanda Abreu</h2><p class="sb-fund-cargo">Fundadora e responsável técnica da Family Tree Odontologia</p></div>
 <p>Cirurgiã-dentista e especialista em Odontopediatria pela <strong>Universidade de São Paulo (USP)</strong>, com experiência acadêmica internacional na <strong>Queen Mary University of London</strong>, formação em consultoria de aleitamento materno e habilitação em laser.</p>
@@ -379,7 +379,7 @@ wa: Olá! Gostaria de conhecer a Family Tree e agendar uma consulta.
 <dl>
 <div><dt>Empresa</dt><dd>Family Tree Odontologia · CROSP 024190</dd></div>
 <div><dt>Marcas</dt><dd>Family Tree Odontopediatria e Family Tree Studio</dd></div>
-<div><dt>Fundação</dt><dd>2021, em São Paulo/SP</dd></div>
+<div><dt>Fundação</dt><dd>2020, em São Paulo/SP</dd></div>
 <div><dt>Fundadora e responsável técnica</dt><dd>Dra. Fernanda Abreu, odontopediatra · CROSP 116020</dd></div>
 <div><dt>Especialidades</dt><dd>Odontopediatria, ortodontia, ortopedia funcional dos maxilares, endodontia, clínica geral, estética, implantodontia e Invisalign®</dd></div>
 <div><dt>Atendimento</dt><dd>Particular, com nota fiscal para solicitação de reembolso</dd></div>
