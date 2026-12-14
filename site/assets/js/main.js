@@ -2,7 +2,7 @@
 (() => {
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
   const root = document.body.dataset.root, FONE = '5511975758205';
-  const wa = t => `https://wa.me/${FONE}?text=${encodeURIComponent(t)}`;
+  const wa = t => `https://wa.me/${FONE}?text=${encodeURIComponent(marca(t))}`;
 
   // Abrir direto do computador (file://): pasta não abre index.html sozinha
   const local = location.protocol === 'file:';
@@ -11,15 +11,30 @@
 
   // Origem da visita (campanha) + eventos para Tag Manager / Kommo
   window.dataLayer = window.dataLayer || [];
-  let origem = {};
+  let origem = {}, anuncio = false;
+  // Rastreio no WhatsApp: toda mensagem começa com "Vim pelo site" ou, para quem veio de anúncio, "Vi o anúncio"
+  function marca(m) {
+    const pre = anuncio ? 'Olá! Vi o anúncio da Family Tree' : 'Olá! Vim pelo site da Family Tree';
+    m = m.replace(/Olá! (Vim pelo site|Vi o anúncio) da Family Tree(\. | e g|\.)?/, (s, x, y) => y === ' e g' ? 'G' : '');
+    const r = m.replace(/^\s*Ol[áa]\s*[!,.]?\s*/, '').split(' na Family Tree').join('');
+    return !r ? pre + '.' : /^Gostaria/.test(r) ? pre + ' e g' + r.slice(1) : pre + '. ' + r;
+  }
   try {
     const q = new URLSearchParams(location.search);
     ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid', 'fbclid'].forEach(k => q.get(k) && (origem[k] = q.get(k)));
     if (Object.keys(origem).length) sessionStorage.setItem('ft_origem', JSON.stringify(origem));
     else origem = JSON.parse(sessionStorage.getItem('ft_origem') || '{}');
   } catch (e) {}
+  // Anúncio: Google (gclid/gbraid/wbraid) ou utm_medium pago. Vale por 30 dias, para quem volta depois.
+  // (fbclid sozinho não conta: o Instagram/Facebook põe fbclid também em links que não são anúncio)
+  try {
+    const q = new URLSearchParams(location.search);
+    if (['gclid', 'gbraid', 'wbraid'].some(k => q.get(k)) || /^(cpc|ppc|paid|pago|ads?|anuncio|cpm|cpv|display|paid[-_ ]?social)$/i.test(q.get('utm_medium') || '')) localStorage.setItem('ft_anuncio', Date.now());
+    const t0 = +localStorage.getItem('ft_anuncio'); if (t0 && Date.now() - t0 < 2592e6) anuncio = true;
+  } catch (e) {}
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href*="wa.me"]'); if (!a) return;
+    try { const u = new URL(a.href); u.searchParams.set('text', marca(u.searchParams.get('text') || '')); a.href = u.href.replace(/\+/g, '%20'); } catch (er) {}
     window.dataLayer.push({ event: 'whatsapp_click', pagina: document.body.dataset.slug, local_botao: a.dataset.local || 'conteudo', unidade: a.dataset.unidade || '', marca: document.body.dataset.marca, ...origem });
   });
 

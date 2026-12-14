@@ -25,4 +25,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.familytreeodontologia.com.br/sitemap.xml
+Sitemap: https://familytreeodontologia.com.br/sitemap.xml

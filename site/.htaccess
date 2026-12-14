@@ -1,8 +1,11 @@
 # Para hospedagem Apache. Ative somente na publicação.
 RewriteEngine On
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} !^www\. [NC]
-RewriteRule ^ https://www.familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://familytreeodontologia.com.br%{REQUEST_URI} [L,R=301]
+RewriteRule ^(tag|category|author)/ /blog/ [L,R=301]
 RewriteRule ^unidade-vila-clementino/?$ /odontopediatra-vila-clementino/ [L,R=301]
 RewriteRule ^equipe/bruno-klouczek/?$ /equipe/bruno-carrocini/ [L,R=301]
 RewriteRule ^sedacao-infantil/?$ /odontopediatria/sedacao-odontologica/ [L,R=301]
@@ -45,6 +48,9 @@ RewriteRule ^estrutura-e-espaco/?$ /tecnologia-e-inovacao/ [L,R=301]
 RewriteRule ^tecnologia/?$ /tecnologia-e-inovacao/ [L,R=301]
 RewriteRule ^importancia-saude-buc/?$ /prevencao-e-limpeza-infantil/ [L,R=301]
 RewriteRule ^a-importancia-da-primeira-visita-ao-dentista-para-criancas/?$ /blog/quando-levar-o-bebe-ao-dentista/ [L,R=301]
+RewriteRule ^hello-world/?$ /blog/ [L,R=301]
+RewriteRule ^e-book/?$ /blog/ [L,R=301]
+RewriteRule ^ebook/?$ /blog/ [L,R=301]
 ErrorDocument 404 /404.html
 AddType image/webp .webp
 AddType font/woff2 .woff2
