@@ -28,7 +28,7 @@ resumo: Atende bebês e crianças, com foco em manejo comportamental, crianças 
 servicos: odontopediatria/primeira-consulta-bebe, odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/traumatismo-dentario, odontopediatria/primeira-consulta
 ---
 - Cirurgiã-dentista pela USP
-- Especialista em Odontopediatria pela USP
+- Especialização em Odontopediatria pela USP
 - Atualização em atendimento a bebês pela USP
 - Traumatismos e urgências pela USP
 - Cirurgia em odontopediatria pela USP
@@ -44,7 +44,7 @@ cat: odontopediatria endo
 resumo: Atende crianças e realiza tratamentos de canal de maior complexidade.
 servicos: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries
 ---
-- Especialista e Mestre em Odontopediatria pela USP
+- Especialização e Mestrado em Odontopediatria pela USP
 - Tratamento de canal (endodontia) de maior complexidade
 - Cirurgia oral menor
 
@@ -125,7 +125,7 @@ foto: equipe-gil.jpg
 moldura: studio
 area: Endodontia (tratamento de canal) em dentes permanentes
 cat: endo adultos
-resumo: Realiza tratamentos de canal em dentes permanentes, de crianças a adultos. Especialista em endodontia, com especialização também em implantodontia.
+resumo: Realiza tratamentos de canal em dentes permanentes, de crianças a adultos. Especialização em endodontia e em implantodontia.
 servicos: odontopediatria/tratamento-de-canal-infantil
 ---
 - Graduado em Odontologia pela USP (2005–2010)
@@ -151,7 +151,8 @@ tipo: prof
 marca: studio
 nome: Dra. Cybele Gonçalves
 crosp: 146949
-foto: equipe-cybele-goncalves.webp
+foto: equipe-cybele-goncalves.jpg
+moldura: studio
 area: Clínica geral e implantodontia
 cat: adultos
 resumo: Clínica geral e implantodontia na Family Tree Studio.
