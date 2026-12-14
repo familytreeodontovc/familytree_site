@@ -154,7 +154,7 @@ mapa: Family Tree Odontologia, Av. Brigadeiro Faria Lima, 1572, São Paulo
 <div class="fa-mural-tx">
 <p class="sb-k-claro">Nossa parede favorita</p>
 <h2>Um mural cheio de sorrisos</h2>
-<p>Na parede da unidade, fotos de crianças que passaram por aqui ao lado da nossa equipe. Cada uma guarda um pedacinho da história que a Faria Lima vem escrevendo desde 2021.</p>
+<p>Na parede da unidade, fotos de crianças que passaram por aqui ao lado da nossa equipe. Cada uma guarda um pedacinho da história que a Faria Lima vem escrevendo desde 2020.</p>
 <p class="fa-mural-n"><span><i>+</i><b data-fa-conta="4300">4.300</b></span><small>pacientes atendidos pela Family Tree</small></p>
 </div>
 <figure class="fa-mural-f"><img src="{{r}}assets/img/faria-lima-mural.jpg" width="853" height="1280" loading="lazy" alt="Mural com dezenas de fotos de crianças sorrindo ao lado das dentistas da Family Tree, decorado com corações vermelhos"></figure>
