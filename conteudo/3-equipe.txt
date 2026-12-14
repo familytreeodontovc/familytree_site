@@ -117,10 +117,10 @@ servicos: invisalign, odontopediatria/ortodontia-infantil, odontopediatria/ortop
 - Ortodontia e Ortopedia Facial pela USP Bauru
 - Invisalign® Doctor
 
-=== equipe/gil
+=== equipe/gil-asano
 tipo: prof
-nome: Dr. Gil
-crosp:
+nome: Dr. Gil Asano
+crosp: 99873
 foto: equipe-gil.jpg
 moldura: studio
 area: Endodontia (tratamento de canal) em dentes permanentes

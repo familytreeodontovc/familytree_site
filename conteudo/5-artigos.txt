@@ -13,6 +13,7 @@ capa-pend: Foto provisória. Substituir por fotografia real da Dra. Fernanda ava
 wa: Olá! Li o artigo sobre a primeira consulta do bebê e gostaria de agendar.
 autor: fernanda-abreu
 revisor: fernanda-abreu
+revisado: sim
 publicado: 2026-12-08
 palavras: quando levar o bebê ao dentista, dentista para bebês, odontopediatria para bebês, primeira consulta odontológica, primeiros dentes de leite
 rel: odontopediatria/primeira-consulta-bebe, odontopediatria/pre-natal-odontologico, consultoria-de-amamentacao, odontopediatria/avaliacao-lingua-presa, odontopediatria/nascimento-primeiros-dentes, prevencao-e-limpeza-infantil, odontopediatria/adaptacao-e-medo-de-dentista
@@ -128,6 +129,7 @@ capa-pend: Foto provisória. Ideal: fotografia real da Dra. Fernanda avaliando a
 wa: Olá! Li o artigo sobre língua presa e gostaria de agendar uma avaliação para o meu bebê.
 autor: fernanda-abreu
 revisor: fernanda-abreu
+revisado: sim
 publicado: 2026-12-08
 palavras: língua presa em bebê, teste da linguinha, frenectomia em bebê, língua presa recém-nascido, frenectomia a laser, freio lingual, anquiloglossia
 rel: odontopediatria/avaliacao-lingua-presa, odontopediatria/frenectomia-a-laser, consultoria-de-amamentacao, odontopediatria/pre-natal-odontologico, odontopediatria/primeira-consulta-bebe, blog/quando-levar-o-bebe-ao-dentista
@@ -295,6 +297,7 @@ img: faria-lima-consultorio-1a.jpg|Consultório infantil da Family Tree, com a c
 legenda: Consultório infantil da Family Tree, na unidade Faria Lima.
 wa: Olá! Li o artigo sobre como preparar uma criança autista para ir ao dentista e gostaria de conversar sobre o atendimento do meu filho.
 revisor: adriana-esteves
+revisado: sim
 rel: odontopediatria/atendimento-autismo-tea, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica, prevencao-e-limpeza-infantil, odontopediatria/tratamento-de-caries, equipe, unidades
 refs: American Academy of Pediatric Dentistry. Behavior guidance for the pediatric dental patient. The Reference Manual of Pediatric Dentistry.|https://www.aapd.org/research/oral-health-policies--recommendations/behavior-guidance-for-the-pediatric-dental-patient/; American Academy of Pediatric Dentistry. Nonpharmacological behavior guidance for the pediatric dental patient. Diretriz de prática clínica, 2023.|https://www.aapd.org/globalassets/media/policies_guidelines/g_behaviorguidance.pdf; Sensory adaptations to improve physiological and behavioral distress during dental visits in autistic children: a randomized crossover trial. JAMA Network Open, 2023, 6(6), e2316346.|https://pmc.ncbi.nlm.nih.gov/articles/PMC10238943/; Ministério da Saúde. Guia de atenção à saúde bucal da pessoa com deficiência. Brasília, 2019.|https://site.crosp.org.br/uploads/paginas/2c5dae09169f85536fef9ab9e70b0a76.pdf; National Autistic Society. Going to the dentist.|https://www.autism.org.uk/advice-and-guidance/physical-health/going-to-the-dentist; NHS England. Clinical standard: oral healthcare for autistic children and young people and/or those with a learning disability.|https://www.england.nhs.uk/publication/clinical-standard-oral-healthcare-for-autistic-children-and-young-people-and-or-those-with-a-learning-disability/
 ---
@@ -574,6 +577,7 @@ capa-pend: Foto provisória. Substituir por fotografia real de uma odontopediatr
 palavras: meu filho não deixa o dentista examinar, criança com medo de dentista, criança que não abre a boca no dentista, adaptação odontológica infantil, manejo comportamental infantil, ansiedade odontológica
 wa: Olá! Li o artigo sobre adaptação infantil e gostaria de agendar uma consulta para meu filho.
 revisor: amanda-coelho
+revisado: sim
 rel: odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/primeira-consulta, odontopediatria/sedacao-odontologica, blog/quando-levar-o-bebe-ao-dentista, blog/como-levar-crianca-autista-ao-dentista
 refs: American Academy of Pediatric Dentistry. Behavior Guidance for the Pediatric Dental Patient. The Reference Manual of Pediatric Dentistry.|https://www.aapd.org/research/oral-health-policies--recommendations/behavior-guidance-for-the-pediatric-dental-patient/; American Academy of Pediatric Dentistry. Nonpharmacological Behavior Guidance for the Pediatric Dental Patient, 2023.|; International Association of Paediatric Dentistry. Behaviour Guidance in Paediatric Dental Patients.|; Associação Brasileira de Odontopediatria. Diretrizes para Adaptação do Comportamento do Paciente Infantil.|; Sociedade Brasileira de Pediatria. Cuidados com a saúde oral nos primeiros mil dias de vida.|; Nonpharmacological Behavior Guidance for Children During Dental Treatment Visits: revisão sistemática e meta-análise, 2023.|
 ---
@@ -797,6 +801,7 @@ capa-pend: Foto provisória. Trocar por uma fotografia real de uma odontopediatr
 wa: Olá! Meu filho sofreu um acidente e bateu o dente. Gostaria de contar o que aconteceu e verificar a disponibilidade de atendimento.
 chamada: Falar com a equipe
 revisor: adriana-esteves
+revisado: sim
 rel: odontopediatria/traumatismo-dentario, odontopediatria/tratamento-de-canal-infantil, odontopediatria/estetica-dentaria-infantil, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/sedacao-odontologica, equipe
 refs: International Association of Dental Traumatology (IADT), 2020. Guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. Dental Traumatology.|https://doi.org/10.1111/edt.12578; IADT, 2020. Guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. Dental Traumatology.|https://doi.org/10.1111/edt.12573; IADT, 2020. Guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. Dental Traumatology.|https://doi.org/10.1111/edt.12576; IADT e Academy for Sports Dentistry (ASD). Guidelines for prevention of traumatic dental injuries: first aid education. Dental Traumatology.; Universidade de São Paulo (FOUSP), Portal Saúde Bucal da Criança. Traumatismo dentário nos primeiros anos de vida.; Sociedade Brasileira de Pediatria. Traumatismo cranioencefálico leve na infância.; Associação Brasileira de Odontopediatria (ABOPED). Trauma dentário em crianças: como agir em situações de emergência.
 ---
@@ -1134,6 +1139,7 @@ legenda: Antes de qualquer tratamento, a criança conhece o ambiente, os instrum
 capa-pend: Foto provisória. Substituir por fotografia real de odontopediatra realizando avaliação clínica em criança tranquila (texto alternativo previsto: Odontopediatra realizando avaliação para tratamento de canal infantil na Family Tree).
 wa: Olá! Li o artigo sobre canal em dente de leite e gostaria de agendar uma avaliação.
 revisor: fernanda-abreu
+revisado: sim
 publicado: 2026-12-08
 palavras: canal em dente de leite, tratamento de canal infantil, pulpectomia infantil, pulpotomia, canal em criança, infecção em dente de leite, canal ou extração
 rel: odontopediatria/tratamento-de-canal-infantil, odontopediatria/tratamento-de-caries, odontopediatria/sedacao-odontologica, odontopediatria/adaptacao-e-medo-de-dentista, odontopediatria/traumatismo-dentario, prevencao-e-limpeza-infantil, odontopediatria/ortodontia-infantil, odontopediatria/atendimento-autismo-tea, blog/crianca-caiu-e-bateu-o-dente, blog/meu-filho-nao-deixa-o-dentista-examinar
