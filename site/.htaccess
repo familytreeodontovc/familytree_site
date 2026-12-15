@@ -49,8 +49,7 @@ RewriteRule ^tecnologia/?$ /tecnologia-e-inovacao/ [L,R=301]
 RewriteRule ^importancia-saude-buc/?$ /prevencao-e-limpeza-infantil/ [L,R=301]
 RewriteRule ^a-importancia-da-primeira-visita-ao-dentista-para-criancas/?$ /blog/quando-levar-o-bebe-ao-dentista/ [L,R=301]
 RewriteRule ^hello-world/?$ /blog/ [L,R=301]
-RewriteRule ^e-book/?$ /blog/ [L,R=301]
-RewriteRule ^ebook/?$ /blog/ [L,R=301]
+RewriteRule ^ebook/?$ /e-book/ [L,R=301]
 ErrorDocument 404 /404.html
 AddType image/webp .webp
 AddType font/woff2 .woff2

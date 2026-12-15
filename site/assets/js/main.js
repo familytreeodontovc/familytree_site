@@ -38,12 +38,12 @@
     window.dataLayer.push({ event: 'whatsapp_click', pagina: document.body.dataset.slug, local_botao: a.dataset.local || 'conteudo', unidade: a.dataset.unidade || '', marca: document.body.dataset.marca, ...origem });
   });
 
-  // Tag Manager só carrega com consentimento (LGPD) e se houver ID configurado
+  // Aviso de cookies (LGPD). O Tag Manager já vem no <head> com o Modo de Consentimento: aqui só atualizamos a escolha
   const gtm = document.body.dataset.gtm;
   if (gtm) {
-    const carrega = () => { window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm; document.head.append(s); };
+    const carrega = () => { if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }); window.dataLayer.push({ event: 'consentimento_aceito' }); };
     let c = null; try { c = localStorage.getItem('ft_ck'); } catch (e) {}
-    if (c === 's') carrega();
+    if (c === 's') {}
     else if (!c) {
       const d = document.createElement('div'); d.className = 'ck'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Cookies');
       d.innerHTML = `<p>Usamos cookies de medição para entender como as famílias encontram a clínica. <a href="${ir(root + 'politica-de-privacidade/')}">Saiba mais</a></p><div><button data-v="n">Recusar</button><button data-v="s">Aceitar</button></div>`;
@@ -671,7 +671,7 @@
     let i = 0, auto = null, tocou = false, vis = false;
     cons.style.setProperty('--dur', ms + 'ms');
     const video = () => {
-      pns.forEach((p, j) => { const v = $('video', p); if (j !== i || !vis) { v.pause(); return; }
+      pns.forEach((p, j) => { const v = $('video', p); if (j !== i || !vis || v.closest('[hidden]')) { v.pause(); return; }
         if (!v.src) { v.src = v.dataset.src; v.preload = 'auto'; }
         if (!calmo) toca(v); });
     };
@@ -696,7 +696,8 @@
     });
     // Tocar no vídeo pausa/retoma
     pns.forEach(p => { const v = $('video', p); v.addEventListener('click', () => { tocou = true; para(); if (v.paused) toca(v); else v.pause(); }); });
-    visto(cons, v => { vis = v; video(); if (v) liga(); else para(); }, .3);
+    const fixo = !!cons.querySelector('[data-360]'); // com 360° não troca de aba sozinho
+    visto(cons, v => { vis = v; video(); if (v && !fixo) liga(); else para(); }, .3);
     vai(0);
   }
 
@@ -814,4 +815,83 @@
     links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
   tecs.forEach(t => ind.observe(t));
+})();
+
+// Página do e-book: clique no botão de compra (Hubla) vira evento no Tag Manager
+document.addEventListener('click', e => { const a = e.target.closest('a[href*="pay.hub.la"]'); if (a) (window.dataLayer = window.dataLayer || []).push({ event: 'ebook_compra_clique', pagina: document.body.dataset.slug }); });
+/* Unidade Faria Lima: fotos 360° (panorâmica 2:1 desenhada por WebGL, sem bibliotecas) e troca 360°/vídeo nos consultórios */
+(() => {
+  const telas = [...document.querySelectorAll('[data-360]')];
+  if (!telas.length) return;
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FS = ['precision highp float;uniform sampler2D t;uniform vec2 r;uniform float yaw,pit,f;',
+    'void main(){vec2 q=(gl_FragCoord.xy*2.-r)/r.y;vec3 d=normalize(vec3(q*f,-1.));',
+    'float c=cos(pit),s=sin(pit);d=vec3(d.x,d.y*c-d.z*s,d.y*s+d.z*c);',
+    'c=cos(yaw);s=sin(yaw);d=vec3(d.x*c-d.z*s,d.y,d.x*s+d.z*c);',
+    'float lon=atan(d.x,-d.z),lat=asin(clamp(d.y,-1.,1.));',
+    'gl_FragColor=texture2D(t,vec2(fract(lon/6.2831853+.5),.5-lat/3.1415927));}'].join('');
+  const LIM = .62; // não deixa olhar direto para o chão/teto (onde fica o tripé)
+
+  const cria = tela => {
+    const cv = tela.querySelector('canvas'), src = tela.dataset['360'];
+    const gl = cv.getContext('webgl', { antialias: false, alpha: false });
+    if (!gl) { tela.style.backgroundImage = `url("${src}")`; return { liga() {}, desliga() {} }; } // sem WebGL: foto plana
+    const sh = (k, c) => { const o = gl.createShader(k); gl.shaderSource(o, c); gl.compileShader(o); return o; };
+    const pg = gl.createProgram();
+    gl.attachShader(pg, sh(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));
+    gl.attachShader(pg, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pg); gl.useProgram(pg);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const ap = gl.getAttribLocation(pg, 'p'); gl.enableVertexAttribArray(ap); gl.vertexAttribPointer(ap, 2, gl.FLOAT, false, 0, 0);
+    const U = n => gl.getUniformLocation(pg, n), uR = U('r'), uY = U('yaw'), uP = U('pit'), uF = U('f');
+    gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(([k, v]) => gl.texParameteri(gl.TEXTURE_2D, k, v));
+    let yaw = +tela.dataset.yaw || 0, pit = -.08, vis = false, mexeu = false, pronto = false, pediu = false, req = 0, ult = 0;
+    const fov = 1.25;
+    const desenha = () => {
+      if (!pronto) return;
+      const k = Math.min(devicePixelRatio || 1, 2), w = Math.round(tela.clientWidth * k), h = Math.round(tela.clientHeight * k);
+      if (!w || !h) return;
+      if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; gl.viewport(0, 0, w, h); }
+      const fv = Math.tan(fov / 2) * (w < h ? 1.2 : .72); // mais aberto em quadro em pé
+      gl.uniform2f(uR, w, h); gl.uniform1f(uY, yaw); gl.uniform1f(uP, pit); gl.uniform1f(uF, fv);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    };
+    const anda = !calmo;
+    const loop = t => { req = 0; if (!vis) return;
+      if (!mexeu && anda && ult) yaw += (t - ult) * .00006; ult = t; desenha();
+      if (!mexeu && anda) req = requestAnimationFrame(loop); };
+    const pede = () => { if (!req && vis) req = requestAnimationFrame(loop); };
+    const carrega = () => { pediu = true; const im = new Image(); im.decoding = 'async';
+      im.onload = () => { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im); pronto = true; tela.classList.add('pronto'); ult = 0; desenha(); pede(); };
+      im.src = src; };
+    const marca = () => { if (!mexeu) { mexeu = true; tela.classList.add('mexeu'); } };
+    let px = 0, py = 0, id = null;
+    tela.addEventListener('pointerdown', e => { id = e.pointerId; px = e.clientX; py = e.clientY; tela.setPointerCapture(id); tela.classList.add('arrasta'); marca(); });
+    tela.addEventListener('pointermove', e => { if (e.pointerId !== id) return;
+      const k = 2 * Math.tan(fov / 2) / tela.clientHeight;
+      yaw -= (e.clientX - px) * k; if (e.pointerType === 'mouse') pit = Math.max(-LIM, Math.min(LIM, pit + (e.clientY - py) * k));
+      px = e.clientX; py = e.clientY; desenha(); });
+    const solta = () => { id = null; tela.classList.remove('arrasta'); };
+    tela.addEventListener('pointerup', solta); tela.addEventListener('pointercancel', solta);
+    tela.tabIndex = 0; // teclado: setas giram
+    tela.addEventListener('keydown', e => { const d = { ArrowLeft: [-.15, 0], ArrowRight: [.15, 0], ArrowUp: [0, .1], ArrowDown: [0, -.1] }[e.key];
+      if (!d) return; e.preventDefault(); marca(); yaw += d[0]; pit = Math.max(-LIM, Math.min(LIM, pit + d[1])); desenha(); });
+    addEventListener('resize', desenha);
+    return { liga() { vis = true; if (!pediu) carrega(); ult = 0; desenha(); pede(); }, desliga() { vis = false; } };
+  };
+
+  // cada foto só é baixada quando o quadro chega perto da tela (e está visível: aba aberta, modo 360°)
+  telas.forEach(tela => { let v = null;
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) (v || (v = cria(tela))).liga(); else if (v) v.desliga(); }), { rootMargin: '200px' }).observe(tela); });
+
+  // consultórios: botões 360° / Vídeo
+  document.querySelectorAll('.fa-cons-modo').forEach(g => { const m = g.parentElement, bs = [...g.querySelectorAll('button')];
+    bs.forEach(b => b.addEventListener('click', () => {
+      bs.forEach(x => x.setAttribute('aria-pressed', x === b));
+      const vid = b.dataset.modo === 'v', caixa = m.querySelector('.fa-cons-v'), v = caixa.querySelector('video');
+      m.querySelector('.fa-360-tela').hidden = vid; caixa.hidden = !vid;
+      if (vid) { if (!v.src) { v.src = v.dataset.src; v.preload = 'auto'; } if (!calmo) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
+      else v.pause();
+    })); });
 })();

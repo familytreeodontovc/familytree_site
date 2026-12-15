@@ -5106,3 +5106,74 @@ body[data-slug="invisalign"]{--iv-ink:#2B2130;--iv-cl:#F6F5F9;--iv-li:#E7E3EC;--
 .mold-st img{z-index:1}
 .mold-st::after{content:"";position:absolute;top:1%;right:-15%;width:24%;aspect-ratio:1;background:radial-gradient(circle at 40% 36%,#D9C6A5 0 30%,transparent 31%),radial-gradient(circle at 74% 80%,#69515B 0 14%,transparent 15%);pointer-events:none}
 .mini span .mold-st::after{display:none}
+
+/* Página de venda do curso Guia Completo de Saúde Bucal Infantil (/e-book/), prefixo eb- */
+.eb-heroi .heroi-in{align-items:center}
+.eb-capa img{display:block;width:100%;max-width:440px;height:auto;margin-inline:auto;filter:drop-shadow(0 26px 30px #47215433)}
+.eb-preco-mini{margin-top:14px;color:var(--suave);font-size:.95rem}.eb-preco-mini b{color:var(--roxo)}
+.btn.eb-compra span{background:var(--vermelho)}.btn.eb-compra i{background:var(--vermelho)}
+.btn.eb-compra:hover span,.btn.eb-compra:hover i{background:#c4122a}
+.btn.eb-compra .wa{stroke:#fff}
+.eb-estreito{max-width:820px}
+.eb-perg{list-style:none;padding:0;margin:8px 0 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.eb-perg li{position:relative;background:var(--lilas);border-radius:18px;padding:18px 20px 18px 54px;color:var(--roxo-esc);font-weight:600;line-height:1.4}
+.eb-perg li::before{content:"?";position:absolute;left:16px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--vermelho);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.95rem}
+.eb-prosa p{font-size:1.06rem}
+.eb-por-sec{background:var(--menta)}
+.eb-dois{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.eb-aprende{background:#fff;border-radius:var(--r);padding:clamp(22px,3vw,34px);box-shadow:0 18px 40px -26px #47215455}
+.eb-aprende h3{margin:0 0 14px;color:var(--roxo)}
+.eb-lista{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.eb-lista li{display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.eb-lista i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);display:grid;place-items:center;margin-top:1px}
+.eb-lista i svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.eb-lista b{color:var(--roxo-esc)}
+.eb-comp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.eb-comp>div{border:1.5px solid var(--linha);border-radius:20px;padding:22px}
+.eb-comp .eb-comp-nos{border-color:var(--teal);background:var(--menta)}
+.eb-comp-k{margin:0 0 6px;font-weight:600;color:var(--suave)}
+.eb-comp-v{margin:0;font-size:1.6rem;font-weight:800;color:var(--roxo)}.eb-comp-nos .eb-comp-v{color:var(--teal-txt)}
+.eb-comp-v small{display:block;font-size:.85rem;font-weight:500;color:var(--suave)}
+.eb-dep-sec{background:var(--neve)}
+.eb-deps{list-style:none;padding:0;margin:0;columns:3 260px;column-gap:16px}
+.eb-deps li{break-inside:avoid;margin:0 0 16px}
+.eb-deps img{display:block;width:100%;height:auto;border-radius:16px;background:#fff;box-shadow:0 10px 26px -18px #47215466}
+.eb-dra-f img{display:block;width:100%;max-width:470px;height:auto;margin-inline:auto}
+.eb-oferta{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,48px);align-items:center;background:var(--roxo-esc);color:#fff;border-radius:calc(var(--r) + 8px);padding:clamp(26px,4vw,52px)}
+.eb-oferta h2{color:#fff;margin-top:4px}.eb-oferta .sobre-k{color:var(--agua)}
+.eb-oferta .eb-lista b{color:#fff}.eb-oferta .eb-lista i{background:var(--agua)}.eb-oferta .eb-lista i svg{stroke:var(--roxo-esc)}
+.eb-preco{background:#fff;color:var(--texto);border-radius:var(--r);padding:clamp(22px,3vw,32px);text-align:center}
+.eb-preco-k{margin:0;color:var(--suave);font-weight:600}
+.eb-preco-v{margin:4px 0 0;font-size:clamp(2rem,4vw,2.6rem);font-weight:800;color:var(--roxo);line-height:1.1}.eb-preco-v small{font-size:1rem;font-weight:600}
+.eb-preco-av{margin:4px 0 18px;color:var(--suave)}
+.eb-preco .btn{justify-content:center}
+.eb-garantia{margin:18px 0 0;font-size:.92rem;line-height:1.45}.eb-garantia b{color:var(--teal-txt)}
+.eb-seguro{margin:8px 0 0;font-size:.82rem;color:var(--suave)}
+@media (max-width:860px){.eb-dois,.eb-oferta{grid-template-columns:1fr}.eb-comp{grid-template-columns:1fr}.eb-dra-f{order:-1}}
+.eb-dois .prosa .sobre-k,.eb-oferta .sobre-k{font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-txt);display:flex;align-items:center;gap:12px;margin:0 0 6px}.eb-oferta .sobre-k{color:var(--agua)}
+.eb-dois .prosa .sobre-k::before{display:none}.eb-dois .prosa h2{margin-top:0}
+
+/* Faria Lima: fotos 360° (recepção e consultórios) */
+.fa-360-tela{position:relative;border-radius:30px;overflow:hidden;background:#dfe9ea center/cover;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.fa-360-tela.arrasta{cursor:grabbing}
+.fa-360-tela:focus-visible{outline:3px solid var(--roxo);outline-offset:3px}
+.fa-360-tela canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .5s}
+.fa-360-tela.pronto canvas{opacity:1}
+.fa-360-dica{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);margin:0;display:flex;align-items:center;gap:8px;white-space:nowrap;background:#2b1433b3;color:#fff;font-size:.85rem;font-weight:600;border-radius:99px;padding:8px 16px 8px 12px;pointer-events:none;transition:opacity .4s;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.fa-360-dica svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fa-360-tela.mexeu .fa-360-dica{opacity:0}
+.fa-360-selo{position:absolute;top:16px;left:16px;background:#fff;color:var(--roxo);font-weight:700;font-size:.82rem;border-radius:99px;padding:6px 13px;box-shadow:0 6px 14px -8px #0005}
+.fa-360-rec{padding:clamp(40px,6vw,72px) 0 0}
+.fa-360-rec .fa-360-tela{aspect-ratio:21/9;border:1.5px solid #e6e0ea;box-shadow:0 24px 50px -40px #47215466}
+/* consultórios: quadro com 360° (padrão) ou vídeo */
+.fa-cons-m{position:relative;width:100%}
+.fa-cons-m .fa-360-tela,.fa-cons-360 .fa-cons-m .fa-cons-v{width:100%;height:auto;aspect-ratio:4/5;border:8px solid #fff;border-radius:30px;box-shadow:0 34px 60px -40px color-mix(in srgb,var(--tc) 80%,#000)}
+.fa-cons-modo{position:absolute;z-index:2;top:18px;left:50%;transform:translateX(-50%);display:flex;gap:2px;background:#fff;border-radius:99px;padding:4px;box-shadow:0 8px 20px -10px #0006}
+.fa-cons-modo button{border:0;background:none;font:inherit;font-weight:700;font-size:.82rem;color:var(--roxo);border-radius:99px;padding:7px 16px;cursor:pointer;transition:background .25s,color .25s}
+.fa-cons-modo button[aria-pressed=true]{background:var(--tc,var(--roxo));color:#fff}
+@media(min-width:861px){.fa-cons-360{grid-template-columns:minmax(0,420px) minmax(0,1fr)}}
+@media(max-width:860px){
+  .fa-360-rec .fa-360-tela{aspect-ratio:4/5;border-radius:24px}
+  .fa-cons-360 .fa-cons-m{order:0}
+  .fa-cons-m .fa-360-tela,.fa-cons-360 .fa-cons-m .fa-cons-v{border-width:5px;border-radius:22px}
+}
