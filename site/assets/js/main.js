@@ -38,16 +38,16 @@
     window.dataLayer.push({ event: 'whatsapp_click', pagina: document.body.dataset.slug, local_botao: a.dataset.local || 'conteudo', unidade: a.dataset.unidade || '', marca: document.body.dataset.marca, ...origem });
   });
 
-  // Aviso de cookies (LGPD). O Tag Manager já vem no <head> com o Modo de Consentimento: aqui só atualizamos a escolha
+  // Aviso de cookies. O Tag Manager vem no <head> com a medição já liberada; o aviso só informa e permite recusar
   const gtm = document.body.dataset.gtm;
   if (gtm) {
-    const carrega = () => { if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }); window.dataLayer.push({ event: 'consentimento_aceito' }); };
+    const escolhe = v => { if (typeof window.gtag === 'function') { const s = v === 'n' ? 'denied' : 'granted'; window.gtag('consent', 'update', { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s }); }
+      window.dataLayer.push({ event: v === 'n' ? 'consentimento_recusado' : 'consentimento_aceito' }); };
     let c = null; try { c = localStorage.getItem('ft_ck'); } catch (e) {}
-    if (c === 's') {}
-    else if (!c) {
+    if (!c) {
       const d = document.createElement('div'); d.className = 'ck'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Cookies');
-      d.innerHTML = `<p>Usamos cookies de medição para entender como as famílias encontram a clínica. <a href="${ir(root + 'politica-de-privacidade/')}">Saiba mais</a></p><div><button data-v="n">Recusar</button><button data-v="s">Aceitar</button></div>`;
-      d.addEventListener('click', e => { const v = e.target.dataset.v; if (!v) return; try { localStorage.setItem('ft_ck', v); } catch (x) {} if (v === 's') carrega(); d.remove(); });
+      d.innerHTML = `<p>Usamos cookies para melhorar sua experiência e entender como as famílias encontram a clínica. <a href="${ir(root + 'politica-de-privacidade/')}">Saiba mais</a></p><div><button data-v="n">Recusar</button><button data-v="s">Entendi</button></div>`;
+      d.addEventListener('click', e => { const v = e.target.dataset.v; if (!v) return; try { localStorage.setItem('ft_ck', v); } catch (x) {} escolhe(v); d.remove(); });
       document.body.append(d);
     }
   }

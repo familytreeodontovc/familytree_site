@@ -62,8 +62,8 @@ function Lista($s) { "$s" -split ',' | ForEach-Object { $_.Trim() } | Where-Obje
 function Url($slug) { if ($slug -eq 'home') { $BASE } else { "$BASE$slug/" } }
 function WaUrl($m) { "https://wa.me/$FONE`?text=" + [Uri]::EscapeDataString($m) }
 # Rastreio: toda mensagem de WhatsApp começa com "Olá! Vim pelo site da Family Tree" (o main.js troca por "Vi o anúncio" quando a visita veio de anúncio)
-# Google Tag Manager no <head> com Modo de Consentimento v2 (LGPD): sempre carrega, mas sem cookies até o "Aceitar" do aviso (o main.js atualiza o consentimento)
-$GTMHEAD = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var ck=null;try{ck=localStorage.getItem('ft_ck')}catch(e){}var ok=ck==='s'?'granted':'denied';gtag('consent','default',{ad_storage:ok,ad_user_data:ok,ad_personalization:ok,analytics_storage:ok,functionality_storage:'granted',security_storage:'granted'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-ID';document.head.appendChild(s)})();</script>"
+# Google Tag Manager no <head> com Modo de Consentimento v2: medição liberada desde o primeiro acesso; só fica bloqueada se a pessoa clicar em "Recusar" no aviso (decisão do usuário em 2026-12-15; o main.js atualiza a escolha)
+$GTMHEAD = "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var ck=null;try{ck=localStorage.getItem('ft_ck')}catch(e){}var ok=ck==='n'?'denied':'granted';gtag('consent','default',{ad_storage:ok,ad_user_data:ok,ad_personalization:ok,analytics_storage:ok,functionality_storage:'granted',security_storage:'granted'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-ID';document.head.appendChild(s)})();</script>"
 $WAPRE = 'Olá! Vim pelo site da Family Tree'
 function MarcaMsg($m) {
   if ($m -match 'Vim pelo site da Family Tree|Vi o anúncio da Family Tree') { return $m }

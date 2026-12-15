@@ -1055,9 +1055,9 @@ wa: Olá! Tenho uma dúvida sobre privacidade.
 ---
 {{topo:Política de privacidade|Minuta para revisão jurídica antes da publicação.}}
 <section class="sec"><div class="wrap"><div class="prosa">
-<h2>Quais dados tratamos</h2><p>Este site não possui cadastro. O formulário de contato monta uma mensagem no seu aparelho, que só é enviada se você confirmar no WhatsApp. Com o seu consentimento, usamos cookies de medição para entender visitas e cliques.</p>
+<h2>Quais dados tratamos</h2><p>Este site não possui cadastro. O formulário de contato monta uma mensagem no seu aparelho, que só é enviada se você confirmar no WhatsApp. Usamos cookies de medição (Google) para entender visitas e cliques e melhorar o site. Você pode recusá-los no aviso de cookies exibido na primeira visita ou, depois, limpando os dados de navegação do seu aparelho.</p>
 <h2>Dados de crianças e de saúde</h2><p>Informações de saúde são dados sensíveis. Evite enviar exames ou detalhes clínicos além do necessário para o agendamento. O tratamento de dados de crianças ocorre no melhor interesse delas, com participação dos responsáveis.</p>
-<h2>Para que usamos</h2><ul><li>Responder contatos e agendar consultas.</li><li>Cumprir obrigações legais e de prontuário.</li><li>Medir o desempenho do site, com consentimento.</li></ul>
+<h2>Para que usamos</h2><ul><li>Responder contatos e agendar consultas.</li><li>Cumprir obrigações legais e de prontuário.</li><li>Medir o desempenho do site e dos anúncios.</li></ul>
 <h2>Com quem compartilhamos</h2><p>Com fornecedores que apoiam a operação, como WhatsApp e o sistema de relacionamento com pacientes, na medida necessária.</p>
 <h2>Seus direitos</h2><p>Você pode pedir acesso, correção ou exclusão de dados, além de revogar consentimentos, pelo WhatsApp (11) 97575-8205 ou pelo e-mail familytreeodonto@gmail.com.</p>
 </div></div></section>
